@@ -1,0 +1,39 @@
+/*
+|--------------------------------------------------------------------------
+| JF Bebidas - Logs organizados
+|--------------------------------------------------------------------------
+*/.logs-wrap { display: grid; gap: 18px;
+}.logs-resumo { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px;
+}.logs-card { background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01)); border: 1px solid var(--cb); border-radius: 14px; padding: 16px 18px; display: grid; grid-template-columns: 42px minmax(0, 1fr); gap: 12px; align-items: center; min-height: 82px;
+}.logs-card-icon { width: 42px; height: 42px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid rgba(255,184,0,.35); background: rgba(255,184,0,.08);
+}.logs-card-icon.jf-icon,.logs-card-icon svg { width: 18px !important; height: 18px !important;
+}.logs-card-label { display: block; font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing:.04em; color: var(--tx-soft); margin-bottom: 6px;
+}.logs-card-valor { display: block; font-size: 22px; line-height: 1.05; font-weight: 900; color: var(--tx);
+}.logs-topo-info { display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+}.logs-chip { display: inline-flex; align-items: center; gap: 7px; padding: 8px 12px; border-radius: 999px; border: 1px solid var(--cb); background: rgba(255,255,255,.02); color: var(--tx-soft); font-size: 12px; font-weight: 700;
+}.logs-chip b { color: var(--tx);
+}.logs-table-wrap { overflow-x: auto; border: 1px solid var(--cb); border-radius: 14px; background: rgba(255,255,255,.01);
+}.logs-table { width: 100%; border-collapse: separate; border-spacing: 0; min-width: 980px;
+}.logs-table thead th { position: sticky; top: 0; z-index: 2; background: rgba(255,255,255,.03); color: var(--primary); font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing:.04em; padding: 14px 12px; border-bottom: 1px solid var(--cb); text-align: left; white-space: nowrap;
+}.logs-table tbody tr { transition: background-color.16s ease;
+}.logs-table tbody tr:nth-child(odd) { background: rgba(255,255,255,.01);
+}.logs-table tbody tr:hover { background: rgba(255,184,0,.05);
+}.logs-table tbody td { padding: 14px 12px; border-bottom: 1px solid var(--cb); vertical-align: top;
+}.logs-cell-data { min-width: 118px;
+}.logs-data-dia { display: block; font-weight: 800; color: var(--tx); line-height: 1.15;
+}.logs-data-hora { display: block; margin-top: 3px; color: var(--tx-soft); font-size: 12px; font-weight: 700;
+}.logs-cell-ip { min-width: 82px; font-weight: 800; color: var(--tx); line-height: 1.3; word-break: break-word;
+}.logs-cell-email { min-width: 180px;
+}.logs-email { display: block; font-weight: 800; color: var(--tx); line-height: 1.2; word-break: break-word;
+}.logs-acao-badge { display: inline-flex; align-items: center; justify-content: center; min-height: 28px; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--cb); background: rgba(255,255,255,.03); font-size: 11px; font-weight: 900; letter-spacing:.03em; text-transform: uppercase; white-space: nowrap;
+}.logs-acao-badge.ok { color: #22c55e; border-color: rgba(34,197,94,.45); background: rgba(34,197,94,.08);
+}.logs-acao-badge.warn { color: #f59e0b; border-color: rgba(245,158,11,.45); background: rgba(245,158,11,.08);
+}.logs-acao-badge.err { color: #ef4444; border-color: rgba(239,68,68,.45); background: rgba(239,68,68,.08);
+}.logs-acao-badge.info { color: var(--primary); border-color: rgba(255,184,0,.35); background: rgba(255,184,0,.08);
+}.logs-detalhes { min-width: 260px; color: var(--tx); line-height: 1.35; word-break: break-word;
+}.logs-detalhes small { display: block; margin-top: 4px; color: var(--tx-soft);
+}.logs-ua { max-width: 260px; color: var(--tx-soft); font-size: 12px; line-height: 1.35; word-break: break-word;
+}.logs-vazio { padding: 36px 18px; text-align: center; color: var(--tx-soft);
+} @media (max-width: 900px) {.logs-resumo { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+} @media (max-width: 640px) {.logs-resumo { grid-template-columns: 1fr; }
+}

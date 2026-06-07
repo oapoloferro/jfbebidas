@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.historico_compacto_20260606_231115_d6ea7793.bak",
+    "token": "historico_compacto_20260606_231115_d6ea7793",
+    "applied_at": "2026-06-06T23:11:15+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

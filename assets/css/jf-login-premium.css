@@ -1,0 +1,72 @@
+/* ========================================================== JF Bebidas - Upgrade visual da tela de login ========================================================== */ :root{ --jf-bg:#0d0f14; --jf-card:#15171d; --jf-card-2:#1a1d24; --jf-border:rgba(255,191,0,.16); --jf-border-soft:rgba(255,255,255,.08); --jf-gold:#f4b400; --jf-gold-2:#ffca28; --jf-text:#f5f5f5; --jf-muted:#b0b5c2; --jf-shadow:0 24px 60px rgba(0,0,0,.35); --jf-radius:24px; --jf-radius-sm:16px;
+} body.jf-login-page{ min-height:100vh !important; background: radial-gradient(circle at 10% 10%, rgba(244,180,0,.08), transparent 30%), radial-gradient(circle at 90% 90%, rgba(244,180,0,.07), transparent 28%), linear-gradient(135deg, #0a0c11 0%, #13161d 100%) !important; position:relative; overflow-x:hidden;
+} body.jf-login-page::before{ content:""; position:fixed; inset:0; pointer-events:none; background: linear-gradient(90deg, rgba(255,193,7,.05) 0, transparent 18%, transparent 82%, rgba(255,193,7,.05) 100%); opacity:.7; animation:jfLoginGlow 10s ease-in-out infinite;
+} body.jf-login-page:not(.dark){ background: radial-gradient(circle at 10% 10%, rgba(244,180,0,.10), transparent 30%), radial-gradient(circle at 90% 90%, rgba(244,180,0,.08), transparent 28%), linear-gradient(135deg, #f7f7f8 0%, #ededee 100%) !important;
+} body.jf-login-page.jf-login-enhanced{ max-width:1180px; margin:0 auto; padding:26px 20px 32px;
+} body.jf-login-page.jf-login-topbar{ display:flex; justify-content:flex-end; align-items:center; margin-bottom:18px;
+} body.jf-login-page.jf-login-surface{ display:grid; grid-template-columns:minmax(360px, 460px); justify-content:center; gap:28px; position:relative; z-index:2;
+} body.jf-login-page.jf-login-card-upgraded{ background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01)), var(--jf-card); border:1px solid var(--jf-border); border-radius:var(--jf-radius); box-shadow:var(--jf-shadow); overflow:hidden; position:relative; backdrop-filter:blur(8px); animation:jfCardFloat 1s ease-out both;
+} body.jf-login-page:not(.dark).jf-login-card-upgraded{ background: linear-gradient(180deg, rgba(255,255,255,.86), rgba(255,255,255,.92)), #ffffff; border:1px solid rgba(212,164,0,.22); box-shadow:0 22px 50px rgba(0,0,0,.10);
+} body.jf-login-page.jf-login-card-upgraded::before{ content:""; position:absolute; inset:0 0 auto 0; height:3px; background:linear-gradient(90deg, transparent 0%, var(--jf-gold) 35%, var(--jf-gold-2) 50%, var(--jf-gold) 65%, transparent 100%); opacity:.95;
+} body.jf-login-page.jf-login-hero{ padding:34px 34px 16px; text-align:center; border-bottom:1px solid rgba(255,255,255,.06); position:relative;
+} body.jf-login-page:not(.dark).jf-login-hero{ border-bottom:1px solid rgba(0,0,0,.06);
+} body.jf-login-page.jf-login-hero img,
+body.jf-login-page.jf-login-hero.logo,
+body.jf-login-page.jf-login-hero.brand-logo{ max-width:180px !important; width:auto !important; height:auto !important; margin:0 auto 14px !important; display:block !important; filter: drop-shadow(0 10px 20px rgba(244,180,0,.18)); transition:transform.25s ease, filter.25s ease;
+} body.jf-login-page.jf-login-card-upgraded:hover.jf-login-hero img,
+body.jf-login-page.jf-login-card-upgraded:hover.jf-login-hero.logo,
+body.jf-login-page.jf-login-card-upgraded:hover.jf-login-hero.brand-logo{ transform:translateY(-2px) scale(1.01); filter: drop-shadow(0 16px 26px rgba(244,180,0,.22));
+} body.jf-login-page.jf-login-hero.jf-login-title{ font-size:13px; letter-spacing:.28em; text-transform:uppercase; color:#d3d7df; font-weight:800; margin-top:8px;
+} body.jf-login-page:not(.dark).jf-login-hero.jf-login-title{ color:#5d6673;
+} body.jf-login-page.jf-login-hero.jf-login-subtitle{ font-size:14px; line-height:1.6; color:#a4acb9; max-width:320px; margin:10px auto 0; font-weight:600;
+} body.jf-login-page:not(.dark).jf-login-hero.jf-login-subtitle{ color:#687281;
+} body.jf-login-page.jf-login-form-wrap{ padding:28px 30px 24px;
+} body.jf-login-page.jf-login-form-wrap form{ display:grid; gap:16px; margin:0;
+} body.jf-login-page.jf-login-form-wrap label{ display:block; font-size:12px !important; text-transform:uppercase; letter-spacing:.12em; font-weight:900 !important; color:#d6d9df !important; margin:0 0 8px !important;
+} body.jf-login-page:not(.dark).jf-login-form-wrap label{ color:#596272 !important;
+} body.jf-login-page.jf-field{ position:relative;
+} body.jf-login-page.jf-field-icon{ position:absolute; left:14px; top:50%; transform:translateY(-50%); width:18px; height:18px; color:#aeb5c0; pointer-events:none; transition:color.18s ease;
+} body.jf-login-page:not(.dark).jf-field-icon{ color:#737d8b;
+} body.jf-login-page.jf-login-form-wrap input[type="email"],
+body.jf-login-page.jf-login-form-wrap input[type="text"],
+body.jf-login-page.jf-login-form-wrap input[type="password"]{ width:100% !important; min-height:52px !important; border-radius:16px !important; border:1px solid rgba(255,255,255,.10) !important; background:#0b0d12 !important; color:#ffffff !important; font-size:16px !important; padding:0 16px 0 44px !important; transition:border-color.18s ease, box-shadow.18s ease, transform.18s ease; box-shadow:none !important; outline:none !important;
+} body.jf-login-page:not(.dark).jf-login-form-wrap input[type="email"],
+body.jf-login-page:not(.dark).jf-login-form-wrap input[type="text"],
+body.jf-login-page:not(.dark).jf-login-form-wrap input[type="password"]{ background:#ffffff !important; color:#15181f !important; border:1px solid rgba(0,0,0,.10) !important;
+} body.jf-login-page.jf-login-form-wrap input::placeholder{ color:#7e8795 !important;
+} body.jf-login-page.jf-login-form-wrap input:focus{ border-color:rgba(244,180,0,.75) !important; box-shadow:0 0 0 4px rgba(244,180,0,.12), 0 10px 22px rgba(244,180,0,.10) !important; transform:translateY(-1px);
+} body.jf-login-page.jf-login-form-wrap input:focus +.jf-field-icon,
+body.jf-login-page.jf-field:focus-within.jf-field-icon{ color:var(--jf-gold);
+} body.jf-login-page.jf-login-remember{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; color:#c2c8d3; font-weight:700; font-size:14px; margin-top:-2px;
+} body.jf-login-page:not(.dark).jf-login-remember{ color:#5f6977;
+} body.jf-login-page.jf-login-remember input[type="checkbox"]{ width:18px; height:18px; accent-color:var(--jf-gold); cursor:pointer;
+} body.jf-login-page.jf-login-submit{ width:100% !important; min-height:56px !important; border:none !important; border-radius:18px !important; background:linear-gradient(180deg, #ffca1f 0%, #f4b400 100%) !important; color:#111317 !important; font-size:17px !important; font-weight:950 !important; letter-spacing:.08em; text-transform:uppercase; cursor:pointer; transition:transform.18s ease, box-shadow.18s ease, filter.18s ease; box-shadow:0 14px 28px rgba(244,180,0,.24);
+} body.jf-login-page.jf-login-submit:hover{ transform:translateY(-2px); box-shadow:0 18px 30px rgba(244,180,0,.28); filter:brightness(1.02);
+} body.jf-login-page.jf-login-submit:active{ transform:translateY(0);
+} body.jf-login-page.jf-login-benefits{ display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:10px; padding:0 30px 26px;
+} body.jf-login-page.jf-login-benefit{ min-height:64px; border-radius:16px; border:1px solid rgba(244,180,0,.16); background:rgba(255,255,255,.02); display:flex; align-items:center; justify-content:center; text-align:center; padding:12px 10px; color:#f4b400; font-size:13px; font-weight:900; line-height:1.35; transition:transform.18s ease, border-color.18s ease, background.18s ease;
+} body.jf-login-page:not(.dark).jf-login-benefit{ background:#fff8e1; color:#9a6d00; border-color:rgba(244,180,0,.20);
+} body.jf-login-page.jf-login-benefit:hover{ transform:translateY(-2px); border-color:rgba(244,180,0,.32); background:rgba(244,180,0,.05);
+} body.jf-login-page.jf-login-footer-upgraded{ margin-top:34px; padding:18px 12px 10px; border-top:1px solid rgba(255,255,255,.05);
+} body.jf-login-page.jf-login-footer-grid{ max-width:1280px; margin:0 auto; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; align-items:start;
+} body.jf-login-page.jf-footer-col{ text-align:center; color:#c8cfda;
+} body.jf-login-page:not(.dark).jf-footer-col{ color:#5f6977;
+} body.jf-login-page.jf-footer-title{ color:#f4b400; font-size:14px; font-weight:900; margin-bottom:8px;
+} body.jf-login-page.jf-footer-head{ font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:#9098a6; font-weight:900; margin-bottom:6px;
+} body.jf-login-page:not(.dark).jf-footer-head{ color:#728093;
+} body.jf-login-page.jf-footer-tags{ display:flex; justify-content:center; gap:8px; flex-wrap:wrap; margin-top:16px;
+} body.jf-login-page.jf-footer-tag{ padding:10px 14px; border-radius:999px; border:1px solid rgba(244,180,0,.22); color:#f4b400; font-size:13px; font-weight:900; background:rgba(255,255,255,.02); transition:transform.18s ease, background.18s ease;
+} body.jf-login-page:not(.dark).jf-footer-tag{ background:#fff8e1; color:#8d6400;
+} body.jf-login-page.jf-footer-tag:hover{ transform:translateY(-1px); background:rgba(244,180,0,.05);
+} body.jf-login-page.jf-login-theme-btn{ border-radius:14px !important; border:1px solid rgba(255,255,255,.10) !important; background:rgba(15,17,23,.85) !important; color:#ffffff !important; box-shadow:0 12px 24px rgba(0,0,0,.18); transition:transform.18s ease, border-color.18s ease, box-shadow.18s ease;
+} body.jf-login-page:not(.dark).jf-login-theme-btn{ background:#ffffff !important; color:#1c2028 !important; border-color:rgba(0,0,0,.09) !important;
+} body.jf-login-page.jf-login-theme-btn:hover{ transform:translateY(-1px); border-color:rgba(244,180,0,.28) !important; box-shadow:0 14px 26px rgba(0,0,0,.20);
+} body.jf-login-page.jf-login-divider{ width:66px; height:4px; border-radius:999px; margin:14px auto 0; background:linear-gradient(90deg, #f4b400, #ffca28); box-shadow:0 0 14px rgba(244,180,0,.34);
+} body.jf-login-page.jf-login-glow{ position:absolute; inset:auto; width:200px; height:200px; border-radius:50%; background:radial-gradient(circle, rgba(244,180,0,.16) 0%, rgba(244,180,0,0) 72%); filter:blur(10px); pointer-events:none; z-index:0;
+}
+body.jf-login-page.jf-login-glow.g1{top:120px;left:calc(50% - 330px);}
+body.jf-login-page.jf-login-glow.g2{top:360px;right:calc(50% - 330px);} @keyframes jfCardFloat{ from{opacity:0; transform:translateY(16px) scale(.98);} to{opacity:1; transform:translateY(0) scale(1);}
+} @keyframes jfLoginGlow{ 0%,100%{opacity:.45; transform:translateX(0);} 50%{opacity:.82; transform:translateX(8px);}
+} @media (max-width: 900px){ body.jf-login-page.jf-login-footer-grid{ grid-template-columns:1fr; gap:18px; } body.jf-login-page.jf-login-benefits{ grid-template-columns:1fr; }
+} @media (max-width: 640px){ body.jf-login-page.jf-login-enhanced{ padding:16px 12px 26px; } body.jf-login-page.jf-login-surface{ grid-template-columns:1fr; } body.jf-login-page.jf-login-card-upgraded{ border-radius:20px; } body.jf-login-page.jf-login-hero{ padding:26px 22px 16px; } body.jf-login-page.jf-login-form-wrap{ padding:22px 18px 18px; } body.jf-login-page.jf-login-benefits{ padding:0 18px 20px; }
+}

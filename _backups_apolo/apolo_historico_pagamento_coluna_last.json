@@ -1,0 +1,43 @@
+{
+    "token": "historico_pagamento_coluna_20260606_231746_a55d6794",
+    "files": {
+        "helper": {
+            "original": "C:\\xampp\\htdocs\\app\\core\\helpers\\ApoloHistoricoPagamentos.php",
+            "backup": null,
+            "existed": false
+        },
+        "topo": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\topo.php.topo.historico_pagamento_coluna_20260606_231746_a55d6794.bak",
+            "existed": true
+        },
+        "rodape": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.rodape.historico_pagamento_coluna_20260606_231746_a55d6794.bak",
+            "existed": true
+        }
+    },
+    "applied_at": "2026-06-06T23:17:46+02:00",
+    "messages": [
+        "Helper ApoloHistoricoPagamentos.php criado/atualizado.",
+        "Endpoint de pagamentos instalado no topo.php.",
+        "Coluna Pagamento e filtros instalados no rodape.php."
+    ],
+    "validations": {
+        "helper": {
+            "ok": true,
+            "mode": "php_lint",
+            "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\core\\helpers\\ApoloHistoricoPagamentos.php"
+        },
+        "topo": {
+            "ok": true,
+            "mode": "php_lint",
+            "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\topo.php"
+        },
+        "rodape": {
+            "ok": true,
+            "mode": "php_lint",
+            "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+        }
+    }
+}

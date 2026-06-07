@@ -1,0 +1,13 @@
+{
+    "token": "remover_titulo_logs_20260606_224612_099a5a48",
+    "files": [
+        {
+            "original": "C:\\xampp\\htdocs\\app\\views\\auth\\logs.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\logs.php.logs_title.0.remover_titulo_logs_20260606_224612_099a5a48.bak"
+        }
+    ],
+    "applied_at": "2026-06-06T22:46:12+02:00",
+    "messages": [
+        "Texto removido em: C:\\xampp\\htdocs\\app\\views\\auth\\logs.php"
+    ]
+}

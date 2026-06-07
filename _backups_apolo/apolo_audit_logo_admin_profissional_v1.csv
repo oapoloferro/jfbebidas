@@ -1,0 +1,12 @@
+data_hora,arquivo,status,mensagem
+"2026-06-07 02:43:00","C:\xampp\htdocs\app\views\partials\rodape.php",ERRO,"A√ß√£o inv√°lida."
+"2026-06-07 02:43:02","C:\xampp\htdocs\app\views\partials\rodape.php",ERRO,"Valida√ß√£o PHP falhou ap√≥s aplicar ajuste. Rollback executado. Detalhes: 'php' n∆o Ç reconhecido como um comando interno
+ou externo, um programa oper†vel ou um arquivo em lotes."
+"2026-06-07 02:43:03","C:\xampp\htdocs\app\views\partials\rodape.php",ERRO,"Valida√ß√£o PHP falhou ap√≥s aplicar ajuste. Rollback executado. Detalhes: 'php' n∆o Ç reconhecido como um comando interno
+ou externo, um programa oper†vel ou um arquivo em lotes."
+"2026-06-07 02:43:09","C:\xampp\htdocs\app\views\partials\rodape.php",ERRO,"Valida√ß√£o PHP falhou ap√≥s aplicar ajuste. Rollback executado. Detalhes: 'php' n∆o Ç reconhecido como um comando interno
+ou externo, um programa oper†vel ou um arquivo em lotes."
+"2026-06-07 02:43:10","C:\xampp\htdocs\app\views\partials\rodape.php",ERRO,"Valida√ß√£o PHP falhou ap√≥s aplicar ajuste. Rollback executado. Detalhes: 'php' n∆o Ç reconhecido como um comando interno
+ou externo, um programa oper†vel ou um arquivo em lotes."
+"2026-06-07 02:43:18","C:\xampp\htdocs\app\views\partials\rodape.php",ERRO,"Valida√ß√£o PHP falhou ap√≥s aplicar ajuste. Rollback executado. Detalhes: 'php' n∆o Ç reconhecido como um comando interno
+ou externo, um programa oper†vel ou um arquivo em lotes."

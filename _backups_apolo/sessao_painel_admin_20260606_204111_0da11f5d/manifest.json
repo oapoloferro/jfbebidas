@@ -1,0 +1,32 @@
+{
+    "task": "sessao_painel_admin",
+    "batch_id": "20260606_204111_0da11f5d",
+    "created_at": "2026-06-06T20:41:11+02:00",
+    "root": "C:\\xampp\\htdocs",
+    "files": [
+        {
+            "path": "app\/views\/partials\/topo.php",
+            "absolute_path": "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php",
+            "existed": true,
+            "backup_path": "C:\\xampp\\htdocs\\_backups_apolo\\sessao_painel_admin_20260606_204111_0da11f5d\\app\\views\\partials\\topo.php"
+        },
+        {
+            "path": "app\/views\/partials\/rodape.php",
+            "absolute_path": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+            "existed": true,
+            "backup_path": "C:\\xampp\\htdocs\\_backups_apolo\\sessao_painel_admin_20260606_204111_0da11f5d\\app\\views\\partials\\rodape.php"
+        },
+        {
+            "path": "assets\/js\/jf-sessao.js",
+            "absolute_path": "C:\\xampp\\htdocs\\assets\\js\\jf-sessao.js",
+            "existed": true,
+            "backup_path": "C:\\xampp\\htdocs\\_backups_apolo\\sessao_painel_admin_20260606_204111_0da11f5d\\assets\\js\\jf-sessao.js"
+        },
+        {
+            "path": "assets\/css\/jf-sessao.css",
+            "absolute_path": "C:\\xampp\\htdocs\\assets\\css\\jf-sessao.css",
+            "existed": true,
+            "backup_path": "C:\\xampp\\htdocs\\_backups_apolo\\sessao_painel_admin_20260606_204111_0da11f5d\\assets\\css\\jf-sessao.css"
+        }
+    ]
+}

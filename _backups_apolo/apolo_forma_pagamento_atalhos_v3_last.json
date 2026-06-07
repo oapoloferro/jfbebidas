@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.forma_pagamento_atalhos_v3_20260607_004250_c97d7d3a.bak",
+    "token": "forma_pagamento_atalhos_v3_20260607_004250_c97d7d3a",
+    "applied_at": "2026-06-07T00:42:50+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\categoria\\editar.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\editar.php.categoria_editar_design_20260606_211624_b6ca9bf1.bak",
+    "token": "categoria_editar_design_20260606_211624_b6ca9bf1",
+    "applied_at": "2026-06-06T21:16:24+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\categoria\\editar.php"
+    }
+}

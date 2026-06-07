@@ -1,0 +1,2 @@
+data_hora,arquivo,status,mensagem
+"2026-06-07 04:19:35","C:\xampp\htdocs\app\core\helpers\ApoloNotificacoes.php | C:\xampp\htdocs\app\views\partials\topo.php | C:\xampp\htdocs\app\views\partials\rodape.php",SUCESSO,"Sino de notificações aplicado. Batch: 20260607_041934_d3d14f3f"

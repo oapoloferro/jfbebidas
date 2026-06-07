@@ -1,0 +1,71 @@
+/* ========================================================= JF Bebidas - Melhorias completas do PDV ========================================================= */ body.jf-pdv-page.pdv-hero-card,
+body.jf-pdv-page.pdv-search-card,
+body.jf-pdv-page.pdv-order-card { background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015)); border: 1px solid rgba(255,255,255,.08); border-radius: 18px; box-shadow: 0 18px 42px rgba(0,0,0,.22);
+} body.jf-pdv-page.pdv-hero-card { padding: 20px 22px;
+} body.jf-pdv-page.pdv-hero-head { display: grid; grid-template-columns: auto 1fr auto; gap: 16px; align-items: center;
+} body.jf-pdv-page.pdv-beer-badge { width: 56px; height: 56px; border-radius: 16px; display: inline-flex; align-items: center; justify-content: center; background: linear-gradient(180deg, #ffca1a, #f0b400); box-shadow: 0 16px 28px rgba(255, 184, 0,.18), 0 0 0 1px rgba(255, 184, 0,.24) inset; color: #111;
+} body.jf-pdv-page.pdv-beer-badge svg { width: 26px; height: 26px; stroke: #111;
+} body.jf-pdv-page.pdv-hero-title { font-size: 20px; font-weight: 900; color: var(--tx); line-height: 1.1; margin: 0 0 4px;
+} body.jf-pdv-page.pdv-hero-subtitle { color: var(--tx-soft); font-size: 13px; line-height: 1.4;
+} body.jf-pdv-page.pdv-clock-box { min-width: 108px; padding: 14px 16px; border-radius: 14px; border: 1px solid rgba(255,255,255,.08); background: rgba(255,255,255,.02); text-align: center;
+} body.jf-pdv-page.pdv-clock-box small { display: inline-flex; align-items: center; gap: 6px; color: var(--tx-soft); font-size: 11px; letter-spacing:.04em; text-transform: uppercase; font-weight: 800;
+} body.jf-pdv-page.pdv-clock-box strong { display: block; margin-top: 8px; color: var(--primary); font-size: 26px; line-height: 1; font-weight: 900;
+} body.jf-pdv-page.pdv-main-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(340px,.65fr); gap: 20px; align-items: start;
+} body.jf-pdv-page.pdv-search-card,
+body.jf-pdv-page.pdv-order-card { padding: 18px;
+} body.jf-pdv-page.pdv-search-row { display: grid; grid-template-columns: minmax(0,1fr) 150px; gap: 12px; align-items: stretch; margin-bottom: 14px;
+} body.jf-pdv-page.pdv-search-input-wrap { position: relative;
+} body.jf-pdv-page.pdv-search-input-wrap svg { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 18px; height: 18px; stroke: var(--primary); color: var(--primary); pointer-events: none;
+} body.jf-pdv-page.pdv-search-input-wrap input { padding-left: 48px !important;
+} body.jf-pdv-page.pdv-search-row button,
+body.jf-pdv-page.pdv-search-row.bs { display: inline-flex !important; align-items: center; justify-content: center; gap: 8px; font-weight: 900 !important;
+} body.jf-pdv-page.pdv-search-row button svg,
+body.jf-pdv-page.pdv-search-row.bs svg { width: 15px; height: 15px; stroke: #111; color: #111;
+} body.jf-pdv-page.pdv-search-hint { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 12px 14px; border-radius: 14px; background: rgba(255,184,0,.04); border: 1px solid rgba(255,184,0,.16); color: var(--tx-soft); font-size: 12px; margin-bottom: 16px;
+} body.jf-pdv-page.pdv-search-hint strong { color: var(--tx);
+} body.jf-pdv-page.pdv-search-hint kbd { display: inline-flex; align-items: center; justify-content: center; min-height: 22px; min-width: 30px; padding: 0 7px; border-radius: 6px; border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.06); color: var(--tx); font-size: 10px; font-weight: 800;
+} body.jf-pdv-page.pdv-product-area { min-height: 330px; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; align-content: start;
+} body.jf-pdv-page.pdv-product-area.produto-card,
+body.jf-pdv-page.pdv-product-area.produto-item,
+body.jf-pdv-page.pdv-product-area.card-produto { position: relative; border-radius: 16px !important; border: 1px solid rgba(255,255,255,.08) !important; background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.012)) !important; overflow: hidden; transition: transform.14s ease, border-color.14s ease, box-shadow.14s ease;
+} body.jf-pdv-page.pdv-product-area.produto-card:hover,
+body.jf-pdv-page.pdv-product-area.produto-item:hover,
+body.jf-pdv-page.pdv-product-area.card-produto:hover { transform: translateY(-2px); border-color: rgba(255,184,0,.28) !important; box-shadow: 0 14px 28px rgba(0,0,0,.18);
+} body.jf-pdv-page.pdv-product-area.jf-highlight-found { border-color: rgba(255,184,0,.48) !important; box-shadow: 0 0 0 2px rgba(255,184,0,.12), 0 16px 30px rgba(255,184,0,.12) !important;
+} body.jf-pdv-page.pdv-order-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px;
+} body.jf-pdv-page.pdv-order-title-wrap { display: inline-flex; align-items: center; gap: 10px; min-width: 0;
+} body.jf-pdv-page.pdv-order-title-wrap.title-icon { color: var(--primary); display: inline-flex; flex: 0 0 auto;
+} body.jf-pdv-page.pdv-order-title-wrap.title-icon svg { width: 20px; height: 20px;
+} body.jf-pdv-page.pdv-order-title-wrap.title-text { font-size: 17px; line-height: 1; font-weight: 900; color: var(--tx);
+} body.jf-pdv-page.pdv-order-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 26px; height: 26px; border-radius: 999px; padding: 0 8px; background: var(--primary); color: #111; font-size: 12px; line-height: 1; font-weight: 900; box-shadow: 0 10px 18px rgba(255,184,0,.15);
+} body.jf-pdv-page.pdv-order-head-note { color: var(--primary); opacity:.92; display: inline-flex;
+} body.jf-pdv-page.pdv-order-meta { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,.06); background: rgba(255,255,255,.02); margin-bottom: 12px; color: var(--tx-soft); font-size: 12px;
+} body.jf-pdv-page.pdv-order-meta strong { color: var(--tx);
+} body.jf-pdv-page.pdv-order-item { border-radius: 14px; border: 1px solid rgba(255,255,255,.08); background: linear-gradient(180deg, rgba(255,255,255,.024), rgba(255,255,255,.012)); padding: 14px; margin-bottom: 12px;
+} body.jf-pdv-page.pdv-order-item:hover { border-color: rgba(255,184,0,.18); box-shadow: 0 12px 24px rgba(0,0,0,.16);
+} body.jf-pdv-page.pdv-order-top { display: flex; align-items: start; justify-content: space-between; gap: 12px;
+} body.jf-pdv-page.pdv-order-name { color: var(--tx); font-size: 14px; font-weight: 800; line-height: 1.3; margin: 0 0 4px;
+} body.jf-pdv-page.pdv-order-sub { color: var(--tx-soft); font-size: 12px; line-height: 1.35;
+} body.jf-pdv-page.pdv-order-remove { color: var(--primary); opacity:.9; cursor: pointer; text-decoration: none; font-size: 18px; line-height: 1;
+} body.jf-pdv-page.pdv-order-controls { display: grid; grid-template-columns: 116px 1fr; gap: 12px; align-items: end; margin-top: 12px;
+} body.jf-pdv-page.pdv-order-field { display: grid; gap: 6px;
+} body.jf-pdv-page.pdv-order-field label { font-size: 10px; line-height: 1; font-weight: 800; letter-spacing:.04em; text-transform: uppercase; color: var(--tx-soft);
+} body.jf-pdv-page.pdv-qty-wrap { display: grid; grid-template-columns: 34px 1fr 34px; gap: 6px; align-items: center;
+} body.jf-pdv-page.pdv-fast-btn { width: 34px; height: 34px; border: 1px solid rgba(255,255,255,.10); border-radius: 10px; background: rgba(255,255,255,.02); color: var(--tx); font-size: 18px; font-weight: 900; cursor: pointer; transition:.12s ease; line-height: 1; padding: 0;
+} body.jf-pdv-page.pdv-fast-btn:hover { background: rgba(255,184,0,.08); border-color: rgba(255,184,0,.34); color: var(--primary); transform: translateY(-1px);
+} body.jf-pdv-page.pdv-qty-input,
+body.jf-pdv-page.pdv-price-input { width: 100%; min-height: 34px; border-radius: 10px; border: 1px solid rgba(255,255,255,.10); background: rgba(0,0,0,.22); color: var(--tx); padding: 0 10px; font-weight: 800; outline: none;
+} body.jf-pdv-page.pdv-qty-input { text-align: center;
+} body.jf-pdv-page.pdv-qty-input:hover,
+body.jf-pdv-page.pdv-qty-input:focus,
+body.jf-pdv-page.pdv-price-input:hover,
+body.jf-pdv-page.pdv-price-input:focus { border-color: rgba(255,184,0,.36); box-shadow: 0 0 0 3px rgba(255,184,0,.08);
+} body.jf-pdv-page.pdv-item-total { display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin-top: 10px; color: var(--tx-soft); font-size: 13px;
+} body.jf-pdv-page.pdv-item-total strong { color: var(--tx); font-size: 24px; font-weight: 900;
+} body.jf-pdv-page.pdv-summary { margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.08); display: grid; gap: 8px;
+} body.jf-pdv-page.pdv-summary-line { display: flex; align-items: center; justify-content: space-between; gap: 10px; color: var(--tx-soft); font-size: 13px;
+} body.jf-pdv-page.pdv-summary-line strong { color: var(--tx);
+} body.jf-pdv-page.pdv-summary-line.total strong:last-child { color: var(--primary); font-size: 20px; font-weight: 900;
+} @media (max-width: 960px) { body.jf-pdv-page.pdv-main-grid { grid-template-columns: 1fr; }
+} @media (max-width: 760px) { body.jf-pdv-page.pdv-hero-head { grid-template-columns: auto 1fr; } body.jf-pdv-page.pdv-clock-box { grid-column: 1 / -1; } body.jf-pdv-page.pdv-search-row { grid-template-columns: 1fr; } body.jf-pdv-page.pdv-order-controls { grid-template-columns: 1fr; }
+}

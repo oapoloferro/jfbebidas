@@ -1,0 +1,2 @@
+[2026-06-07 03:56:28] ERRO: Validação PHP falhou em topo. Saída: [Sat Jun 06 22:56:28.866148 2026] [mpm_winnt:crit] [pid 6844:tid 424] AH02965: Child: Unable to retrieve my generation from the parent
+[2026-06-07 04:02:08] AJUSTE APLICADO: 20260607_040206_7408023f

@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.logs_tabela_melhorada_20260606_225703_a31719ac.bak",
+    "token": "logs_tabela_melhorada_20260606_225703_a31719ac",
+    "applied_at": "2026-06-06T22:57:03+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

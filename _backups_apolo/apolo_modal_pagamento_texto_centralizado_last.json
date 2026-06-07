@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.modal_pagamento_texto_centralizado_20260607_005907_63ae2c8a.bak",
+    "token": "modal_pagamento_texto_centralizado_20260607_005907_63ae2c8a",
+    "applied_at": "2026-06-07T00:59:07+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

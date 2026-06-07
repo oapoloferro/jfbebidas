@@ -1,0 +1,61 @@
+/* ========================================================= JF Bebidas - Lista de produtos: ações/status/efeitos claro ========================================================= */ /* Remove visualmente qualquer botão Vender que ainda apareça por cache/JS antigo */.jf-vender-removido,.jf-acao-vender-removida { display: none !important;
+} /* Remove status duplicado dentro da coluna Categoria */.jf-categoria-status-removido,
+td.jf-categoria-col.jf-prod-status-cell,
+td.jf-categoria-col.jf-prod-status-badges,
+td.jf-categoria-col.jf-prod-badge { display: none !important;
+} /* Deixa Categoria limpa, sem segundo status */
+td.jf-categoria-col { vertical-align: middle !important;
+} td.jf-categoria-col.jf-categoria-texto { display: inline-flex !important; align-items: center !important; min-height: 24px !important;
+} /* Coluna de ações só com Editar/Excluir, alinhada */
+td.jf-acoes-col { white-space: nowrap !important;
+} td.jf-acoes-col a,
+td.jf-acoes-col button,
+td.jf-acoes-col input[type="submit"],
+td.jf-acoes-col input[type="button"] { margin-right: 7px !important;
+} td.jf-acoes-col a:last-child,
+td.jf-acoes-col button:last-child,
+td.jf-acoes-col input:last-child { margin-right: 0 !important;
+} /* Efeitos no tema claro: mais próximo do tema escuro, mas sem pesar */
+body:not(.dark).jf-produtos-lista-unificada,
+body:not(.dark).jf-prod-list-card-final,
+body:not(.dark).bx,
+body:not(.dark).cd,
+body:not(.dark).card,
+body:not(.dark).form-card { transition: transform.18s ease, border-color.18s ease, box-shadow.18s ease, background-color.18s ease !important;
+} /* Tabela/lista com presença visual no tema claro */
+body:not(.dark) table { border: 1px solid rgba(20,20,20,.12) !important; box-shadow: 0 12px 28px rgba(0,0,0,.055), inset 0 1px 0 rgba(255,255,255,.88) !important;
+} /* Linhas com efeito interativo mais perceptível */
+body:not(.dark) table tbody tr { transition: transform.16s ease, background-color.16s ease, box-shadow.16s ease, border-color.16s ease !important;
+} body:not(.dark) table tbody tr:hover { background: linear-gradient(90deg, rgba(255,184,0,.075), rgba(255,255,255,.86)) !important; box-shadow: inset 3px 0 0 rgba(255,184,0,.78), 0 6px 16px rgba(0,0,0,.045) !important;
+} /* Células no tema claro com divisória suave */
+body:not(.dark) table td { border-bottom: 1px solid rgba(20,20,20,.075) !important;
+} /* Ações: Editar e Excluir com interação */
+body:not(.dark) td.jf-acoes-col a,
+body:not(.dark) td.jf-acoes-col button,
+body:not(.dark) td.jf-acoes-col input[type="button"],
+body:not(.dark) td.jf-acoes-col input[type="submit"] { transition: transform.16s ease, box-shadow.16s ease, border-color.16s ease, filter.16s ease !important;
+} body:not(.dark) td.jf-acoes-col a:hover,
+body:not(.dark) td.jf-acoes-col button:hover,
+body:not(.dark) td.jf-acoes-col input[type="button"]:hover,
+body:not(.dark) td.jf-acoes-col input[type="submit"]:hover { transform: translateY(-1px) !important; box-shadow: 0 8px 18px rgba(0,0,0,.08) !important; filter: brightness(1.025) saturate(1.04) !important;
+} /* Cards/blocos em tema claro com animação equivalente ao dark */
+body:not(.dark).bx:hover,
+body:not(.dark).cd:hover,
+body:not(.dark).card:hover,
+body:not(.dark).form-card:hover,
+body:not(.dark).jf-prod-list-card-final:hover,
+body:not(.dark).jf-produtos-lista-unificada:hover { border-color: rgba(255,184,0,.45) !important; box-shadow: 0 16px 34px rgba(0,0,0,.09), 0 0 0 3px rgba(255,184,0,.055), inset 0 1px 0 rgba(255,255,255,.92) !important;
+} /* Cabeçalho da tabela no tema claro com pequeno brilho */
+body:not(.dark) table thead th { transition: background-color.18s ease, color.18s ease !important;
+} body:not(.dark) table thead tr:hover th { background: rgba(255,184,0,.08) !important;
+} /* Badges da coluna Status continuam visíveis */
+td.jf-status-col.jf-prod-badge,
+td.jf-status-col.jf-prod-status-cell,
+td.jf-status-col.jf-prod-status-badges { display: inline-flex !important;
+} /* Garante que Status oficial fique organizado */
+td.jf-status-col { vertical-align: middle !important;
+} td.jf-status-col.jf-prod-status-cell,
+td.jf-status-col.jf-prod-status-badges { margin-top: 0 !important;
+} /* Acessibilidade */
+@media (prefers-reduced-motion: reduce) { body:not(.dark) table tbody tr, body:not(.dark).bx, body:not(.dark).cd, body:not(.dark).card, body:not(.dark).form-card { transition: none !important; } body:not(.dark) table tbody tr:hover, body:not(.dark) td.jf-acoes-col a:hover, body:not(.dark) td.jf-acoes-col button:hover { transform: none !important; }
+}

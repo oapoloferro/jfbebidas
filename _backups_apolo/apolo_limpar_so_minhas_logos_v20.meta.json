@@ -1,0 +1,15 @@
+{
+    "files": {
+        "topo": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\topo.php.antes_limpar_so_minhas_logos_v20_topo.20260607_034244.bak"
+        },
+        "rodape": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.antes_limpar_so_minhas_logos_v20_rodape.20260607_034244.bak"
+        }
+    },
+    "removed_top_apolo_blocks": 1,
+    "removed_rodape_apolo_blocks": 1,
+    "applied_at": "2026-06-07T03:42:46+02:00"
+}

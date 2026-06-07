@@ -1,0 +1,44 @@
+{
+    "script": "apolo_pente_fino_controller_view_error_v1",
+    "batch": "pente_fino_controller_view_error_v1_20260607_082506_bea357f1",
+    "created_at": "2026-06-07T08:25:07+02:00",
+    "target": "C:\\xampp\\htdocs\\app\\core\\controller.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\pente_fino_controller_view_error_v1_20260607_082506_bea357f1\\controller.php.antes_view_error.bak",
+    "before": {
+        "bytes": 1362,
+        "kb": 1.33,
+        "lines": 45,
+        "exposes_paths": true,
+        "has_view_logger": false,
+        "has_generic_view_error": false,
+        "sha1": "26d679bb2e1bb20a4545ec008124bfa402eba4ca"
+    },
+    "after": {
+        "bytes": 1608,
+        "kb": 1.57,
+        "lines": 50,
+        "exposes_paths": false,
+        "has_view_logger": true,
+        "has_generic_view_error": true,
+        "sha1": "14bd86967c118feccdc28f275feebf012a7ea81e"
+    },
+    "stats": {
+        "view_replaced": 1,
+        "logger_inserted": 0
+    },
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "binary": "C:\\xampp\\php\\php.exe",
+        "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apo98E4.tmp.php"
+    },
+    "changes": [
+        "Controller::view() não mostra mais caminhos internos na tela.",
+        "Erros de view agora são registrados em logs/view_errors_YYYY-MM.log.",
+        "Mensagem ao usuário foi trocada para erro genérico.",
+        "Adicionada validação simples contra view vazia ou com .. no nome.",
+        "extract($data) foi mantido por compatibilidade.",
+        "Backup completo criado antes da escrita.",
+        "Validação PHP executada após alteração."
+    ]
+}

@@ -1,0 +1,88 @@
+{
+    "script": "apolo_remover_todos_headers_paginas_v5",
+    "batch": "remover_todos_headers_paginas_v5_20260607_192418_9428fa02",
+    "created_at": "2026-06-07T19:24:19+02:00",
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\remover_todos_headers_paginas_v5_20260607_192418_9428fa02\\rodape.php.antes_remover_todos_headers_v5.bak",
+    "before": {
+        "bytes": 234758,
+        "kb": 229.26,
+        "lines": 6721,
+        "style_blocks": 18,
+        "script_blocks": 24,
+        "apolo_markers": 38,
+        "has_old_header": false,
+        "has_restaurado_v2": false,
+        "has_minimal_v3": false,
+        "has_minimal_v4": true,
+        "has_remove_all_v5": false,
+        "sha1": "21439cb27d7bfeef51d5e070755d29384efe7eb1"
+    },
+    "after": {
+        "bytes": 232207,
+        "kb": 226.76,
+        "lines": 6626,
+        "style_blocks": 18,
+        "script_blocks": 24,
+        "apolo_markers": 38,
+        "has_old_header": false,
+        "has_restaurado_v2": false,
+        "has_minimal_v3": false,
+        "has_minimal_v4": false,
+        "has_remove_all_v5": true,
+        "sha1": "95bdca0b07a5da0bd1c431994ae95210857df657"
+    },
+    "removed_header_blocks": [
+        {
+            "marker": "APOLO_HEADERS_ESTOQUE_V7",
+            "removed_blocks": 0
+        },
+        {
+            "marker": "APOLO_HEADERS_PAGINAS_RESTAURADO_V2",
+            "removed_blocks": 0
+        },
+        {
+            "marker": "APOLO_HEADERS_PAGINAS_MINIMALISTA_V3",
+            "removed_blocks": 0
+        },
+        {
+            "marker": "APOLO_HEADERS_PAGINAS_MINIMAL_V3",
+            "removed_blocks": 0
+        },
+        {
+            "marker": "APOLO_HEADERS_PAGINAS_MINIMALISTA_SEM_CAIXA_V4",
+            "removed_blocks": 1
+        },
+        {
+            "marker": "APOLO_REMOVER_TODOS_HEADERS_PAGINAS_V5",
+            "removed_blocks": 0
+        }
+    ],
+    "protected_markers_checked": [
+        "APOLO_MANTER_SESSAO_JS",
+        "APOLO_HISTORICO_INSIGHTS_UI",
+        "APOLO_CORRIGIR_FILTROS_HISTORICO",
+        "APOLO_HISTORICO_PAGAMENTO_COLUNA",
+        "APOLO_QUANTIDADE_DIGITACAO_SEM_REFRESH",
+        "APOLO_FORMA_PAGAMENTO_ESTILO_NOVO_V4",
+        "APOLO_PAGAMENTO_V4_BLOQUEIO_SEM_PRODUTO",
+        "APOLO_MODAL_PAGAMENTO_ALINHAMENTO",
+        "APOLO_CAIXA_FINALIZAR_VENDA_V1",
+        "APOLO_PRODUTOS_LAYOUT_ZERO_V4",
+        "APOLO_NOTIFICACOES_SINO_V2"
+    ],
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "binary": "C:\\xampp\\php\\php.exe",
+        "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apo3E1.tmp.php"
+    },
+    "changes": [
+        "Removidos blocos antigos/customizados de header do rodape.php.",
+        "Instalado apenas um script invisível para remover textos antigos de cabeçalho que venham das views.",
+        "Não cria header novo.",
+        "Não altera Caixa, produtos, venda, pagamento, histórico, notificações, banco, controllers ou models.",
+        "Backup completo criado antes da escrita.",
+        "Validação PHP executada após alteração."
+    ]
+}

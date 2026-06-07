@@ -1,0 +1,62 @@
+{
+    "script": "jf_icones_instantaneos_sino_v4",
+    "batch": "20260607_044940_24cc8c32",
+    "created_at": "2026-06-07T04:49:40+02:00",
+    "files": {
+        "topo": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_jf_icones_instantaneos_v4\\20260607_044940_24cc8c32\\topo.php.topo.bak"
+        },
+        "rodape": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_jf_icones_instantaneos_v4\\20260607_044940_24cc8c32\\rodape.php.rodape.bak"
+        }
+    },
+    "stats": {
+        "topo": {
+            "marked_blocks_removed_0": 0,
+            "marked_blocks_removed_1": 1,
+            "marked_blocks_removed_2": 0,
+            "marked_blocks_removed_3": 0,
+            "marked_blocks_removed_4": 0,
+            "marked_blocks_removed_5": 0,
+            "marked_blocks_removed_6": 0,
+            "marked_blocks_removed_7": 0,
+            "marked_blocks_removed_8": 0,
+            "old_bell_buttons_removed": 0,
+            "critical_css_inserted": 1,
+            "nav_icon_venda_pdv": 1,
+            "nav_icon_produto_index": 1,
+            "nav_icon_compra_index": 1,
+            "nav_icon_categoria_index": 1,
+            "nav_icon_usuario_index": 1,
+            "nav_icon_auth_logs": 1,
+            "nav_icon_usuario_minhaConta": 1,
+            "theme_button_patched": 1,
+            "logout_icon_patched_1": 1,
+            "bell_inserted_before_logout": 1
+        },
+        "rodape": {
+            "marked_blocks_removed_0": 0,
+            "marked_blocks_removed_1": 0,
+            "marked_blocks_removed_2": 0,
+            "marked_blocks_removed_3": 0,
+            "marked_blocks_removed_4": 1,
+            "marked_blocks_removed_5": 0,
+            "marked_blocks_removed_6": 0,
+            "marked_blocks_removed_7": 0,
+            "marked_blocks_removed_8": 0,
+            "ui_inserted_before_body": 1
+        }
+    },
+    "validations": {
+        "topo": {
+            "ok": true,
+            "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\jf_5D52.tmp.php"
+        },
+        "rodape": {
+            "ok": true,
+            "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\jf_5E4D.tmp.php"
+        }
+    }
+}

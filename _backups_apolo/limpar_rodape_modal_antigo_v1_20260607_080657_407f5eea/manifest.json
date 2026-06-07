@@ -1,0 +1,82 @@
+{
+    "script": "apolo_limpar_rodape_modal_antigo_v1",
+    "batch": "limpar_rodape_modal_antigo_v1_20260607_080657_407f5eea",
+    "created_at": "2026-06-07T08:06:58+02:00",
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\limpar_rodape_modal_antigo_v1_20260607_080657_407f5eea\\rodape.php.antes_limpar_modal_antigo.bak",
+    "before": {
+        "bytes": 322093,
+        "kb": 314.54,
+        "lines": 9152,
+        "style_blocks": 31,
+        "script_blocks": 31,
+        "link_tags": 1,
+        "apolo_markers": 64,
+        "sha1": "1869e97aafec1d50a9a9addcefe2bc47d68a3664"
+    },
+    "after": {
+        "bytes": 300533,
+        "kb": 293.49,
+        "lines": 8653,
+        "style_blocks": 27,
+        "script_blocks": 30,
+        "link_tags": 1,
+        "apolo_markers": 56,
+        "sha1": "535e4483d63973a0ff3885e41801c27c7b881b3f"
+    },
+    "removed": [
+        {
+            "marker": "APOLO_MODAL_TITULO_FINALIZAR_PRATA_V3",
+            "line_start_before": 6471,
+            "line_end_before": 6707,
+            "kb_removed": 9.16,
+            "bytes_removed": 9377
+        },
+        {
+            "marker": "APOLO_MODAL_TITULO_BRANCO_SOLIDO",
+            "line_start_before": 6473,
+            "line_end_before": 6519,
+            "kb_removed": 2.19,
+            "bytes_removed": 2247
+        },
+        {
+            "marker": "APOLO_MODAL_ICONE_BRANCO_CHECK_AMARELO",
+            "line_start_before": 6481,
+            "line_end_before": 6544,
+            "kb_removed": 2.97,
+            "bytes_removed": 3037
+        },
+        {
+            "marker": "APOLO_MODAL_TITULO_BRANCO_LARANJA_BORDAS_CLARO",
+            "line_start_before": 6911,
+            "line_end_before": 7065,
+            "kb_removed": 6.74,
+            "bytes_removed": 6899
+        }
+    ],
+    "not_found": [],
+    "protected_markers_checked": [
+        "APOLO_CAIXA_FINALIZAR_VENDA_V1",
+        "APOLO_FORMA_PAGAMENTO_ESTILO_NOVO_V4",
+        "APOLO_MODAL_TITULO_ESCURO_BORDAS_PAGAMENTO",
+        "APOLO_MODAL_CLARO_BORDAS_EFEITOS",
+        "APOLO_MODAL_FINALIZAR_MODO_CLARO",
+        "APOLO_PRODUTOS_LAYOUT_ZERO_V4",
+        "APOLO_NOTIFICACOES_SINO_V2",
+        "APOLO_HISTORICO_INSIGHTS_UI",
+        "APOLO_HISTORICO_PAGAMENTO_COLUNA"
+    ],
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "binary": "C:\\xampp\\php\\php.exe",
+        "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apoFAF9.tmp.php"
+    },
+    "changes": [
+        "Removidas apenas versões antigas de título/ícone do modal.",
+        "Preservada a versão mais recente APOLO_MODAL_TITULO_ESCURO_BORDAS_PAGAMENTO.",
+        "Não alterou produtos, carrinho, finalização de venda, notificações ou histórico.",
+        "Backup completo criado antes da escrita.",
+        "Validação PHP executada após a limpeza."
+    ]
+}

@@ -1,0 +1,503 @@
+{
+    "script": "apolo_diagnostico_pente_fino_v1",
+    "batch": "20260607_060145_d537f5ee",
+    "generated_at": "2026-06-07 06:01:45",
+    "root": "C:\\xampp\\htdocs",
+    "summary": {
+        "CRITICO": 0,
+        "CRÍTICO": 0,
+        "ALTO": 3,
+        "MEDIO": 10,
+        "MÉDIO": 0,
+        "BAIXO": 17,
+        "INFO": 1
+    },
+    "notes": [
+        "Pastas de backup encontradas: _backups_apolo, _backups_credito_apolo_ferro, _backups_hardening_jf, _backups_jf_icones_instantaneos_v4, _backups_jf_logo_fixa_v3, _backups_jf_logo_inline_v4, _backups_jf_logo_limpa, _backups_jf_notificacoes_sino_v2, _backups_jf_notificacoes_v1, _backups_troco_virgula, _backups_visual_login_apolo_v2",
+        "rodape.php: 34 bloco(s) <style>, 33 bloco(s) <script>, 74 marcador(es) APOLO.",
+        "topo.php: 21 referência(s) a logo/topbar.",
+        "login.php: 4 bloco(s) <style>, 6 marcador(es) APOLO.",
+        "notifications.json: 67 notificação(ões), 33 online, 32 offline."
+    ],
+    "inventory": [
+        {
+            "file": "index.php",
+            "exists": true,
+            "size_kb": 0.75,
+            "lines": 16
+        },
+        {
+            "file": "config/database.php",
+            "exists": true,
+            "size_kb": 0.39,
+            "lines": 4
+        },
+        {
+            "file": "config/empresa.php",
+            "exists": true,
+            "size_kb": 1.74,
+            "lines": 67
+        },
+        {
+            "file": "app/core/app.php",
+            "exists": true,
+            "size_kb": 3.98,
+            "lines": 133
+        },
+        {
+            "file": "app/core/controller.php",
+            "exists": true,
+            "size_kb": 1.33,
+            "lines": 45
+        },
+        {
+            "file": "app/core/model.php",
+            "exists": true,
+            "size_kb": 0.15,
+            "lines": 4
+        },
+        {
+            "file": "app/core/helpers/auth.php",
+            "exists": true,
+            "size_kb": 15.89,
+            "lines": 563
+        },
+        {
+            "file": "app/core/helpers/helpers.php",
+            "exists": true,
+            "size_kb": 1.59,
+            "lines": 25
+        },
+        {
+            "file": "app/core/helpers/cookie.php",
+            "exists": true,
+            "size_kb": 0.9,
+            "lines": 4
+        },
+        {
+            "file": "app/core/helpers/ApoloNotificacoes.php",
+            "exists": true,
+            "size_kb": 24.02,
+            "lines": 769
+        },
+        {
+            "file": "app/core/helpers/ApoloHistoricoInsights.php",
+            "exists": true,
+            "size_kb": 13,
+            "lines": 403
+        },
+        {
+            "file": "app/core/helpers/ApoloHistoricoPagamentos.php",
+            "exists": true,
+            "size_kb": 8.6,
+            "lines": 254
+        },
+        {
+            "file": "app/core/helpers/produtostatus.php",
+            "exists": true,
+            "size_kb": 12.1,
+            "lines": 389
+        },
+        {
+            "file": "app/core/controllers/authcontroller.php",
+            "exists": true,
+            "size_kb": 2.67,
+            "lines": 3
+        },
+        {
+            "file": "app/core/controllers/produtocontroller.php",
+            "exists": true,
+            "size_kb": 7.62,
+            "lines": 211
+        },
+        {
+            "file": "app/core/controllers/vendacontroller.php",
+            "exists": true,
+            "size_kb": 9.06,
+            "lines": 258
+        },
+        {
+            "file": "app/core/controllers/compracontroller.php",
+            "exists": true,
+            "size_kb": 2.61,
+            "lines": 78
+        },
+        {
+            "file": "app/core/controllers/categoriacontroller.php",
+            "exists": true,
+            "size_kb": 2.99,
+            "lines": 96
+        },
+        {
+            "file": "app/core/controllers/usuariocontroller.php",
+            "exists": true,
+            "size_kb": 5.1,
+            "lines": 146
+        },
+        {
+            "file": "app/models/produto.php",
+            "exists": true,
+            "size_kb": 3.35,
+            "lines": 3
+        },
+        {
+            "file": "app/models/venda.php",
+            "exists": true,
+            "size_kb": 4.52,
+            "lines": 89
+        },
+        {
+            "file": "app/models/compra.php",
+            "exists": true,
+            "size_kb": 1.51,
+            "lines": 56
+        },
+        {
+            "file": "app/models/categoria.php",
+            "exists": true,
+            "size_kb": 2.02,
+            "lines": 3
+        },
+        {
+            "file": "app/models/usuario.php",
+            "exists": true,
+            "size_kb": 2.12,
+            "lines": 4
+        },
+        {
+            "file": "app/models/estatistica.php",
+            "exists": true,
+            "size_kb": 4.23,
+            "lines": 109
+        },
+        {
+            "file": "app/views/partials/topo.php",
+            "exists": true,
+            "size_kb": 16.78,
+            "lines": 479
+        },
+        {
+            "file": "app/views/partials/rodape.php",
+            "exists": true,
+            "size_kb": 327,
+            "lines": 9545
+        },
+        {
+            "file": "app/views/auth/login.php",
+            "exists": true,
+            "size_kb": 36.05,
+            "lines": 1252
+        },
+        {
+            "file": "app/views/auth/logs.php",
+            "exists": true,
+            "size_kb": 11.79,
+            "lines": 203
+        },
+        {
+            "file": "app/views/venda/pdv.php",
+            "exists": true,
+            "size_kb": 122.69,
+            "lines": 1561
+        },
+        {
+            "file": "app/views/venda/comprovante.php",
+            "exists": true,
+            "size_kb": 6.87,
+            "lines": 78
+        },
+        {
+            "file": "app/views/compra/index.php",
+            "exists": true,
+            "size_kb": 47.53,
+            "lines": 1148
+        },
+        {
+            "file": "app/views/dashboard.php",
+            "exists": true,
+            "size_kb": 16.4,
+            "lines": 211
+        }
+    ],
+    "issues": [
+        {
+            "rank": 4,
+            "severity": "ALTO",
+            "area": "Produto",
+            "file": "app/core/controllers/produtocontroller.php",
+            "title": "Remover imagem pode não funcionar",
+            "detail": "O controller define imagemFinal como null ao remover, mas o model atual costuma interpretar null como “não alterar imagem”.",
+            "recommendation": "Ajustar Produto::atualizar para aceitar flag explícita de remoção ou sentinel, evitando ambiguidade entre manter e apagar imagem."
+        },
+        {
+            "rank": 4,
+            "severity": "ALTO",
+            "area": "Produto",
+            "file": "app/models/produto.php",
+            "title": "Model não diferencia manter imagem de apagar imagem",
+            "detail": "Produto::atualizar só altera a coluna imagem quando $imagem !== null.",
+            "recommendation": "Refatorar assinatura para $alterarImagem = false, $imagem = null; quando remover, gravar imagem=NULL."
+        },
+        {
+            "rank": 4,
+            "severity": "ALTO",
+            "area": "Upload",
+            "file": "app/core/controllers/produtocontroller.php",
+            "title": "Upload valida só extensão",
+            "detail": "O upload de imagem aceita jpg/png/webp pelo nome/extensão, sem validação MIME real.",
+            "recommendation": "Adicionar validação por finfo_file ou getimagesize, limite de tamanho e diretório garantido."
+        },
+        {
+            "rank": 3,
+            "severity": "MEDIO",
+            "area": "Histórico",
+            "file": "app/models/compra.php",
+            "title": "Histórico sem paginação/limite",
+            "detail": "Compra::listar retorna todos os registros.",
+            "recommendation": "Adicionar paginação ou limite com filtros para evitar lentidão quando o histórico crescer."
+        },
+        {
+            "rank": 3,
+            "severity": "MEDIO",
+            "area": "Notificações",
+            "file": "app/core/helpers/ApoloNotificacoes.php",
+            "title": "Heartbeat pode gerar entra/sai demais",
+            "detail": "O offline parece ser marcado após cerca de 75 segundos sem heartbeat.",
+            "recommendation": "Aumentar janela, reduzir ruído e não notificar offline em refresh curto."
+        },
+        {
+            "rank": 3,
+            "severity": "MEDIO",
+            "area": "Notificações",
+            "file": "app/storage/apolo_notificacoes/notifications.json",
+            "title": "Notificações dominadas por online/offline",
+            "detail": "Total: 67; online/offline: 65.",
+            "recommendation": "Reduzir notificações de presença e priorizar eventos úteis: venda, estoque baixo, login falho e metas."
+        },
+        {
+            "rank": 3,
+            "severity": "MEDIO",
+            "area": "Organização",
+            "file": "C:\\xampp\\htdocs",
+            "title": "Scripts PHP soltos na raiz",
+            "detail": "Encontrados: bloco.php",
+            "recommendation": "Manter apenas index.php e scripts ativos. Mover scripts antigos para pasta desativada com manifesto de reversão."
+        },
+        {
+            "rank": 3,
+            "severity": "MEDIO",
+            "area": "Topo/Logo",
+            "file": "app/views/partials/topo.php",
+            "title": "Possível excesso de blocos de logo",
+            "detail": "Detectei 21 referências relacionadas a logo/topbar.",
+            "recommendation": "Revisar duplicações visuais e manter apenas o bloco oficial da marca."
+        },
+        {
+            "rank": 3,
+            "severity": "MEDIO",
+            "area": "Upload",
+            "file": "app/core/controllers/produtocontroller.php",
+            "title": "Diretório de upload não é garantido",
+            "detail": "O código monta assets/uploads/produtos, mas não garante criação do diretório.",
+            "recommendation": "Criar diretório se não existir, com validação de escrita antes do move_uploaded_file."
+        },
+        {
+            "rank": 3,
+            "severity": "MEDIO",
+            "area": "Upload",
+            "file": "app/core/controllers/produtocontroller.php",
+            "title": "Upload sem limite de tamanho visível",
+            "detail": "Não encontrei validação de tamanho do arquivo enviado.",
+            "recommendation": "Definir limite, por exemplo 2 MB, e recusar arquivos maiores."
+        },
+        {
+            "rank": 3,
+            "severity": "MEDIO",
+            "area": "Venda",
+            "file": "app/core/controllers/vendacontroller.php",
+            "title": "Forma de pagamento sem whitelist visível",
+            "detail": "A forma de pagamento vem do POST e é sanitizada, mas não validada contra lista fechada.",
+            "recommendation": "Aplicar whitelist: dinheiro, pix, cartão, débito, crédito ou os nomes reais usados no formulário."
+        },
+        {
+            "rank": 3,
+            "severity": "MEDIO",
+            "area": "Venda",
+            "file": "app/models/venda.php",
+            "title": "Valor pago não parece condicionado à forma de pagamento",
+            "detail": "O troco é calculado genericamente; para dinheiro faz sentido, para PIX/cartão pode não precisar.",
+            "recommendation": "No controller/model, validar regra por forma de pagamento. Dinheiro exige valor pago suficiente; PIX/cartão podem usar total final."
+        },
+        {
+            "rank": 3,
+            "severity": "MEDIO",
+            "area": "Visual/Performance",
+            "file": "app/views/partials/rodape.php",
+            "title": "Muitos blocos visuais acumulados no rodapé",
+            "detail": "Detectado: 34 style(s), 33 script(s), 74 marcador(es).",
+            "recommendation": "Consolidar em poucos arquivos CSS/JS estáveis dentro de assets e remover blocos antigos por marcador."
+        },
+        {
+            "rank": 2,
+            "severity": "BAIXO",
+            "area": "Arquitetura MVC",
+            "file": "app/core/controller.php",
+            "title": "Mensagem de view não encontrada pode expor caminho interno",
+            "detail": "A tela de erro lista caminhos internos do servidor.",
+            "recommendation": "Em produção, substituir por erro genérico e registrar detalhes apenas em log."
+        },
+        {
+            "rank": 2,
+            "severity": "BAIXO",
+            "area": "Arquitetura MVC",
+            "file": "app/core/controller.php",
+            "title": "Uso de extract($data)",
+            "detail": "extract pode sobrescrever variáveis locais da view e dificulta rastreabilidade.",
+            "recommendation": "Manter por compatibilidade agora; em refatoração futura, trocar por $data explícito ou escopo controlado."
+        },
+        {
+            "rank": 2,
+            "severity": "BAIXO",
+            "area": "Banco",
+            "file": "app/core/helpers/ApoloHistoricoInsights.php",
+            "title": "mysqli_query com SQL em variável",
+            "detail": "Ocorrência(s): 3.",
+            "recommendation": "Revisar manualmente. Pode ser seguro, mas merece inspeção se a SQL recebe filtros externos."
+        },
+        {
+            "rank": 2,
+            "severity": "BAIXO",
+            "area": "Banco",
+            "file": "app/core/helpers/ApoloHistoricoPagamentos.php",
+            "title": "mysqli_query com SQL em variável",
+            "detail": "Ocorrência(s): 1.",
+            "recommendation": "Revisar manualmente. Pode ser seguro, mas merece inspeção se a SQL recebe filtros externos."
+        },
+        {
+            "rank": 2,
+            "severity": "BAIXO",
+            "area": "Banco",
+            "file": "app/core/helpers/ApoloNotificacoes.php",
+            "title": "mysqli_query com SQL em variável",
+            "detail": "Ocorrência(s): 1.",
+            "recommendation": "Revisar manualmente. Pode ser seguro, mas merece inspeção se a SQL recebe filtros externos."
+        },
+        {
+            "rank": 2,
+            "severity": "BAIXO",
+            "area": "Banco",
+            "file": "app/core/helpers/produtostatus.php",
+            "title": "mysqli_query com SQL em variável",
+            "detail": "Ocorrência(s): 4.",
+            "recommendation": "Revisar manualmente. Pode ser seguro, mas merece inspeção se a SQL recebe filtros externos."
+        },
+        {
+            "rank": 2,
+            "severity": "BAIXO",
+            "area": "Banco",
+            "file": "app/models/categoria.php",
+            "title": "mysqli_query com SQL em variável",
+            "detail": "Ocorrência(s): 1.",
+            "recommendation": "Revisar manualmente. Pode ser seguro, mas merece inspeção se a SQL recebe filtros externos."
+        },
+        {
+            "rank": 2,
+            "severity": "BAIXO",
+            "area": "Cookies",
+            "file": "app/core/helpers/cookie.php",
+            "title": "Cookie::delete usa assinatura antiga",
+            "detail": "A criação usa array moderno, mas a remoção parece usar setcookie simples.",
+            "recommendation": "Padronizar delete com expires, path, secure, httponly e samesite."
+        },
+        {
+            "rank": 2,
+            "severity": "BAIXO",
+            "area": "Entrada",
+            "file": "app/core/app.php",
+            "title": "Entrada GET/POST sem referência próxima a CSRF",
+            "detail": "Arquivo usa superglobais e não contém referência a csrf/validarCsrf.",
+            "recommendation": "Confirmar se é somente GET de leitura; para POST mutável, exigir CSRF."
+        },
+        {
+            "rank": 2,
+            "severity": "BAIXO",
+            "area": "Entrada",
+            "file": "app/core/controllers/compracontroller.php",
+            "title": "Entrada GET/POST sem referência próxima a CSRF",
+            "detail": "Arquivo usa superglobais e não contém referência a csrf/validarCsrf.",
+            "recommendation": "Confirmar se é somente GET de leitura; para POST mutável, exigir CSRF."
+        },
+        {
+            "rank": 2,
+            "severity": "BAIXO",
+            "area": "Entrada",
+            "file": "app/core/helpers/ApoloHistoricoInsights.php",
+            "title": "Entrada GET/POST sem referência próxima a CSRF",
+            "detail": "Arquivo usa superglobais e não contém referência a csrf/validarCsrf.",
+            "recommendation": "Confirmar se é somente GET de leitura; para POST mutável, exigir CSRF."
+        },
+        {
+            "rank": 2,
+            "severity": "BAIXO",
+            "area": "Entrada",
+            "file": "app/core/helpers/ApoloHistoricoPagamentos.php",
+            "title": "Entrada GET/POST sem referência próxima a CSRF",
+            "detail": "Arquivo usa superglobais e não contém referência a csrf/validarCsrf.",
+            "recommendation": "Confirmar se é somente GET de leitura; para POST mutável, exigir CSRF."
+        },
+        {
+            "rank": 2,
+            "severity": "BAIXO",
+            "area": "Entrada",
+            "file": "app/core/helpers/ApoloNotificacoes.php",
+            "title": "Entrada GET/POST sem referência próxima a CSRF",
+            "detail": "Arquivo usa superglobais e não contém referência a csrf/validarCsrf.",
+            "recommendation": "Confirmar se é somente GET de leitura; para POST mutável, exigir CSRF."
+        },
+        {
+            "rank": 2,
+            "severity": "BAIXO",
+            "area": "Entrada",
+            "file": "app/core/helpers/cookie.php",
+            "title": "Entrada GET/POST sem referência próxima a CSRF",
+            "detail": "Arquivo usa superglobais e não contém referência a csrf/validarCsrf.",
+            "recommendation": "Confirmar se é somente GET de leitura; para POST mutável, exigir CSRF."
+        },
+        {
+            "rank": 2,
+            "severity": "BAIXO",
+            "area": "Entrada",
+            "file": "bloco.php",
+            "title": "Entrada GET/POST sem referência próxima a CSRF",
+            "detail": "Arquivo usa superglobais e não contém referência a csrf/validarCsrf.",
+            "recommendation": "Confirmar se é somente GET de leitura; para POST mutável, exigir CSRF."
+        },
+        {
+            "rank": 2,
+            "severity": "BAIXO",
+            "area": "Login/Performance",
+            "file": "app/views/auth/login.php",
+            "title": "CSS grande embutido no login",
+            "detail": "Detectei 4 blocos style no login.",
+            "recommendation": "Manter por enquanto se está estável; no acabamento, mover para assets/css/login.css com cache-buster."
+        },
+        {
+            "rank": 2,
+            "severity": "BAIXO",
+            "area": "Produto",
+            "file": "app/models/produto.php",
+            "title": "Exclusão não remove arquivo de imagem",
+            "detail": "Produto excluído do banco pode deixar imagem órfã no disco.",
+            "recommendation": "Criar limpeza segura posterior, nunca apagando arquivos compartilhados sem conferência."
+        },
+        {
+            "rank": 1,
+            "severity": "INFO",
+            "area": "Notificações",
+            "file": "app/core/helpers/ApoloNotificacoes.php",
+            "title": "Arquivo de notificações limitado a 300 itens",
+            "detail": "Existe limite de retenção, o que ajuda a evitar crescimento infinito.",
+            "recommendation": "Manter e complementar com limpeza por data se o volume crescer."
+        }
+    ]
+}

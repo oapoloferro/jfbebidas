@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.modal_finalizar_modo_claro_20260607_013022_6613f409.bak",
+    "token": "modal_finalizar_modo_claro_20260607_013022_6613f409",
+    "applied_at": "2026-06-07T01:30:22+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

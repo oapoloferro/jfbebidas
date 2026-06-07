@@ -1,0 +1,372 @@
+</main>
+
+<footer class="jf-footer">
+    <div class="jf-footer-grid">
+        <div>
+            <strong>JF Bebidas</strong>
+            <span>Distribuidora e sistema de gestão comercial.</span>
+            <small>© <?php echo date('Y'); ?> • Todos os direitos reservados</small>
+        </div>
+        <div>
+            <strong>Painel Administrativo</strong>
+            <span>Controle de estoque, vendas, equipe e operação de caixa.</span>
+        </div>
+        <div>
+            <strong><a href="https://www.instagram.com/sf_apolo/" target="_blank" rel="noopener noreferrer" class="apolo-footer-instagram">Apolo Ferro</a></strong>
+            <span>Interface, estrutura e experiência do sistema.</span>
+        </div>
+    </div>
+</footer>
+
+<script src="<?php echo rtrim((string)BASE_URL, '/'); ?>/assets/js/jf-admin-correcao-sem-duplicacoes.js?v=<?php echo @filemtime(APP_PATH . '/assets/js/jf-admin-correcao-sem-duplicacoes.js') ?: time(); ?>"></script>
+
+<?php /* JF refino Caixa/PDV + bordas tema claro */ ?>
+<link rel="stylesheet" href="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/css/jf-caixa-refino-leve-global.css?v=<?php echo @filemtime(APP_PATH . "/assets/css/jf-caixa-refino-leve-global.css") ?: time(); ?>">
+<script src="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/js/jf-caixa-refino-leve-global.js?v=<?php echo @filemtime(APP_PATH . "/assets/js/jf-caixa-refino-leve-global.js") ?: time(); ?>"></script>
+
+
+<?php /* JF sessão robusta + Histórico/MEI final */ ?>
+<script src="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/js/jf-sessao-final.js?v=<?php echo @filemtime(APP_PATH . "/assets/js/jf-sessao-final.js") ?: time(); ?>"></script>
+<script src="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/js/jf-historico-mei-final.js?v=<?php echo @filemtime(APP_PATH . "/assets/js/jf-historico-mei-final.js") ?: time(); ?>"></script>
+
+
+<!-- JF_SESSAO_FUNCIONAL_START -->
+<?php if (class_exists("Auth") && method_exists("Auth", "logado") && Auth::logado()): ?>
+<script>
+window.JF_SESSION = {
+    expiraEm: <?php echo method_exists("Auth", "timestampExpiracao") ? (int)Auth::timestampExpiracao() : 0; ?>,
+    restante: <?php echo method_exists("Auth", "segundosRestantes") ? (int)Auth::segundosRestantes() : 0; ?>,
+    logoutUrl: "<?php echo htmlspecialchars(function_exists("linkRota") ? linkRota("auth", "logout", ["motivo" => "sessao_expirada"]) : (rtrim((string)BASE_URL, "/") . "/index.php?url=auth/logout&motivo=sessao_expirada"), ENT_QUOTES, "UTF-8"); ?>",
+    avisarEm: 300
+};
+</script>
+<script src="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/js/jf-sessao.js?v=<?php echo @filemtime(APP_PATH . "/assets/js/jf-sessao.js") ?: time(); ?>"></script>
+<?php endif; ?>
+<!-- JF_SESSAO_FUNCIONAL_END -->
+
+
+
+
+<!-- APOLO_RODAPE_PROFISSIONAL_V2_START -->
+<style id="apolo-rodape-profissional-v2-style">
+/* =========================================================
+   APOLO - Rodapé profissional V2
+   Fonte, estrutura e link Instagram.
+   ========================================================= */
+
+footer{
+    margin-top:54px!important;
+    padding:0 0 32px!important;
+    border-top:1px solid rgba(255,184,0,.28)!important;
+    background:
+        radial-gradient(circle at 10% 0%, rgba(255,184,0,.15), transparent 32%),
+        radial-gradient(circle at 90% 100%, rgba(255,184,0,.08), transparent 34%),
+        linear-gradient(180deg, rgba(255,184,0,.045), rgba(255,255,255,.012)),
+        #111111!important;
+    color:#f5f5f5!important;
+    box-shadow:0 -18px 60px rgba(0,0,0,.34)!important;
+    position:relative!important;
+    overflow:hidden!important;
+}
+
+body:not(.dark) footer{
+    background:
+        radial-gradient(circle at 10% 0%, rgba(255,184,0,.18), transparent 32%),
+        radial-gradient(circle at 90% 100%, rgba(255,184,0,.10), transparent 34%),
+        linear-gradient(180deg, #ffffff, #f7f7f7)!important;
+    color:#202020!important;
+    border-top-color:rgba(255,184,0,.38)!important;
+    box-shadow:0 -14px 42px rgba(17,24,39,.07)!important;
+}
+
+footer::before{
+    content:""!important;
+    position:absolute!important;
+    top:0!important;
+    left:0!important;
+    right:0!important;
+    height:1px!important;
+    background:linear-gradient(90deg, transparent, rgba(255,184,0,.72), transparent)!important;
+    pointer-events:none!important;
+}
+
+footer .ft{
+    position:relative!important;
+    z-index:2!important;
+    max-width:1180px!important;
+    margin:0 auto!important;
+    padding:30px 22px 20px!important;
+    display:grid!important;
+    grid-template-columns:1fr 1.25fr 1fr!important;
+    gap:22px!important;
+    align-items:stretch!important;
+}
+
+/* Cards do rodapé */
+footer .ft-bloco{
+    min-height:118px!important;
+    padding:18px 20px!important;
+    border-radius:18px!important;
+    border:1px solid rgba(255,255,255,.085)!important;
+    background:
+        linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.018))!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.04)!important;
+    display:flex!important;
+    flex-direction:column!important;
+    justify-content:center!important;
+    gap:7px!important;
+    transition:transform .16s ease, border-color .16s ease, box-shadow .16s ease!important;
+}
+
+body:not(.dark) footer .ft-bloco{
+    border-color:rgba(17,24,39,.10)!important;
+    background:rgba(255,255,255,.84)!important;
+    box-shadow:0 10px 26px rgba(17,24,39,.045), inset 0 1px 0 rgba(255,255,255,.80)!important;
+}
+
+footer .ft-bloco:hover{
+    transform:translateY(-2px)!important;
+    border-color:rgba(255,184,0,.42)!important;
+    box-shadow:0 16px 34px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.05)!important;
+}
+
+/* Alinhamentos */
+footer .ft-esquerda{
+    text-align:left!important;
+    align-items:flex-start!important;
+}
+
+footer .ft-centro{
+    text-align:center!important;
+    align-items:center!important;
+}
+
+footer .ft-direita{
+    text-align:right!important;
+    align-items:flex-end!important;
+}
+
+/* Fontes ajustadas */
+footer .ft-bloco strong{
+    margin:0!important;
+    color:var(--primary, #FFB800)!important;
+    font-family:'Playfair Display', Georgia, serif!important;
+    font-size:20px!important;
+    line-height:1.08!important;
+    font-weight:900!important;
+    letter-spacing:-.015em!important;
+    text-shadow:0 0 18px rgba(255,184,0,.12)!important;
+}
+
+footer .ft-centro strong{
+    font-size:20px!important;
+}
+
+footer .ft-bloco span{
+    max-width:380px!important;
+    color:rgba(255,255,255,.72)!important;
+    font-size:13px!important;
+    line-height:1.48!important;
+    font-weight:650!important;
+}
+
+body:not(.dark) footer .ft-bloco span{
+    color:rgba(32,32,32,.70)!important;
+}
+
+footer .ft-copy-mini{
+    margin-top:4px!important;
+    color:rgba(255,255,255,.52)!important;
+    font-size:11.5px!important;
+    line-height:1.3!important;
+    font-weight:700!important;
+}
+
+body:not(.dark) footer .ft-copy-mini{
+    color:rgba(32,32,32,.55)!important;
+}
+
+footer .ft-dev-label{
+    margin:0 0 2px!important;
+    color:rgba(255,255,255,.56)!important;
+    font-size:10.5px!important;
+    line-height:1!important;
+    font-weight:950!important;
+    text-transform:uppercase!important;
+    letter-spacing:.095em!important;
+}
+
+body:not(.dark) footer .ft-dev-label{
+    color:rgba(32,32,32,.55)!important;
+}
+
+/* Link do Apolo Ferro */
+footer .apolo-footer-instagram{
+    color:var(--primary, #FFB800)!important;
+    text-decoration:none!important;
+    display:inline-flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    gap:7px!important;
+    transition:filter .16s ease, transform .16s ease, text-shadow .16s ease!important;
+}
+
+footer .apolo-footer-instagram::after{
+    content:"↗"!important;
+    font-family:Arial, sans-serif!important;
+    font-size:12px!important;
+    line-height:1!important;
+    font-weight:900!important;
+    opacity:.78!important;
+}
+
+footer .apolo-footer-instagram:hover{
+    transform:translateY(-1px)!important;
+    filter:brightness(1.08)!important;
+    text-shadow:0 0 18px rgba(255,184,0,.28)!important;
+}
+
+/* Selos */
+footer .ft-tags-wrap{
+    width:100%!important;
+    display:flex!important;
+    justify-content:center!important;
+    align-items:center!important;
+    flex-wrap:wrap!important;
+    gap:9px!important;
+    margin-top:11px!important;
+}
+
+footer .ft-selo{
+    min-height:34px!important;
+    padding:0 13px!important;
+    border-radius:999px!important;
+    border:1px solid rgba(255,184,0,.30)!important;
+    background:rgba(255,184,0,.08)!important;
+    color:var(--primary, #FFB800)!important;
+    display:inline-flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    gap:7px!important;
+    font-size:10.8px!important;
+    line-height:1!important;
+    font-weight:900!important;
+    text-transform:uppercase!important;
+    letter-spacing:.022em!important;
+    box-shadow:none!important;
+}
+
+body:not(.dark) footer .ft-selo{
+    background:rgba(255,184,0,.11)!important;
+    border-color:rgba(255,184,0,.38)!important;
+    color:#c28700!important;
+}
+
+footer .ft-selo svg{
+    width:13px!important;
+    height:13px!important;
+    min-width:13px!important;
+    color:currentColor!important;
+}
+
+/* Linha inferior */
+footer .ft-bottom-line{
+    position:relative!important;
+    z-index:2!important;
+    width:min(1180px, calc(100% - 44px))!important;
+    height:1px!important;
+    margin:0 auto!important;
+    background:linear-gradient(90deg, transparent, rgba(255,184,0,.26), transparent)!important;
+}
+
+footer .ft-bottom-line::after{
+    content:"JF Bebidas • Painel Administrativo • Desenvolvimento Apolo Ferro"!important;
+    position:absolute!important;
+    left:50%!important;
+    top:13px!important;
+    transform:translateX(-50%)!important;
+    color:rgba(255,255,255,.42)!important;
+    font-size:10.8px!important;
+    line-height:1.25!important;
+    font-weight:750!important;
+    letter-spacing:.035em!important;
+    white-space:nowrap!important;
+}
+
+body:not(.dark) footer .ft-bottom-line::after{
+    color:rgba(32,32,32,.45)!important;
+}
+
+/* Responsivo */
+@media(max-width:950px){
+    footer .ft{
+        grid-template-columns:1fr!important;
+        padding:26px 18px 18px!important;
+        gap:14px!important;
+    }
+
+    footer .ft-bloco,
+    footer .ft-esquerda,
+    footer .ft-centro,
+    footer .ft-direita{
+        text-align:center!important;
+        align-items:center!important;
+    }
+
+    footer .ft-bloco{
+        min-height:auto!important;
+        padding:18px 16px!important;
+    }
+
+    footer .ft-bloco span{
+        max-width:100%!important;
+    }
+
+    footer .ft-bottom-line::after{
+        width:calc(100vw - 36px)!important;
+        white-space:normal!important;
+        text-align:center!important;
+    }
+}
+
+@media(max-width:560px){
+    footer{
+        margin-top:40px!important;
+        padding-bottom:44px!important;
+    }
+
+    footer .ft-bloco strong,
+    footer .ft-centro strong{
+        font-size:18px!important;
+    }
+
+    footer .ft-bloco span{
+        font-size:12px!important;
+    }
+
+    footer .ft-selo{
+        width:100%!important;
+        max-width:270px!important;
+    }
+}
+</style>
+
+<script id="apolo-rodape-profissional-v2-script">
+(function(){
+    if (window.__apoloRodapeProfissionalV2) return;
+    window.__apoloRodapeProfissionalV2 = true;
+
+    function aplicar(){
+        var footer = document.querySelector('footer');
+        if (!footer) return;
+        footer.classList.add('apolo-rodape-profissional-v2');
+    }
+
+    document.addEventListener('DOMContentLoaded', aplicar);
+    setTimeout(aplicar, 100);
+})();
+</script>
+<!-- APOLO_RODAPE_PROFISSIONAL_V2_END -->
+
+</body>
+</html>

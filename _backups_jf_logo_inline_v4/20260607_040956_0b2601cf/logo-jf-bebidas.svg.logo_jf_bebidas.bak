@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <circle cx="250" cy="250" r="230" fill="none" stroke="#FFB800" stroke-width="6"/>
+  <circle cx="250" cy="250" r="218" fill="none" stroke="#FFB800" stroke-width="1.5"/>
+  <g transform="translate(250, 215) skewX(-10)" text-anchor="middle">
+    <text x="-40" y="0" font-family="'Palatino Linotype', 'Book Antiqua', Georgia, serif" font-size="180" font-weight="bold" fill="#FFB800">J</text>
+    <text x="50" y="0" font-family="'Palatino Linotype', 'Book Antiqua', Georgia, serif" font-size="180" font-weight="bold" fill="#A0A0A0">F</text>
+  </g>
+  <text x="250" y="295" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32" font-weight="bold" fill="#FFB800" text-anchor="middle" letter-spacing="5">DISTRIBUIDORA</text>
+  <path d="M 140 320 L 360 320" fill="none" stroke="#FFB800" stroke-width="2"/>
+  <text x="250" y="345" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFB800" text-anchor="middle" letter-spacing="4">QUALIDADE  •  VARIEDADE  •  CONFIANÇA</text>
+  <g fill="none" stroke="#FFB800" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(170, 370) scale(0.85)">
+      <path d="M 12 0 L 18 0 L 18 12 C 18 18 24 22 24 35 L 24 65 C 24 68 22 70 19 70 L 11 70 C 8 70 6 68 6 65 L 6 35 C 6 22 12 18 12 12 Z" />
+      <line x1="6" y1="35" x2="24" y2="35" stroke-width="2"/>
+    </g>
+    <g transform="translate(226, 375) scale(0.85)">
+      <polygon points="0,0 44,0 36,65 8,65" />
+      <line x1="4" y1="20" x2="40" y2="20" stroke-width="2"/>
+      <polygon points="12,28 22,25 24,35 15,38" stroke-width="2"/>
+      <polygon points="20,40 32,38 34,48 24,52" stroke-width="2"/>
+    </g>
+    <g transform="translate(295, 370) scale(0.85)">
+      <path d="M 12 0 L 18 0 L 18 10 L 25 15 L 25 68 C 25 69 24 70 23 70 L 7 70 C 6 70 5 69 5 68 L 5 15 L 12 10 Z" />
+      <rect x="9" y="30" width="12" height="25" stroke-width="2"/>
+      <line x1="12" y1="5" x2="18" y2="5" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

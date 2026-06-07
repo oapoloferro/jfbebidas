@@ -1,0 +1,94 @@
+{
+    "token": "notificacoes_painel_20260606_221508_9305a549",
+    "files": {
+        "helper": {
+            "original": "C:\\xampp\\htdocs\\app\\core\\helpers\\ApoloNotificacoes.php",
+            "backup": null,
+            "existed": false
+        },
+        "topo": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\topo.php.notificacoes_painel_20260606_221508_9305a549.bak",
+            "existed": true
+        },
+        "rodape": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.notificacoes_painel_20260606_221508_9305a549.bak",
+            "existed": true
+        },
+        "login_candidate_0": {
+            "original": "C:\\xampp\\htdocs\\app\\core\\controllers\\authcontroller.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\authcontroller.php.notificacoes_painel_20260606_221508_9305a549.bak",
+            "existed": true
+        },
+        "login_candidate_1": {
+            "original": "C:\\xampp\\htdocs\\app\\core\\controllers\\compracontroller.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\compracontroller.php.notificacoes_painel_20260606_221508_9305a549.bak",
+            "existed": true
+        },
+        "login_candidate_2": {
+            "original": "C:\\xampp\\htdocs\\app\\core\\controllers\\produtocontroller.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\produtocontroller.php.notificacoes_painel_20260606_221508_9305a549.bak",
+            "existed": true
+        },
+        "login_candidate_3": {
+            "original": "C:\\xampp\\htdocs\\app\\core\\controllers\\usuariocontroller.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\usuariocontroller.php.notificacoes_painel_20260606_221508_9305a549.bak",
+            "existed": true
+        },
+        "login_candidate_4": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\auth\\login.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\login.php.notificacoes_painel_20260606_221508_9305a549.bak",
+            "existed": true
+        },
+        "login_candidate_5": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\auth\\logs.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\logs.php.notificacoes_painel_20260606_221508_9305a549.bak",
+            "existed": true
+        },
+        "login_candidate_6": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\minha_conta.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\minha_conta.php.notificacoes_painel_20260606_221508_9305a549.bak",
+            "existed": true
+        },
+        "login_candidate_7": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\topo.php.notificacoes_painel_20260606_221508_9305a549.bak",
+            "existed": true
+        },
+        "login_candidate_8": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\usuario\\editar.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\editar.php.notificacoes_painel_20260606_221508_9305a549.bak",
+            "existed": true
+        },
+        "login_candidate_9": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\usuario\\index.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\index.php.notificacoes_painel_20260606_221508_9305a549.bak",
+            "existed": true
+        }
+    },
+    "applied_at": "2026-06-06T22:15:09+02:00",
+    "messages": [
+        "Helper de notificações criado/atualizado.",
+        "Endpoint de notificações inserido no topo.php.",
+        "Interface visual/polling de notificações inserida no rodape.php.",
+        "Aviso: não encontrei automaticamente o bloco de credenciais inválidas. As demais notificações foram instaladas; para login falho, envie o arquivo do controller de login se não funcionar."
+    ],
+    "validations": {
+        "C:\\xampp\\htdocs\\app\\core\\helpers\\ApoloNotificacoes.php": {
+            "ok": true,
+            "mode": "php_lint",
+            "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\core\\helpers\\ApoloNotificacoes.php"
+        },
+        "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php": {
+            "ok": true,
+            "mode": "php_lint",
+            "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\topo.php"
+        },
+        "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php": {
+            "ok": true,
+            "mode": "php_lint",
+            "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+        }
+    }
+}

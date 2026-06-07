@@ -1,0 +1,49 @@
+/*
+|--------------------------------------------------------------------------
+| JF Bebidas - Espaçamento e padronização dos ícones
+|--------------------------------------------------------------------------
+| Mantém paleta original, claro/escuro e só corrige:
+| - espaçamento
+| - tamanhos máximos
+| - alinhamento uniforme
+|--------------------------------------------------------------------------
+*/ /* Base única para o tamanho dos ícones */
+:root { --jf-icon-xs: 12px; --jf-icon-sm: 14px; --jf-icon-md: 16px; --jf-icon-lg: 18px; --jf-icon-xl: 20px; --jf-icon-gap-sm: 8px; --jf-icon-gap-md: 10px; --jf-icon-gap-lg: 12px;
+} /* Wrapper padrão */.jf-icon { width: var(--jf-icon-md) !important; height: var(--jf-icon-md) !important; min-width: var(--jf-icon-md) !important; min-height: var(--jf-icon-md) !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; vertical-align: middle !important; line-height: 1 !important; margin: 0 !important;
+}.jf-icon svg { width: 100% !important; height: 100% !important; max-width: var(--jf-icon-md) !important; max-height: var(--jf-icon-md) !important; display: block !important;
+} /* Labels, títulos e cabeçalhos */.jf-icon-label,
+label.jf-icon-label,.bx h2,
+th.jf-icon-label,.nv-links a,.nv-links button { display: inline-flex !important; align-items: center !important; justify-content: flex-start !important; gap: var(--jf-icon-gap-md) !important; text-align: left !important; line-height: 1.25 !important;
+} /* Espaço maior onde o texto costuma "colar" */.bx h2 { gap: var(--jf-icon-gap-lg) !important; margin-bottom: 18px !important;
+} label.jf-icon-label,.jf-form-grid label,
+form label { gap: var(--jf-icon-gap-sm) !important; margin-bottom: 8px !important; font-weight: 800 !important;
+} /* Menu */.nv-links a.jf-icon,.nv-links button.jf-icon,.nv-links a > svg,.nv-links button > svg { width: var(--jf-icon-sm) !important; height: var(--jf-icon-sm) !important; min-width: var(--jf-icon-sm) !important; min-height: var(--jf-icon-sm) !important; max-width: var(--jf-icon-sm) !important; max-height: var(--jf-icon-sm) !important;
+} /* Tabela */
+th.jf-icon-label.jf-icon { width: var(--jf-icon-sm) !important; height: var(--jf-icon-sm) !important; min-width: var(--jf-icon-sm) !important; min-height: var(--jf-icon-sm) !important;
+} /* Rótulos de campos */
+label.jf-icon,.jf-icon-label.jf-icon { width: var(--jf-icon-xs) !important; height: var(--jf-icon-xs) !important; min-width: var(--jf-icon-xs) !important; min-height: var(--jf-icon-xs) !important;
+} label.jf-icon svg,.jf-icon-label.jf-icon svg { max-width: var(--jf-icon-xs) !important; max-height: var(--jf-icon-xs) !important;
+} /* Títulos internos dos blocos */.bx h2.jf-icon,.jf-section-title.jf-icon { width: var(--jf-icon-sm) !important; height: var(--jf-icon-sm) !important; min-width: var(--jf-icon-sm) !important; min-height: var(--jf-icon-sm) !important;
+} /* Cards de métricas */.jf-metric-card { display: grid !important; grid-template-columns: 50px minmax(0, 1fr) !important; gap: 16px !important; align-items: center !important;
+}.jf-card-icon { width: 42px !important; height: 42px !important; min-width: 42px !important; min-height: 42px !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; border-radius: 13px !important; margin: 0 !important;
+}.jf-card-icon svg,.jf-card-icon.jf-icon,.jf-card-icon.jf-icon svg { width: var(--jf-icon-xl) !important; height: var(--jf-icon-xl) !important; min-width: var(--jf-icon-xl) !important; min-height: var(--jf-icon-xl) !important; max-width: var(--jf-icon-xl) !important; max-height: var(--jf-icon-xl) !important;
+} /* Cards especiais admin/gerente/vendedor */.jf-card-icon.admin,.jf-card-icon.gerente,.jf-card-icon.vendedor { width: 46px !important; height: 46px !important; min-width: 46px !important; min-height: 46px !important;
+}.jf-card-icon.admin svg,.jf-card-icon.gerente svg,.jf-card-icon.vendedor svg,.jf-card-icon.admin.jf-icon,.jf-card-icon.gerente.jf-icon,.jf-card-icon.vendedor.jf-icon,.jf-card-icon.admin.jf-icon svg,.jf-card-icon.gerente.jf-icon svg,.jf-card-icon.vendedor.jf-icon svg { width: var(--jf-icon-lg) !important; height: var(--jf-icon-lg) !important; min-width: var(--jf-icon-lg) !important; min-height: var(--jf-icon-lg) !important; max-width: var(--jf-icon-lg) !important; max-height: var(--jf-icon-lg) !important;
+} /* Blocos de tipo de usuário */.jf-type-grid { gap: 16px !important;
+}.jf-type-box { gap: 10px !important;
+}.jf-type-box.jf-card-icon,.jf-type-box.jf-card-icon.admin,.jf-type-box.jf-card-icon.gerente,.jf-type-box.jf-card-icon.vendedor { width: 44px !important; height: 44px !important; min-width: 44px !important; min-height: 44px !important;
+}.jf-type-box.jf-card-icon svg,.jf-type-box.jf-card-icon.jf-icon,.jf-type-box.jf-card-icon.jf-icon svg { width: var(--jf-icon-lg) !important; height: var(--jf-icon-lg) !important; min-width: var(--jf-icon-lg) !important; min-height: var(--jf-icon-lg) !important; max-width: var(--jf-icon-lg) !important; max-height: var(--jf-icon-lg) !important;
+} /* Ajuste visual dos textos ao lado dos ícones */.cd-l,.cd-v,.jf-type-box strong,.jf-type-box span,.user-greeting,.user-session-chip { margin: 0 !important;
+}.jf-metric-card.cd-l { margin-bottom: 6px !important;
+}.jf-metric-card.cd-v { line-height: 1.08 !important;
+} /* Minha conta: mais folga entre ícone do card e texto */.info-card,.cd,.jf-metric-card { overflow: hidden !important;
+}.jf-metric-card > div:last-child { min-width: 0 !important; padding-right: 2px !important;
+} /* Botões também com ícone mais estável */
+button.jf-icon,
+a.jf-icon,.bs.jf-icon,.bt.jf-icon { width: var(--jf-icon-sm) !important; height: var(--jf-icon-sm) !important; min-width: var(--jf-icon-sm) !important; min-height: var(--jf-icon-sm) !important;
+} /* Evita exagero em qualquer SVG solto dentro das views */.bx svg,.cd svg,
+table svg,
+label svg,.nv-links svg { max-width: 100% !important; max-height: 100% !important;
+} /* Responsivo */
+@media (max-width: 760px) {.jf-metric-card { grid-template-columns: 46px minmax(0, 1fr) !important; gap: 14px !important; }.bx h2 { gap: var(--jf-icon-gap-md) !important; }.jf-icon-label, label.jf-icon-label,.jf-form-grid label, form label { gap: 7px !important; }
+}

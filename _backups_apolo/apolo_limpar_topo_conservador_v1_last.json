@@ -1,0 +1,80 @@
+{
+    "script": "apolo_limpar_topo_conservador_v1",
+    "batch": "limpar_topo_conservador_v1_20260607_080039_b46bc9e0",
+    "created_at": "2026-06-07T08:00:40+02:00",
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\limpar_topo_conservador_v1_20260607_080039_b46bc9e0\\topo.php.antes_limpeza_conservadora.bak",
+    "before": {
+        "bytes": 17181,
+        "kb": 16.78,
+        "lines": 479,
+        "style_blocks": 4,
+        "script_blocks": 2,
+        "link_tags": 5,
+        "svg_tags": 2,
+        "img_tags": 0,
+        "apolo_markers": 14,
+        "logo_refs": 21,
+        "sha1": "44f7bd06803d0dafff43531611c7b6ae8b59558b"
+    },
+    "after": {
+        "bytes": 13674,
+        "kb": 13.35,
+        "lines": 365,
+        "style_blocks": 2,
+        "script_blocks": 2,
+        "link_tags": 5,
+        "svg_tags": 2,
+        "img_tags": 0,
+        "apolo_markers": 10,
+        "logo_refs": 21,
+        "sha1": "ca5dc3f26585a396fc12cfa11a35f304106839d4"
+    },
+    "removed": [
+        {
+            "marker": "APOLO_DEV_SHARED_STYLE",
+            "line_start_before": 246,
+            "line_end_before": 319,
+            "kb_removed": 2.28,
+            "bytes_removed": 2330
+        },
+        {
+            "marker": "APOLO_ADMIN_DEV_STYLE",
+            "line_start_before": 247,
+            "line_end_before": 288,
+            "kb_removed": 1.15,
+            "bytes_removed": 1177
+        }
+    ],
+    "not_found": [],
+    "protected_strings_checked": [
+        "APOLO_HISTORICO_PAGAMENTOS_ENDPOINT_START",
+        "APOLO_HISTORICO_INSIGHTS_ENDPOINT_START",
+        "APOLO_NOTIFICACOES_ENDPOINT_START",
+        "APOLO_MANTER_SESSAO_TOPO_START",
+        "APOLO_SESSAO_FIXA_V3_START",
+        "jf-topbar",
+        "jf-topbar-logo",
+        "jf-minha-logo-inline-v4",
+        "jf-nav",
+        "jf-userbar",
+        "linkRota('venda', 'pdv')",
+        "linkRota('produto', 'index')",
+        "linkRota('compra', 'index')"
+    ],
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "binary": "C:\\xampp\\php\\php.exe",
+        "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apo35FB.tmp.php"
+    },
+    "changes": [
+        "Removidos apenas APOLO_DEV_SHARED_STYLE e APOLO_ADMIN_DEV_STYLE do topo.php.",
+        "Não alterou logo inline.",
+        "Não alterou navegação.",
+        "Não alterou endpoints de histórico/notificações.",
+        "Não alterou scripts de sessão.",
+        "Backup completo criado antes da escrita.",
+        "Validação PHP executada após a limpeza."
+    ]
+}

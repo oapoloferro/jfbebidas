@@ -1,0 +1,32 @@
+/* ========================================================= JF Bebidas - Pesquisa nova final de produtos ========================================================= */.jf-prod-search-old-hidden { display: none !important;
+}.jf-prod-search-new-final { display: grid !important; gap: 14px !important; margin: 16px 0 20px !important; padding: 18px !important; border-radius: 18px !important; border: 1px solid rgba(255,184,0,.24) !important; background: linear-gradient(180deg, rgba(255,184,0,.040), rgba(255,255,255,.012)) !important; box-shadow: inset 0 1px 0 rgba(255,255,255,.045) !important;
+} body:not(.dark).jf-prod-search-new-final { background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(255,250,238,.96)) !important; border-color: rgba(20,20,20,.12) !important; box-shadow: 0 8px 22px rgba(0,0,0,.045), inset 0 1px 0 rgba(255,255,255,.88) !important;
+}.jf-prod-search-new-head { display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 12px !important; padding-bottom: 10px !important; border-bottom: 1px solid rgba(255,255,255,.08) !important;
+} body:not(.dark).jf-prod-search-new-head { border-bottom-color: rgba(20,20,20,.10) !important;
+}.jf-prod-search-new-title { display: inline-flex !important; align-items: center !important; gap: 9px !important; font-size: 14px !important; line-height: 1 !important; font-weight: 950 !important; text-transform: uppercase !important; letter-spacing:.02em !important; color: var(--tx) !important;
+}.jf-prod-search-new-count { display: inline-flex !important; align-items: center !important; min-height: 26px !important; padding: 0 10px !important; border-radius: 999px !important; border: 1px solid rgba(255,184,0,.30) !important; background: rgba(255,184,0,.07) !important; color: var(--tx-soft) !important; font-size: 11px !important; font-weight: 850 !important;
+}.jf-prod-search-new-count strong { color: var(--tx) !important; margin: 0 3px !important;
+}.jf-prod-search-new-grid { display: grid !important; grid-template-columns: minmax(0,1fr) minmax(210px,.42fr) 150px 128px !important; gap: 12px !important; align-items: end !important;
+}.jf-prod-search-field { display: grid !important; gap: 7px !important;
+}.jf-prod-search-field label { margin: 0 !important; display: inline-flex !important; align-items: center !important; gap: 7px !important; color: var(--tx-soft) !important; font-size: 10.5px !important; line-height: 1 !important; font-weight: 900 !important; letter-spacing:.035em !important; text-transform: uppercase !important;
+}.jf-prod-search-input-wrap { position: relative !important;
+}.jf-prod-search-input-wrap > svg { position: absolute !important; left: 14px !important; top: 50% !important; transform: translateY(-50%) !important; pointer-events: none !important;
+}.jf-prod-search-new-final svg { width: 15px !important; height: 15px !important; min-width: 15px !important; min-height: 15px !important; max-width: 15px !important; max-height: 15px !important; display: inline-block !important; vertical-align: middle !important; color: var(--primary) !important; stroke: currentColor !important;
+}.jf-prod-search-input-wrap input { padding-left: 42px !important;
+}.jf-prod-search-new-final input,.jf-prod-search-new-final select { width: 100% !important; height: 44px !important; min-height: 44px !important; border-radius: 13px !important; box-sizing: border-box !important;
+}.jf-prod-search-btn,.jf-prod-clear-btn { width: 100% !important; height: 44px !important; min-height: 44px !important; border-radius: 13px !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important; font-size: 12px !important; font-weight: 950 !important; text-transform: uppercase !important; white-space: nowrap !important; cursor: pointer !important; margin: 0 !important;
+}.jf-prod-search-btn svg { color: #111 !important; stroke: #111 !important;
+}.jf-prod-clear-btn { border: 1px solid rgba(255,255,255,.13) !important; background: rgba(255,255,255,.02) !important; color: var(--tx) !important;
+} body:not(.dark).jf-prod-clear-btn { border-color: rgba(20,20,20,.14) !important; background: rgba(255,255,255,.90) !important; color: #222 !important;
+}.jf-prod-search-info { min-height: 34px !important; padding: 9px 11px !important; border-radius: 12px !important; border: 1px solid rgba(255,184,0,.17) !important; background: rgba(255,184,0,.045) !important; display: flex !important; align-items: center !important; gap: 8px !important; color: var(--tx-soft) !important; font-size: 12px !important; line-height: 1.35 !important;
+}.jf-prod-search-info strong { color: var(--tx) !important;
+}.jf-prod-empty-row td { text-align: center !important; padding: 24px !important;
+}.jf-prod-empty-box { padding: 22px !important; border-radius: 16px !important; border: 1px dashed rgba(255,184,0,.34) !important; background: rgba(255,184,0,.04) !important; text-align: center !important; color: var(--tx-soft) !important;
+}.jf-prod-empty-box strong { display: block !important; color: var(--tx) !important; margin-bottom: 5px !important;
+} tr.jf-prod-row-visible { animation: jfProdutoMostra.16s ease-out both;
+} @keyframes jfProdutoMostra { from { opacity:.55; transform: translateY(2px); } to { opacity: 1; transform: translateY(0); }
+} @media (max-width: 980px) {.jf-prod-search-new-grid { grid-template-columns: 1fr 1fr !important; }
+} @media (max-width: 650px) {.jf-prod-search-new-grid { grid-template-columns: 1fr !important; }.jf-prod-search-new-head { align-items: flex-start !important; flex-direction: column !important; }
+}
+/* ajuste visual dos ícones variados da nova pesquisa */.jf-prod-search-icon-varied-fix{}.jf-prod-search-new-title svg,.jf-prod-search-field > label svg,.jf-prod-search-info svg,.jf-prod-search-btn svg,.jf-prod-clear-btn svg { flex: 0 0 auto !important; opacity:.98 !important;
+}

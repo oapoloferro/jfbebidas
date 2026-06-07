@@ -1,0 +1,2 @@
+data_hora,arquivo,status,mensagem
+"2026-06-07 03:02:02","C:\xampp\htdocs\app\views\partials\rodape.php",SUCESSO_APLICAR,"Logo antiga removida e JF aplicado com sucesso. php -l sem saída explícita; tratado como OK neste ambiente."

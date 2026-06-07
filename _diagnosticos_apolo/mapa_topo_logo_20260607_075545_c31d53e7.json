@@ -1,0 +1,1327 @@
+{
+    "script": "apolo_mapear_topo_logo_v1",
+    "batch": "20260607_075545_c31d53e7",
+    "generated_at": "2026-06-07T07:55:45+02:00",
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php",
+    "target_rel": "app/views/partials/topo.php",
+    "file": {
+        "bytes": 17181,
+        "kb": 16.78,
+        "lines": 479,
+        "sha1": "44f7bd06803d0dafff43531611c7b6ae8b59558b"
+    },
+    "summary": {
+        "logo_occurrences": 22,
+        "all_tracked_occurrences": 125,
+        "img_tags": 0,
+        "svg_tags": 2,
+        "style_blocks": 4,
+        "script_blocks": 2,
+        "link_tags": 5,
+        "apolo_markers_total": 14,
+        "apolo_paired_blocks": 7,
+        "apolo_unmatched": 0,
+        "topbar_blocks": 4
+    },
+    "logo_occurrences": [
+        {
+            "term": "logo",
+            "line": 163,
+            "offset": 5766,
+            "preview": "out(moverChipSessao, 100); setTimeout(moverChipSessao, 500); })(); </script> <!-- APOLO_SESSAO_FIXA_V3_END --> <!-- JF_MINHA_LOGO_INLINE_V4_CSS_START --> <style id=\"jf-minha-logo-inline-v4-style\"> header.jf-topbar{ display:flex!important; align-it"
+        },
+        {
+            "term": "logo",
+            "line": 164,
+            "offset": 5815,
+            "preview": "ipSessao, 500); })(); </script> <!-- APOLO_SESSAO_FIXA_V3_END --> <!-- JF_MINHA_LOGO_INLINE_V4_CSS_START --> <style id=\"jf-minha-logo-inline-v4-style\"> header.jf-topbar{ display:flex!important; align-items:center!important; gap:14px!important; } h"
+        },
+        {
+            "term": "logo",
+            "line": 170,
+            "offset": 5973,
+            "preview": "r.jf-topbar{ display:flex!important; align-items:center!important; gap:14px!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha-logo-inline-v4{ display:flex!important; align-items:center!important; justi"
+        },
+        {
+            "term": "logo",
+            "line": 171,
+            "offset": 6016,
+            "preview": "align-items:center!important; gap:14px!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha-logo-inline-v4{ display:flex!important; align-items:center!important; justify-content:flex-start!important; flex:0"
+        },
+        {
+            "term": "logo",
+            "line": 185,
+            "offset": 6427,
+            "preview": "mportant; overflow:visible!important; position:relative!important; z-index:80!important; } header.jf-topbar .jf-minha-logo-link{ display:flex!important; align-items:center!important; gap:10px!important; justify-content:center!import"
+        },
+        {
+            "term": "logo",
+            "line": 200,
+            "offset": 6878,
+            "preview": "important; box-shadow:none!important; opacity:1!important; visibility:visible!important; } header.jf-topbar .jf-minha-logo-svg{ display:flex!important; width:56px!important; min-width:56px!important; height:56px!important; align"
+        },
+        {
+            "term": "logo",
+            "line": 210,
+            "offset": 7159,
+            "preview": "nt; justify-content:center!important; opacity:1!important; visibility:visible!important; } header.jf-topbar .jf-minha-logo-svg svg{ display:block!important; width:56px!important; height:56px!important; max-width:none!important;"
+        },
+        {
+            "term": "logo",
+            "line": 218,
+            "offset": 7377,
+            "preview": "ortant; max-width:none!important; max-height:none!important; overflow:visible!important; } header.jf-topbar .jf-minha-logo-text{ display:none!important; } header.jf-topbar .jf-nav{ min-width:0!important; flex:1 1 auto!important; } @medi"
+        },
+        {
+            "term": "logo",
+            "line": 229,
+            "offset": 7622,
+            "preview": "ortant; } @media(max-width:820px){ header.jf-topbar{ flex-wrap:wrap!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha-logo-inline-v4{ width:100%!important; justify-content:center!import"
+        },
+        {
+            "term": "logo",
+            "line": 230,
+            "offset": 7669,
+            "preview": "f-topbar{ flex-wrap:wrap!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha-logo-inline-v4{ width:100%!important; justify-content:center!important; } header.jf-topbar .jf-minha-logo-"
+        },
+        {
+            "term": "logo",
+            "line": 234,
+            "offset": 7794,
+            "preview": "inha-logo-inline-v4{ width:100%!important; justify-content:center!important; } header.jf-topbar .jf-minha-logo-link{ min-height:56px!important; } header.jf-topbar .jf-nav{ width:100%!important; overflow-x"
+        },
+        {
+            "term": "logo",
+            "line": 244,
+            "offset": 8010,
+            "preview": "width:100%!important; overflow-x:auto!important; white-space:nowrap!important; } } </style> <!-- JF_MINHA_LOGO_INLINE_V4_CSS_END --> <!-- APOLO_DEV_SHARED_STYLE_START --> <style id=\"apolo-dev-shared-style\"> .apolo-dev-credit{ displ"
+        },
+        {
+            "term": "logo",
+            "line": 370,
+            "offset": 11806,
+            "preview": ".php\"; if (file_exists($bannerCookies)) { require_once $bannerCookies; } ?> <header class=\"jf-topbar\"> <!-- JF_MINHA_LOGO_INLINE_V4_START --> <div class=\"jf-topbar-logo jf-minha-logo-inline-v4\" data-jf-inline-logo=\"1\"> <a class=\"jf-minha-l"
+        },
+        {
+            "term": "jf-topbar-logo",
+            "line": 371,
+            "offset": 11847,
+            "preview": "{ require_once $bannerCookies; } ?> <header class=\"jf-topbar\"> <!-- JF_MINHA_LOGO_INLINE_V4_START --> <div class=\"jf-topbar-logo jf-minha-logo-inline-v4\" data-jf-inline-logo=\"1\"> <a class=\"jf-minha-logo-link\" href=\"<?php echo linkRota('prod"
+        },
+        {
+            "term": "logo",
+            "line": 371,
+            "offset": 11857,
+            "preview": "uire_once $bannerCookies; } ?> <header class=\"jf-topbar\"> <!-- JF_MINHA_LOGO_INLINE_V4_START --> <div class=\"jf-topbar-logo jf-minha-logo-inline-v4\" data-jf-inline-logo=\"1\"> <a class=\"jf-minha-logo-link\" href=\"<?php echo linkRota('produto', 'ind"
+        },
+        {
+            "term": "logo",
+            "line": 371,
+            "offset": 11871,
+            "preview": "nerCookies; } ?> <header class=\"jf-topbar\"> <!-- JF_MINHA_LOGO_INLINE_V4_START --> <div class=\"jf-topbar-logo jf-minha-logo-inline-v4\" data-jf-inline-logo=\"1\"> <a class=\"jf-minha-logo-link\" href=\"<?php echo linkRota('produto', 'index'); ?>\" aria"
+        },
+        {
+            "term": "logo",
+            "line": 371,
+            "offset": 11902,
+            "preview": "ss=\"jf-topbar\"> <!-- JF_MINHA_LOGO_INLINE_V4_START --> <div class=\"jf-topbar-logo jf-minha-logo-inline-v4\" data-jf-inline-logo=\"1\"> <a class=\"jf-minha-logo-link\" href=\"<?php echo linkRota('produto', 'index'); ?>\" aria-label=\"<?php echo htmlspecialc"
+        },
+        {
+            "term": "logo",
+            "line": 372,
+            "offset": 11935,
+            "preview": "_LOGO_INLINE_V4_START --> <div class=\"jf-topbar-logo jf-minha-logo-inline-v4\" data-jf-inline-logo=\"1\"> <a class=\"jf-minha-logo-link\" href=\"<?php echo linkRota('produto', 'index'); ?>\" aria-label=\"<?php echo htmlspecialchars((string)APP_NAME, ENT_QUOTES"
+        },
+        {
+            "term": "logo",
+            "line": 373,
+            "offset": 12112,
+            "preview": "'index'); ?>\" aria-label=\"<?php echo htmlspecialchars((string)APP_NAME, ENT_QUOTES, 'UTF-8'); ?>\"> <span class=\"jf-minha-logo-svg\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" width=\"100%\" height=\"100%\"> <defs>"
+        },
+        {
+            "term": "logo",
+            "line": 411,
+            "offset": 13284,
+            "preview": "=\"url(#gold-grad)\" text-anchor=\"middle\" filter=\"url(#glow)\"> JF </text> </svg></span> <span class=\"jf-minha-logo-text\"><?php echo htmlspecialchars((string)APP_NAME, ENT_QUOTES, 'UTF-8'); ?></span> </a> </div> <!-- JF_MINHA_LOGO_IN"
+        },
+        {
+            "term": "logo",
+            "line": 414,
+            "offset": 13407,
+            "preview": "-minha-logo-text\"><?php echo htmlspecialchars((string)APP_NAME, ENT_QUOTES, 'UTF-8'); ?></span> </a> </div> <!-- JF_MINHA_LOGO_INLINE_V4_END --> <nav class=\"jf-nav\"> <a href=\"<?php echo linkRota('venda', 'pdv'); ?>\"><?php echo function_exist"
+        },
+        {
+            "term": "logo",
+            "line": 433,
+            "offset": 14869,
+            "preview": "ction_exists('icone') ? icone('lua', 16) : ''; ?></span><span>Tema</span></button> <a href=\"<?php echo linkRota('auth', 'logout'); ?>\" class=\"jf-sair\"><?php echo function_exists('icone') ? icone('sair', 16) : ''; ?> Sair</a> <!-- JF_NOTI"
+        }
+    ],
+    "occurrences": [
+        {
+            "term": "apolo",
+            "line": 2,
+            "offset": 9,
+            "preview": "<?php /* APOLO_HISTORICO_PAGAMENTOS_ENDPOINT_START */ $apoloHistoricoPagamentosHelper = (defined(\"APP_PATH\") ? APP_PATH : dirname(__DIR__, 3)) . \"/app/core/helpers/ApoloHistoricoPagamentos.php\"; if (file_exists($apoloHistoricoPagamentosHelper)) { require_o"
+        },
+        {
+            "term": "apolo",
+            "line": 3,
+            "offset": 55,
+            "preview": "<?php /* APOLO_HISTORICO_PAGAMENTOS_ENDPOINT_START */ $apoloHistoricoPagamentosHelper = (defined(\"APP_PATH\") ? APP_PATH : dirname(__DIR__, 3)) . \"/app/core/helpers/ApoloHistoricoPagamentos.php\"; if (file_exists($apoloHistoricoPagamentosHelper)) { require_o"
+        },
+        {
+            "term": "apolo",
+            "line": 3,
+            "offset": 164,
+            "preview": "S_ENDPOINT_START */ $apoloHistoricoPagamentosHelper = (defined(\"APP_PATH\") ? APP_PATH : dirname(__DIR__, 3)) . \"/app/core/helpers/ApoloHistoricoPagamentos.php\"; if (file_exists($apoloHistoricoPagamentosHelper)) { require_once $apoloHistoricoPagamentosHelpe"
+        },
+        {
+            "term": "apolo",
+            "line": 4,
+            "offset": 212,
+            "preview": "per = (defined(\"APP_PATH\") ? APP_PATH : dirname(__DIR__, 3)) . \"/app/core/helpers/ApoloHistoricoPagamentos.php\"; if (file_exists($apoloHistoricoPagamentosHelper)) { require_once $apoloHistoricoPagamentosHelper; if (class_exists(\"ApoloHistoricoPagamento"
+        },
+        {
+            "term": "apolo",
+            "line": 5,
+            "offset": 265,
+            "preview": "__, 3)) . \"/app/core/helpers/ApoloHistoricoPagamentos.php\"; if (file_exists($apoloHistoricoPagamentosHelper)) { require_once $apoloHistoricoPagamentosHelper; if (class_exists(\"ApoloHistoricoPagamentos\")) { ApoloHistoricoPagamentos::handleEndpoi"
+        },
+        {
+            "term": "apolo",
+            "line": 6,
+            "offset": 319,
+            "preview": "php\"; if (file_exists($apoloHistoricoPagamentosHelper)) { require_once $apoloHistoricoPagamentosHelper; if (class_exists(\"ApoloHistoricoPagamentos\")) { ApoloHistoricoPagamentos::handleEndpoint(); } } /* APOLO_HISTORICO_PAGAMENTOS_ENDPOINT_E"
+        },
+        {
+            "term": "apolo",
+            "line": 7,
+            "offset": 357,
+            "preview": "agamentosHelper)) { require_once $apoloHistoricoPagamentosHelper; if (class_exists(\"ApoloHistoricoPagamentos\")) { ApoloHistoricoPagamentos::handleEndpoint(); } } /* APOLO_HISTORICO_PAGAMENTOS_ENDPOINT_END */ /* APOLO_HISTORICO_INSIGHTS_END"
+        },
+        {
+            "term": "apolo",
+            "line": 10,
+            "offset": 412,
+            "preview": "amentosHelper; if (class_exists(\"ApoloHistoricoPagamentos\")) { ApoloHistoricoPagamentos::handleEndpoint(); } } /* APOLO_HISTORICO_PAGAMENTOS_ENDPOINT_END */ /* APOLO_HISTORICO_INSIGHTS_ENDPOINT_START */ $apoloHistoricoHelper = (defined(\"APP_PA"
+        },
+        {
+            "term": "apolo",
+            "line": 12,
+            "offset": 459,
+            "preview": "ricoPagamentos\")) { ApoloHistoricoPagamentos::handleEndpoint(); } } /* APOLO_HISTORICO_PAGAMENTOS_ENDPOINT_END */ /* APOLO_HISTORICO_INSIGHTS_ENDPOINT_START */ $apoloHistoricoHelper = (defined(\"APP_PATH\") ? APP_PATH : dirname(__DIR__, 3)) . \"/app/"
+        },
+        {
+            "term": "apolo",
+            "line": 13,
+            "offset": 503,
+            "preview": "gamentos::handleEndpoint(); } } /* APOLO_HISTORICO_PAGAMENTOS_ENDPOINT_END */ /* APOLO_HISTORICO_INSIGHTS_ENDPOINT_START */ $apoloHistoricoHelper = (defined(\"APP_PATH\") ? APP_PATH : dirname(__DIR__, 3)) . \"/app/core/helpers/ApoloHistoricoInsights.php\"; if"
+        },
+        {
+            "term": "apolo",
+            "line": 13,
+            "offset": 602,
+            "preview": "CO_INSIGHTS_ENDPOINT_START */ $apoloHistoricoHelper = (defined(\"APP_PATH\") ? APP_PATH : dirname(__DIR__, 3)) . \"/app/core/helpers/ApoloHistoricoInsights.php\"; if (file_exists($apoloHistoricoHelper)) { require_once $apoloHistoricoHelper; if (class_exist"
+        },
+        {
+            "term": "apolo",
+            "line": 14,
+            "offset": 648,
+            "preview": "elper = (defined(\"APP_PATH\") ? APP_PATH : dirname(__DIR__, 3)) . \"/app/core/helpers/ApoloHistoricoInsights.php\"; if (file_exists($apoloHistoricoHelper)) { require_once $apoloHistoricoHelper; if (class_exists(\"ApoloHistoricoInsights\")) { ApoloHi"
+        },
+        {
+            "term": "apolo",
+            "line": 15,
+            "offset": 691,
+            "preview": "irname(__DIR__, 3)) . \"/app/core/helpers/ApoloHistoricoInsights.php\"; if (file_exists($apoloHistoricoHelper)) { require_once $apoloHistoricoHelper; if (class_exists(\"ApoloHistoricoInsights\")) { ApoloHistoricoInsights::handleEndpoint(); } }"
+        },
+        {
+            "term": "apolo",
+            "line": 16,
+            "offset": 735,
+            "preview": "loHistoricoInsights.php\"; if (file_exists($apoloHistoricoHelper)) { require_once $apoloHistoricoHelper; if (class_exists(\"ApoloHistoricoInsights\")) { ApoloHistoricoInsights::handleEndpoint(); } } /* APOLO_HISTORICO_INSIGHTS_ENDPOINT_END */"
+        },
+        {
+            "term": "apolo",
+            "line": 17,
+            "offset": 771,
+            "preview": "xists($apoloHistoricoHelper)) { require_once $apoloHistoricoHelper; if (class_exists(\"ApoloHistoricoInsights\")) { ApoloHistoricoInsights::handleEndpoint(); } } /* APOLO_HISTORICO_INSIGHTS_ENDPOINT_END */ /* APOLO_NOTIFICACOES_ENDPOINT_STAR"
+        },
+        {
+            "term": "apolo",
+            "line": 20,
+            "offset": 824,
+            "preview": "loHistoricoHelper; if (class_exists(\"ApoloHistoricoInsights\")) { ApoloHistoricoInsights::handleEndpoint(); } } /* APOLO_HISTORICO_INSIGHTS_ENDPOINT_END */ /* APOLO_NOTIFICACOES_ENDPOINT_START */ $apoloNotifHelper = (defined(\"APP_PATH\") ? APP_P"
+        },
+        {
+            "term": "apolo",
+            "line": 22,
+            "offset": 869,
+            "preview": "oHistoricoInsights\")) { ApoloHistoricoInsights::handleEndpoint(); } } /* APOLO_HISTORICO_INSIGHTS_ENDPOINT_END */ /* APOLO_NOTIFICACOES_ENDPOINT_START */ $apoloNotifHelper = (defined(\"APP_PATH\") ? APP_PATH : dirname(__DIR__, 3)) . \"/app/core/helpe"
+        },
+        {
+            "term": "apolo",
+            "line": 23,
+            "offset": 907,
+            "preview": "istoricoInsights::handleEndpoint(); } } /* APOLO_HISTORICO_INSIGHTS_ENDPOINT_END */ /* APOLO_NOTIFICACOES_ENDPOINT_START */ $apoloNotifHelper = (defined(\"APP_PATH\") ? APP_PATH : dirname(__DIR__, 3)) . \"/app/core/helpers/ApoloNotificacoes.php\"; if (file_ex"
+        },
+        {
+            "term": "apolo",
+            "line": 23,
+            "offset": 1002,
+            "preview": "LO_NOTIFICACOES_ENDPOINT_START */ $apoloNotifHelper = (defined(\"APP_PATH\") ? APP_PATH : dirname(__DIR__, 3)) . \"/app/core/helpers/ApoloNotificacoes.php\"; if (file_exists($apoloNotifHelper)) { require_once $apoloNotifHelper; if (class_exists(\"ApoloNotif"
+        },
+        {
+            "term": "apolo",
+            "line": 24,
+            "offset": 1043,
+            "preview": "otifHelper = (defined(\"APP_PATH\") ? APP_PATH : dirname(__DIR__, 3)) . \"/app/core/helpers/ApoloNotificacoes.php\"; if (file_exists($apoloNotifHelper)) { require_once $apoloNotifHelper; if (class_exists(\"ApoloNotificacoes\")) { ApoloNotificacoes::h"
+        },
+        {
+            "term": "apolo",
+            "line": 25,
+            "offset": 1082,
+            "preview": "_PATH : dirname(__DIR__, 3)) . \"/app/core/helpers/ApoloNotificacoes.php\"; if (file_exists($apoloNotifHelper)) { require_once $apoloNotifHelper; if (class_exists(\"ApoloNotificacoes\")) { ApoloNotificacoes::handleEndpoint(); } } /* APOLO_NOTIF"
+        },
+        {
+            "term": "apolo",
+            "line": 26,
+            "offset": 1122,
+            "preview": "e/helpers/ApoloNotificacoes.php\"; if (file_exists($apoloNotifHelper)) { require_once $apoloNotifHelper; if (class_exists(\"ApoloNotificacoes\")) { ApoloNotificacoes::handleEndpoint(); } } /* APOLO_NOTIFICACOES_ENDPOINT_END */ /* APOLO_MANTER"
+        },
+        {
+            "term": "apolo",
+            "line": 27,
+            "offset": 1153,
+            "preview": "\"; if (file_exists($apoloNotifHelper)) { require_once $apoloNotifHelper; if (class_exists(\"ApoloNotificacoes\")) { ApoloNotificacoes::handleEndpoint(); } } /* APOLO_NOTIFICACOES_ENDPOINT_END */ /* APOLO_MANTER_SESSAO_TOPO_START */ if (isset"
+        },
+        {
+            "term": "apolo",
+            "line": 30,
+            "offset": 1201,
+            "preview": "uire_once $apoloNotifHelper; if (class_exists(\"ApoloNotificacoes\")) { ApoloNotificacoes::handleEndpoint(); } } /* APOLO_NOTIFICACOES_ENDPOINT_END */ /* APOLO_MANTER_SESSAO_TOPO_START */ if (isset($_GET[\"_apolo_renovar_sessao\"]) && (string)$_GE"
+        },
+        {
+            "term": "apolo",
+            "line": 32,
+            "offset": 1240,
+            "preview": "ass_exists(\"ApoloNotificacoes\")) { ApoloNotificacoes::handleEndpoint(); } } /* APOLO_NOTIFICACOES_ENDPOINT_END */ /* APOLO_MANTER_SESSAO_TOPO_START */ if (isset($_GET[\"_apolo_renovar_sessao\"]) && (string)$_GET[\"_apolo_renovar_sessao\"] === \"1\") {"
+        },
+        {
+            "term": "apolo",
+            "line": 33,
+            "offset": 1292,
+            "preview": "ficacoes::handleEndpoint(); } } /* APOLO_NOTIFICACOES_ENDPOINT_END */ /* APOLO_MANTER_SESSAO_TOPO_START */ if (isset($_GET[\"_apolo_renovar_sessao\"]) && (string)$_GET[\"_apolo_renovar_sessao\"] === \"1\") { if (class_exists(\"Auth\")) { if (method_ex"
+        },
+        {
+            "term": "apolo",
+            "line": 33,
+            "offset": 1335,
+            "preview": "O_NOTIFICACOES_ENDPOINT_END */ /* APOLO_MANTER_SESSAO_TOPO_START */ if (isset($_GET[\"_apolo_renovar_sessao\"]) && (string)$_GET[\"_apolo_renovar_sessao\"] === \"1\") { if (class_exists(\"Auth\")) { if (method_exists(\"Auth\", \"renovarAgora\")) {"
+        },
+        {
+            "term": "apolo",
+            "line": 52,
+            "offset": 1932,
+            "preview": "$_SESSION[\"auth_expira_em\"] = $agora + 3600; } } } $params = $_GET; unset($params[\"_apolo_renovar_sessao\"], $params[\"_apolo_ts\"]); $path = strtok($_SERVER[\"REQUEST_URI\"] ?? \"\", \"?\"); if ($path === false ||"
+        },
+        {
+            "term": "apolo",
+            "line": 52,
+            "offset": 1966,
+            "preview": "a_em\"] = $agora + 3600; } } } $params = $_GET; unset($params[\"_apolo_renovar_sessao\"], $params[\"_apolo_ts\"]); $path = strtok($_SERVER[\"REQUEST_URI\"] ?? \"\", \"?\"); if ($path === false || $path === \"\") { $path = \""
+        },
+        {
+            "term": "apolo",
+            "line": 69,
+            "offset": 2386,
+            "preview": "$redirect); exit; } echo '<script>window.location.href=' . json_encode($redirect) . ';</script>'; exit; } /* APOLO_MANTER_SESSAO_TOPO_END */ $dark = isset($_COOKIE[\"tema_escuro\"]) && $_COOKIE[\"tema_escuro\"] === \"true\"; ?> <!DOCTYPE htm"
+        },
+        {
+            "term": "apolo",
+            "line": 87,
+            "offset": 3613,
+            "preview": "BASE_URL, \"/\"); ?>/assets/css/jf-sessao.css?v=<?php echo @filemtime(APP_PATH . \"/assets/css/jf-sessao.css\") ?: time(); ?>\"> <!-- APOLO_SESSAO_FIXA_V3_START --> <style id=\"apolo-sessao-fixa-v3-style\"> .user-connected-line-apolo{ display:inline-flex!importa"
+        },
+        {
+            "term": "apolo",
+            "line": 88,
+            "offset": 3655,
+            "preview": "s?v=<?php echo @filemtime(APP_PATH . \"/assets/css/jf-sessao.css\") ?: time(); ?>\"> <!-- APOLO_SESSAO_FIXA_V3_START --> <style id=\"apolo-sessao-fixa-v3-style\"> .user-connected-line-apolo{ display:inline-flex!important; align-items:center!important;"
+        },
+        {
+            "term": "apolo",
+            "line": 89,
+            "offset": 3705,
+            "preview": "jf-sessao.css\") ?: time(); ?>\"> <!-- APOLO_SESSAO_FIXA_V3_START --> <style id=\"apolo-sessao-fixa-v3-style\"> .user-connected-line-apolo{ display:inline-flex!important; align-items:center!important; gap:8px!important; flex-wrap:wrap!important;"
+        },
+        {
+            "term": "apolo",
+            "line": 96,
+            "offset": 3895,
+            "preview": "nter!important; gap:8px!important; flex-wrap:wrap!important; justify-content:center!important; } .user-connected-line-apolo .user-session-chip{ margin-left:4px!important; } .user-session-chip.jf-session-warn, .user-session-chip.sessao-aviso{"
+        },
+        {
+            "term": "apolo",
+            "line": 115,
+            "offset": 4421,
+            "preview": "n-chip.sessao-critica{ border-color:rgba(231,76,60,.72)!important; color:var(--danger)!important; } </style> <script id=\"apolo-sessao-fixa-v3-script\"> (function () { if (window.__apoloSessaoFixaV3) return; window.__apoloSessaoFixaV3 = true;"
+        },
+        {
+            "term": "apolo",
+            "line": 117,
+            "offset": 4483,
+            "preview": "portant; color:var(--danger)!important; } </style> <script id=\"apolo-sessao-fixa-v3-script\"> (function () { if (window.__apoloSessaoFixaV3) return; window.__apoloSessaoFixaV3 = true; function normalizarTexto(s) { return String(s || ''"
+        },
+        {
+            "term": "apolo",
+            "line": 118,
+            "offset": 4523,
+            "preview": "nt; } </style> <script id=\"apolo-sessao-fixa-v3-script\"> (function () { if (window.__apoloSessaoFixaV3) return; window.__apoloSessaoFixaV3 = true; function normalizarTexto(s) { return String(s || '') .toLowerCase()"
+        },
+        {
+            "term": "apolo",
+            "line": 149,
+            "offset": 5448,
+            "preview": "break; } } if (!conectado) return; conectado.classList.add('user-connected-line-apolo'); if (!conectado.contains(chip)) { conectado.appendChild(chip); } } document.addEvent"
+        },
+        {
+            "term": "apolo",
+            "line": 161,
+            "offset": 5722,
+            "preview": "ontentLoaded', moverChipSessao); setTimeout(moverChipSessao, 100); setTimeout(moverChipSessao, 500); })(); </script> <!-- APOLO_SESSAO_FIXA_V3_END --> <!-- JF_MINHA_LOGO_INLINE_V4_CSS_START --> <style id=\"jf-minha-logo-inline-v4-style\"> header.jf-topb"
+        },
+        {
+            "term": "logo",
+            "line": 163,
+            "offset": 5766,
+            "preview": "out(moverChipSessao, 100); setTimeout(moverChipSessao, 500); })(); </script> <!-- APOLO_SESSAO_FIXA_V3_END --> <!-- JF_MINHA_LOGO_INLINE_V4_CSS_START --> <style id=\"jf-minha-logo-inline-v4-style\"> header.jf-topbar{ display:flex!important; align-it"
+        },
+        {
+            "term": "logo",
+            "line": 164,
+            "offset": 5815,
+            "preview": "ipSessao, 500); })(); </script> <!-- APOLO_SESSAO_FIXA_V3_END --> <!-- JF_MINHA_LOGO_INLINE_V4_CSS_START --> <style id=\"jf-minha-logo-inline-v4-style\"> header.jf-topbar{ display:flex!important; align-items:center!important; gap:14px!important; } h"
+        },
+        {
+            "term": "jf-topbar",
+            "line": 165,
+            "offset": 5845,
+            "preview": "> <!-- APOLO_SESSAO_FIXA_V3_END --> <!-- JF_MINHA_LOGO_INLINE_V4_CSS_START --> <style id=\"jf-minha-logo-inline-v4-style\"> header.jf-topbar{ display:flex!important; align-items:center!important; gap:14px!important; } header.jf-topbar > .jf-minha-lo"
+        },
+        {
+            "term": "topbar",
+            "line": 165,
+            "offset": 5848,
+            "preview": "!-- APOLO_SESSAO_FIXA_V3_END --> <!-- JF_MINHA_LOGO_INLINE_V4_CSS_START --> <style id=\"jf-minha-logo-inline-v4-style\"> header.jf-topbar{ display:flex!important; align-items:center!important; gap:14px!important; } header.jf-topbar > .jf-minha-logo-"
+        },
+        {
+            "term": "jf-topbar",
+            "line": 170,
+            "offset": 5951,
+            "preview": "nline-v4-style\"> header.jf-topbar{ display:flex!important; align-items:center!important; gap:14px!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha-logo-inline-v4{ display:flex!important; align-items:cente"
+        },
+        {
+            "term": "logo",
+            "line": 170,
+            "offset": 5973,
+            "preview": "r.jf-topbar{ display:flex!important; align-items:center!important; gap:14px!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha-logo-inline-v4{ display:flex!important; align-items:center!important; justi"
+        },
+        {
+            "term": "topbar",
+            "line": 170,
+            "offset": 5954,
+            "preview": "ne-v4-style\"> header.jf-topbar{ display:flex!important; align-items:center!important; gap:14px!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha-logo-inline-v4{ display:flex!important; align-items:center!i"
+        },
+        {
+            "term": "jf-topbar",
+            "line": 171,
+            "offset": 5996,
+            "preview": "y:flex!important; align-items:center!important; gap:14px!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha-logo-inline-v4{ display:flex!important; align-items:center!important; justify-content:flex-start!i"
+        },
+        {
+            "term": "logo",
+            "line": 171,
+            "offset": 6016,
+            "preview": "align-items:center!important; gap:14px!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha-logo-inline-v4{ display:flex!important; align-items:center!important; justify-content:flex-start!important; flex:0"
+        },
+        {
+            "term": "topbar",
+            "line": 171,
+            "offset": 5999,
+            "preview": "lex!important; align-items:center!important; gap:14px!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha-logo-inline-v4{ display:flex!important; align-items:center!important; justify-content:flex-start!impo"
+        },
+        {
+            "term": "jf-topbar",
+            "line": 185,
+            "offset": 6407,
+            "preview": "visibility:visible!important; overflow:visible!important; position:relative!important; z-index:80!important; } header.jf-topbar .jf-minha-logo-link{ display:flex!important; align-items:center!important; gap:10px!important; justify-c"
+        },
+        {
+            "term": "logo",
+            "line": 185,
+            "offset": 6427,
+            "preview": "mportant; overflow:visible!important; position:relative!important; z-index:80!important; } header.jf-topbar .jf-minha-logo-link{ display:flex!important; align-items:center!important; gap:10px!important; justify-content:center!import"
+        },
+        {
+            "term": "topbar",
+            "line": 185,
+            "offset": 6410,
+            "preview": "ibility:visible!important; overflow:visible!important; position:relative!important; z-index:80!important; } header.jf-topbar .jf-minha-logo-link{ display:flex!important; align-items:center!important; gap:10px!important; justify-cont"
+        },
+        {
+            "term": "jf-topbar",
+            "line": 200,
+            "offset": 6858,
+            "preview": "nt; border:none!important; box-shadow:none!important; opacity:1!important; visibility:visible!important; } header.jf-topbar .jf-minha-logo-svg{ display:flex!important; width:56px!important; min-width:56px!important; height:56px!"
+        },
+        {
+            "term": "logo",
+            "line": 200,
+            "offset": 6878,
+            "preview": "important; box-shadow:none!important; opacity:1!important; visibility:visible!important; } header.jf-topbar .jf-minha-logo-svg{ display:flex!important; width:56px!important; min-width:56px!important; height:56px!important; align"
+        },
+        {
+            "term": "topbar",
+            "line": 200,
+            "offset": 6861,
+            "preview": "border:none!important; box-shadow:none!important; opacity:1!important; visibility:visible!important; } header.jf-topbar .jf-minha-logo-svg{ display:flex!important; width:56px!important; min-width:56px!important; height:56px!imp"
+        },
+        {
+            "term": "jf-topbar",
+            "line": 210,
+            "offset": 7139,
+            "preview": "items:center!important; justify-content:center!important; opacity:1!important; visibility:visible!important; } header.jf-topbar .jf-minha-logo-svg svg{ display:block!important; width:56px!important; height:56px!important; max-width:"
+        },
+        {
+            "term": "logo",
+            "line": 210,
+            "offset": 7159,
+            "preview": "nt; justify-content:center!important; opacity:1!important; visibility:visible!important; } header.jf-topbar .jf-minha-logo-svg svg{ display:block!important; width:56px!important; height:56px!important; max-width:none!important;"
+        },
+        {
+            "term": "topbar",
+            "line": 210,
+            "offset": 7142,
+            "preview": "ms:center!important; justify-content:center!important; opacity:1!important; visibility:visible!important; } header.jf-topbar .jf-minha-logo-svg svg{ display:block!important; width:56px!important; height:56px!important; max-width:non"
+        },
+        {
+            "term": "jf-topbar",
+            "line": 218,
+            "offset": 7357,
+            "preview": "height:56px!important; max-width:none!important; max-height:none!important; overflow:visible!important; } header.jf-topbar .jf-minha-logo-text{ display:none!important; } header.jf-topbar .jf-nav{ min-width:0!important; flex:1 1 aut"
+        },
+        {
+            "term": "logo",
+            "line": 218,
+            "offset": 7377,
+            "preview": "ortant; max-width:none!important; max-height:none!important; overflow:visible!important; } header.jf-topbar .jf-minha-logo-text{ display:none!important; } header.jf-topbar .jf-nav{ min-width:0!important; flex:1 1 auto!important; } @medi"
+        },
+        {
+            "term": "topbar",
+            "line": 218,
+            "offset": 7360,
+            "preview": "height:56px!important; max-width:none!important; max-height:none!important; overflow:visible!important; } header.jf-topbar .jf-minha-logo-text{ display:none!important; } header.jf-topbar .jf-nav{ min-width:0!important; flex:1 1 auto!i"
+        },
+        {
+            "term": "jf-nav",
+            "line": 221,
+            "offset": 7436,
+            "preview": "mportant; overflow:visible!important; } header.jf-topbar .jf-minha-logo-text{ display:none!important; } header.jf-topbar .jf-nav{ min-width:0!important; flex:1 1 auto!important; } @media(max-width:820px){ header.jf-topbar{ flex-wrap"
+        },
+        {
+            "term": "jf-topbar",
+            "line": 221,
+            "offset": 7425,
+            "preview": "ight:none!important; overflow:visible!important; } header.jf-topbar .jf-minha-logo-text{ display:none!important; } header.jf-topbar .jf-nav{ min-width:0!important; flex:1 1 auto!important; } @media(max-width:820px){ header.jf-topbar{"
+        },
+        {
+            "term": "topbar",
+            "line": 221,
+            "offset": 7428,
+            "preview": "t:none!important; overflow:visible!important; } header.jf-topbar .jf-minha-logo-text{ display:none!important; } header.jf-topbar .jf-nav{ min-width:0!important; flex:1 1 auto!important; } @media(max-width:820px){ header.jf-topbar{ f"
+        },
+        {
+            "term": "jf-topbar",
+            "line": 226,
+            "offset": 7538,
+            "preview": "ortant; } header.jf-topbar .jf-nav{ min-width:0!important; flex:1 1 auto!important; } @media(max-width:820px){ header.jf-topbar{ flex-wrap:wrap!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha"
+        },
+        {
+            "term": "topbar",
+            "line": 226,
+            "offset": 7541,
+            "preview": "ant; } header.jf-topbar .jf-nav{ min-width:0!important; flex:1 1 auto!important; } @media(max-width:820px){ header.jf-topbar{ flex-wrap:wrap!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha-lo"
+        },
+        {
+            "term": "jf-topbar",
+            "line": 229,
+            "offset": 7600,
+            "preview": "flex:1 1 auto!important; } @media(max-width:820px){ header.jf-topbar{ flex-wrap:wrap!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha-logo-inline-v4{ width:100%!important; justify"
+        },
+        {
+            "term": "logo",
+            "line": 229,
+            "offset": 7622,
+            "preview": "ortant; } @media(max-width:820px){ header.jf-topbar{ flex-wrap:wrap!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha-logo-inline-v4{ width:100%!important; justify-content:center!import"
+        },
+        {
+            "term": "topbar",
+            "line": 229,
+            "offset": 7603,
+            "preview": "flex:1 1 auto!important; } @media(max-width:820px){ header.jf-topbar{ flex-wrap:wrap!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha-logo-inline-v4{ width:100%!important; justify-co"
+        },
+        {
+            "term": "jf-topbar",
+            "line": 230,
+            "offset": 7649,
+            "preview": "820px){ header.jf-topbar{ flex-wrap:wrap!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha-logo-inline-v4{ width:100%!important; justify-content:center!important; } header.jf-to"
+        },
+        {
+            "term": "logo",
+            "line": 230,
+            "offset": 7669,
+            "preview": "f-topbar{ flex-wrap:wrap!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha-logo-inline-v4{ width:100%!important; justify-content:center!important; } header.jf-topbar .jf-minha-logo-"
+        },
+        {
+            "term": "topbar",
+            "line": 230,
+            "offset": 7652,
+            "preview": "px){ header.jf-topbar{ flex-wrap:wrap!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha-logo-inline-v4{ width:100%!important; justify-content:center!important; } header.jf-topba"
+        },
+        {
+            "term": "jf-topbar",
+            "line": 234,
+            "offset": 7774,
+            "preview": "ader.jf-topbar .jf-minha-logo-inline-v4{ width:100%!important; justify-content:center!important; } header.jf-topbar .jf-minha-logo-link{ min-height:56px!important; } header.jf-topbar .jf-nav{ width:100%!important"
+        },
+        {
+            "term": "logo",
+            "line": 234,
+            "offset": 7794,
+            "preview": "inha-logo-inline-v4{ width:100%!important; justify-content:center!important; } header.jf-topbar .jf-minha-logo-link{ min-height:56px!important; } header.jf-topbar .jf-nav{ width:100%!important; overflow-x"
+        },
+        {
+            "term": "topbar",
+            "line": 234,
+            "offset": 7777,
+            "preview": "r.jf-topbar .jf-minha-logo-inline-v4{ width:100%!important; justify-content:center!important; } header.jf-topbar .jf-minha-logo-link{ min-height:56px!important; } header.jf-topbar .jf-nav{ width:100%!important;"
+        },
+        {
+            "term": "jf-nav",
+            "line": 237,
+            "offset": 7868,
+            "preview": ":center!important; } header.jf-topbar .jf-minha-logo-link{ min-height:56px!important; } header.jf-topbar .jf-nav{ width:100%!important; overflow-x:auto!important; white-space:nowrap!important; } } </style> <!"
+        },
+        {
+            "term": "jf-topbar",
+            "line": 237,
+            "offset": 7857,
+            "preview": "ify-content:center!important; } header.jf-topbar .jf-minha-logo-link{ min-height:56px!important; } header.jf-topbar .jf-nav{ width:100%!important; overflow-x:auto!important; white-space:nowrap!important; } }"
+        },
+        {
+            "term": "topbar",
+            "line": 237,
+            "offset": 7860,
+            "preview": "-content:center!important; } header.jf-topbar .jf-minha-logo-link{ min-height:56px!important; } header.jf-topbar .jf-nav{ width:100%!important; overflow-x:auto!important; white-space:nowrap!important; } } </s"
+        },
+        {
+            "term": "logo",
+            "line": 244,
+            "offset": 8010,
+            "preview": "width:100%!important; overflow-x:auto!important; white-space:nowrap!important; } } </style> <!-- JF_MINHA_LOGO_INLINE_V4_CSS_END --> <!-- APOLO_DEV_SHARED_STYLE_START --> <style id=\"apolo-dev-shared-style\"> .apolo-dev-credit{ displ"
+        },
+        {
+            "term": "apolo",
+            "line": 246,
+            "offset": 8043,
+            "preview": "overflow-x:auto!important; white-space:nowrap!important; } } </style> <!-- JF_MINHA_LOGO_INLINE_V4_CSS_END --> <!-- APOLO_DEV_SHARED_STYLE_START --> <style id=\"apolo-dev-shared-style\"> .apolo-dev-credit{ display:inline-flex!important; ali"
+        },
+        {
+            "term": "apolo",
+            "line": 247,
+            "offset": 8087,
+            "preview": "ace:nowrap!important; } } </style> <!-- JF_MINHA_LOGO_INLINE_V4_CSS_END --> <!-- APOLO_DEV_SHARED_STYLE_START --> <style id=\"apolo-dev-shared-style\"> .apolo-dev-credit{ display:inline-flex!important; align-items:center!important; gap:5px!impor"
+        },
+        {
+            "term": "apolo",
+            "line": 248,
+            "offset": 8113,
+            "preview": "} } </style> <!-- JF_MINHA_LOGO_INLINE_V4_CSS_END --> <!-- APOLO_DEV_SHARED_STYLE_START --> <style id=\"apolo-dev-shared-style\"> .apolo-dev-credit{ display:inline-flex!important; align-items:center!important; gap:5px!important; } .apolo-dev-link{"
+        },
+        {
+            "term": "apolo",
+            "line": 253,
+            "offset": 8226,
+            "preview": "-shared-style\"> .apolo-dev-credit{ display:inline-flex!important; align-items:center!important; gap:5px!important; } .apolo-dev-link{ position:relative!important; display:inline-flex!important; align-items:center!important; justify-"
+        },
+        {
+            "term": "apolo",
+            "line": 268,
+            "offset": 8829,
+            "preview": "round-clip:text!important; color:transparent!important; text-shadow:0 0 14px rgba(255,184,0,.22)!important; animation:apoloDevShine 2.8s linear infinite, apoloDevPulse 2.2s ease-in-out infinite!important; pointer-events:auto!important; } .apolo"
+        },
+        {
+            "term": "apolo",
+            "line": 268,
+            "offset": 8865,
+            "preview": ":transparent!important; text-shadow:0 0 14px rgba(255,184,0,.22)!important; animation:apoloDevShine 2.8s linear infinite, apoloDevPulse 2.2s ease-in-out infinite!important; pointer-events:auto!important; } .apolo-dev-link svg{ width:15px!import"
+        },
+        {
+            "term": "apolo",
+            "line": 271,
+            "offset": 8954,
+            "preview": "tion:apoloDevShine 2.8s linear infinite, apoloDevPulse 2.2s ease-in-out infinite!important; pointer-events:auto!important; } .apolo-dev-link svg{ width:15px!important; height:15px!important; min-width:15px!important; stroke:#FFD700!importan"
+        },
+        {
+            "term": "apolo",
+            "line": 279,
+            "offset": 9182,
+            "preview": "ant; stroke:#FFD700!important; color:#FFD700!important; filter:drop-shadow(0 0 7px rgba(255,184,0,.28))!important; } .apolo-dev-link::after{ content:\"\"!important; position:absolute!important; left:19px!important; right:0!important;"
+        },
+        {
+            "term": "apolo",
+            "line": 291,
+            "offset": 9598,
+            "preview": ")!important; opacity:.82!important; transform:scaleX(.72)!important; transform-origin:center!important; animation:apoloDevUnderline 2.2s ease-in-out infinite!important; } .apolo-dev-link:hover{ filter:brightness(1.12) saturate(1.14)!importa"
+        },
+        {
+            "term": "apolo",
+            "line": 293,
+            "offset": 9656,
+            "preview": "eX(.72)!important; transform-origin:center!important; animation:apoloDevUnderline 2.2s ease-in-out infinite!important; } .apolo-dev-link:hover{ filter:brightness(1.12) saturate(1.14)!important; text-shadow:0 0 20px rgba(255,184,0,.45)!important"
+        },
+        {
+            "term": "apolo",
+            "line": 297,
+            "offset": 9801,
+            "preview": "hover{ filter:brightness(1.12) saturate(1.14)!important; text-shadow:0 0 20px rgba(255,184,0,.45)!important; } @keyframes apoloDevShine{ 0%{background-position:0% 50%} 100%{background-position:220% 50%} } @keyframes apoloDevPulse{ 0%,100%{t"
+        },
+        {
+            "term": "apolo",
+            "line": 301,
+            "offset": 9903,
+            "preview": "45)!important; } @keyframes apoloDevShine{ 0%{background-position:0% 50%} 100%{background-position:220% 50%} } @keyframes apoloDevPulse{ 0%,100%{transform:translateY(0) scale(1)} 50%{transform:translateY(-1px) scale(1.025)} } @keyframes apoloDe"
+        },
+        {
+            "term": "apolo",
+            "line": 305,
+            "offset": 10026,
+            "preview": "frames apoloDevPulse{ 0%,100%{transform:translateY(0) scale(1)} 50%{transform:translateY(-1px) scale(1.025)} } @keyframes apoloDevUnderline{ 0%,100%{opacity:.42;transform:scaleX(.64)} 50%{opacity:1;transform:scaleX(1)} } @media(prefers-reduced-"
+        },
+        {
+            "term": "apolo",
+            "line": 310,
+            "offset": 10177,
+            "preview": "0%,100%{opacity:.42;transform:scaleX(.64)} 50%{opacity:1;transform:scaleX(1)} } @media(prefers-reduced-motion:reduce){ .apolo-dev-link, .apolo-dev-link::after, .apolo-stability-chip, .apolo-system-strip::before{ animation:none!imp"
+        },
+        {
+            "term": "apolo",
+            "line": 311,
+            "offset": 10198,
+            "preview": ";transform:scaleX(.64)} 50%{opacity:1;transform:scaleX(1)} } @media(prefers-reduced-motion:reduce){ .apolo-dev-link, .apolo-dev-link::after, .apolo-stability-chip, .apolo-system-strip::before{ animation:none!important; } } </sty"
+        },
+        {
+            "term": "apolo",
+            "line": 312,
+            "offset": 10226,
+            "preview": "50%{opacity:1;transform:scaleX(1)} } @media(prefers-reduced-motion:reduce){ .apolo-dev-link, .apolo-dev-link::after, .apolo-stability-chip, .apolo-system-strip::before{ animation:none!important; } } </style> <!-- APOLO_DEV_SHARED_ST"
+        },
+        {
+            "term": "apolo",
+            "line": 313,
+            "offset": 10253,
+            "preview": "leX(1)} } @media(prefers-reduced-motion:reduce){ .apolo-dev-link, .apolo-dev-link::after, .apolo-stability-chip, .apolo-system-strip::before{ animation:none!important; } } </style> <!-- APOLO_DEV_SHARED_STYLE_END --> <!-- APOLO_ADM"
+        },
+        {
+            "term": "apolo",
+            "line": 318,
+            "offset": 10337,
+            "preview": "-link::after, .apolo-stability-chip, .apolo-system-strip::before{ animation:none!important; } } </style> <!-- APOLO_DEV_SHARED_STYLE_END --> <!-- APOLO_ADMIN_DEV_STYLE_START --> <style id=\"apolo-admin-dev-style\"> .jf-userbar .apolo-admin-d"
+        },
+        {
+            "term": "apolo",
+            "line": 320,
+            "offset": 10374,
+            "preview": "ip, .apolo-system-strip::before{ animation:none!important; } } </style> <!-- APOLO_DEV_SHARED_STYLE_END --> <!-- APOLO_ADMIN_DEV_STYLE_START --> <style id=\"apolo-admin-dev-style\"> .jf-userbar .apolo-admin-dev-chip, .apolo-admin-dev-chip{ d"
+        },
+        {
+            "term": "apolo",
+            "line": 321,
+            "offset": 10417,
+            "preview": "animation:none!important; } } </style> <!-- APOLO_DEV_SHARED_STYLE_END --> <!-- APOLO_ADMIN_DEV_STYLE_START --> <style id=\"apolo-admin-dev-style\"> .jf-userbar .apolo-admin-dev-chip, .apolo-admin-dev-chip{ display:inline-flex!important; align-ite"
+        },
+        {
+            "term": "apolo",
+            "line": 322,
+            "offset": 10454,
+            "preview": "/style> <!-- APOLO_DEV_SHARED_STYLE_END --> <!-- APOLO_ADMIN_DEV_STYLE_START --> <style id=\"apolo-admin-dev-style\"> .jf-userbar .apolo-admin-dev-chip, .apolo-admin-dev-chip{ display:inline-flex!important; align-items:center!important; gap:6px!impo"
+        },
+        {
+            "term": "userbar",
+            "line": 322,
+            "offset": 10445,
+            "preview": "} } </style> <!-- APOLO_DEV_SHARED_STYLE_END --> <!-- APOLO_ADMIN_DEV_STYLE_START --> <style id=\"apolo-admin-dev-style\"> .jf-userbar .apolo-admin-dev-chip, .apolo-admin-dev-chip{ display:inline-flex!important; align-items:center!important; gap"
+        },
+        {
+            "term": "apolo",
+            "line": 323,
+            "offset": 10477,
+            "preview": "SHARED_STYLE_END --> <!-- APOLO_ADMIN_DEV_STYLE_START --> <style id=\"apolo-admin-dev-style\"> .jf-userbar .apolo-admin-dev-chip, .apolo-admin-dev-chip{ display:inline-flex!important; align-items:center!important; gap:6px!important; min-height:2"
+        },
+        {
+            "term": "apolo",
+            "line": 335,
+            "offset": 10888,
+            "preview": "(255,184,0,.075)!important; box-shadow:0 6px 14px rgba(0,0,0,.06)!important; white-space:nowrap!important; } .jf-userbar .apolo-admin-dev-chip small, .apolo-admin-dev-chip small{ color:var(--tx-soft, rgba(255,255,255,.68))!important; font-size:"
+        },
+        {
+            "term": "userbar",
+            "line": 335,
+            "offset": 10879,
+            "preview": "ound:rgba(255,184,0,.075)!important; box-shadow:0 6px 14px rgba(0,0,0,.06)!important; white-space:nowrap!important; } .jf-userbar .apolo-admin-dev-chip small, .apolo-admin-dev-chip small{ color:var(--tx-soft, rgba(255,255,255,.68))!important; f"
+        },
+        {
+            "term": "apolo",
+            "line": 336,
+            "offset": 10917,
+            "preview": "box-shadow:0 6px 14px rgba(0,0,0,.06)!important; white-space:nowrap!important; } .jf-userbar .apolo-admin-dev-chip small, .apolo-admin-dev-chip small{ color:var(--tx-soft, rgba(255,255,255,.68))!important; font-size:10px!important; line-heig"
+        },
+        {
+            "term": "apolo",
+            "line": 350,
+            "offset": 11308,
+            "preview": "oter-dev-credit{ min-width:0!important; } .jf-footer-dev-credit strong{ display:block!important; } .jf-footer-dev-credit .apolo-dev-credit{ margin-top:4px!important; } @media(max-width:780px){ .jf-userbar .apolo-admin-dev-chip{ width:10"
+        },
+        {
+            "term": "apolo",
+            "line": 354,
+            "offset": 11400,
+            "preview": "k!important; } .jf-footer-dev-credit .apolo-dev-credit{ margin-top:4px!important; } @media(max-width:780px){ .jf-userbar .apolo-admin-dev-chip{ width:100%!important; justify-content:center!important; } } </style> <!-- APOLO_ADMIN_DE"
+        },
+        {
+            "term": "userbar",
+            "line": 354,
+            "offset": 11391,
+            "preview": "play:block!important; } .jf-footer-dev-credit .apolo-dev-credit{ margin-top:4px!important; } @media(max-width:780px){ .jf-userbar .apolo-admin-dev-chip{ width:100%!important; justify-content:center!important; } } </style> <!-- APOLO"
+        },
+        {
+            "term": "apolo",
+            "line": 360,
+            "offset": 11516,
+            "preview": ".jf-userbar .apolo-admin-dev-chip{ width:100%!important; justify-content:center!important; } } </style> <!-- APOLO_ADMIN_DEV_STYLE_END --> </head> <body class=\"<?php echo $dark ? 'dark' : ''; ?>\"> <?php $bannerCookies = APP_PATH . \"/app"
+        },
+        {
+            "term": "jf-topbar",
+            "line": 369,
+            "offset": 11776,
+            "preview": "/views/partials/banner_cookies.php\"; if (file_exists($bannerCookies)) { require_once $bannerCookies; } ?> <header class=\"jf-topbar\"> <!-- JF_MINHA_LOGO_INLINE_V4_START --> <div class=\"jf-topbar-logo jf-minha-logo-inline-v4\" data-jf-inline-logo"
+        },
+        {
+            "term": "topbar",
+            "line": 369,
+            "offset": 11779,
+            "preview": "ews/partials/banner_cookies.php\"; if (file_exists($bannerCookies)) { require_once $bannerCookies; } ?> <header class=\"jf-topbar\"> <!-- JF_MINHA_LOGO_INLINE_V4_START --> <div class=\"jf-topbar-logo jf-minha-logo-inline-v4\" data-jf-inline-logo=\"1"
+        },
+        {
+            "term": "logo",
+            "line": 370,
+            "offset": 11806,
+            "preview": ".php\"; if (file_exists($bannerCookies)) { require_once $bannerCookies; } ?> <header class=\"jf-topbar\"> <!-- JF_MINHA_LOGO_INLINE_V4_START --> <div class=\"jf-topbar-logo jf-minha-logo-inline-v4\" data-jf-inline-logo=\"1\"> <a class=\"jf-minha-l"
+        },
+        {
+            "term": "jf-topbar",
+            "line": 371,
+            "offset": 11847,
+            "preview": "{ require_once $bannerCookies; } ?> <header class=\"jf-topbar\"> <!-- JF_MINHA_LOGO_INLINE_V4_START --> <div class=\"jf-topbar-logo jf-minha-logo-inline-v4\" data-jf-inline-logo=\"1\"> <a class=\"jf-minha-logo-link\" href=\"<?php echo linkRota('prod"
+        },
+        {
+            "term": "jf-topbar-logo",
+            "line": 371,
+            "offset": 11847,
+            "preview": "{ require_once $bannerCookies; } ?> <header class=\"jf-topbar\"> <!-- JF_MINHA_LOGO_INLINE_V4_START --> <div class=\"jf-topbar-logo jf-minha-logo-inline-v4\" data-jf-inline-logo=\"1\"> <a class=\"jf-minha-logo-link\" href=\"<?php echo linkRota('prod"
+        },
+        {
+            "term": "logo",
+            "line": 371,
+            "offset": 11857,
+            "preview": "uire_once $bannerCookies; } ?> <header class=\"jf-topbar\"> <!-- JF_MINHA_LOGO_INLINE_V4_START --> <div class=\"jf-topbar-logo jf-minha-logo-inline-v4\" data-jf-inline-logo=\"1\"> <a class=\"jf-minha-logo-link\" href=\"<?php echo linkRota('produto', 'ind"
+        },
+        {
+            "term": "logo",
+            "line": 371,
+            "offset": 11871,
+            "preview": "nerCookies; } ?> <header class=\"jf-topbar\"> <!-- JF_MINHA_LOGO_INLINE_V4_START --> <div class=\"jf-topbar-logo jf-minha-logo-inline-v4\" data-jf-inline-logo=\"1\"> <a class=\"jf-minha-logo-link\" href=\"<?php echo linkRota('produto', 'index'); ?>\" aria"
+        },
+        {
+            "term": "logo",
+            "line": 371,
+            "offset": 11902,
+            "preview": "ss=\"jf-topbar\"> <!-- JF_MINHA_LOGO_INLINE_V4_START --> <div class=\"jf-topbar-logo jf-minha-logo-inline-v4\" data-jf-inline-logo=\"1\"> <a class=\"jf-minha-logo-link\" href=\"<?php echo linkRota('produto', 'index'); ?>\" aria-label=\"<?php echo htmlspecialc"
+        },
+        {
+            "term": "topbar",
+            "line": 371,
+            "offset": 11850,
+            "preview": "require_once $bannerCookies; } ?> <header class=\"jf-topbar\"> <!-- JF_MINHA_LOGO_INLINE_V4_START --> <div class=\"jf-topbar-logo jf-minha-logo-inline-v4\" data-jf-inline-logo=\"1\"> <a class=\"jf-minha-logo-link\" href=\"<?php echo linkRota('produto"
+        },
+        {
+            "term": "logo",
+            "line": 372,
+            "offset": 11935,
+            "preview": "_LOGO_INLINE_V4_START --> <div class=\"jf-topbar-logo jf-minha-logo-inline-v4\" data-jf-inline-logo=\"1\"> <a class=\"jf-minha-logo-link\" href=\"<?php echo linkRota('produto', 'index'); ?>\" aria-label=\"<?php echo htmlspecialchars((string)APP_NAME, ENT_QUOTES"
+        },
+        {
+            "term": "logo",
+            "line": 373,
+            "offset": 12112,
+            "preview": "'index'); ?>\" aria-label=\"<?php echo htmlspecialchars((string)APP_NAME, ENT_QUOTES, 'UTF-8'); ?>\"> <span class=\"jf-minha-logo-svg\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" width=\"100%\" height=\"100%\"> <defs>"
+        },
+        {
+            "term": "logo",
+            "line": 411,
+            "offset": 13284,
+            "preview": "=\"url(#gold-grad)\" text-anchor=\"middle\" filter=\"url(#glow)\"> JF </text> </svg></span> <span class=\"jf-minha-logo-text\"><?php echo htmlspecialchars((string)APP_NAME, ENT_QUOTES, 'UTF-8'); ?></span> </a> </div> <!-- JF_MINHA_LOGO_IN"
+        },
+        {
+            "term": "logo",
+            "line": 414,
+            "offset": 13407,
+            "preview": "-minha-logo-text\"><?php echo htmlspecialchars((string)APP_NAME, ENT_QUOTES, 'UTF-8'); ?></span> </a> </div> <!-- JF_MINHA_LOGO_INLINE_V4_END --> <nav class=\"jf-nav\"> <a href=\"<?php echo linkRota('venda', 'pdv'); ?>\"><?php echo function_exist"
+        },
+        {
+            "term": "jf-nav",
+            "line": 417,
+            "offset": 13444,
+            "preview": "ialchars((string)APP_NAME, ENT_QUOTES, 'UTF-8'); ?></span> </a> </div> <!-- JF_MINHA_LOGO_INLINE_V4_END --> <nav class=\"jf-nav\"> <a href=\"<?php echo linkRota('venda', 'pdv'); ?>\"><?php echo function_exists('icone') ? icone('caixa', 16) : '';"
+        },
+        {
+            "term": "logo",
+            "line": 433,
+            "offset": 14869,
+            "preview": "ction_exists('icone') ? icone('lua', 16) : ''; ?></span><span>Tema</span></button> <a href=\"<?php echo linkRota('auth', 'logout'); ?>\" class=\"jf-sair\"><?php echo function_exists('icone') ? icone('sair', 16) : ''; ?> Sair</a> <!-- JF_NOTI"
+        },
+        {
+            "term": "userbar",
+            "line": 452,
+            "offset": 15748,
+            "preview": "dge\" hidden>0</span> </button> <!-- JF_NOTIFICACOES_SINO_V2_END --> </nav> <div class=\"jf-userbar\"> <span>Conectado como <b><?php echo htmlspecialchars(class_exists('Auth') ? Auth::nome() : '', ENT_QUOTES, 'UTF-8"
+        }
+    ],
+    "img_tags": [],
+    "svg_tags": [
+        {
+            "index": 1,
+            "type": "svg",
+            "line_start": 373,
+            "line_end": 410,
+            "bytes": 1105,
+            "kb": 1.08,
+            "id": "",
+            "class": "",
+            "src": "",
+            "href": "",
+            "alt": "",
+            "preview": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" width=\"100%\" height=\"100%\"> <defs> <linearGradient id=\"gold-grad\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"> <stop offset=\"0%\" stop-color=\"#FFE55C\" /> <stop offset=\"40%\" stop-color=\"#FFD700\" /> <stop offs"
+        },
+        {
+            "index": 2,
+            "type": "svg",
+            "line_start": 438,
+            "line_end": 441,
+            "bytes": 299,
+            "kb": 0.29,
+            "id": "",
+            "class": "",
+            "src": "",
+            "href": "",
+            "alt": "",
+            "preview": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9\"></path> <path d=\"M13.73 21a2 2 0 0 1-3.46 0\"></path> </svg>"
+        }
+    ],
+    "style_blocks": [
+        {
+            "index": 1,
+            "type": "style",
+            "line_start": 88,
+            "line_end": 113,
+            "bytes": 763,
+            "kb": 0.75,
+            "id": "apolo-sessao-fixa-v3-style",
+            "class": "",
+            "src": "",
+            "href": "",
+            "alt": "",
+            "preview": "<style id=\"apolo-sessao-fixa-v3-style\"> .user-connected-line-apolo{ display:inline-flex!important; align-items:center!important; gap:8px!important; flex-wrap:wrap!important; justify-content:center!important; } .user-connected-line-apolo .user-session-chip{ mar"
+        },
+        {
+            "index": 2,
+            "type": "style",
+            "line_start": 164,
+            "line_end": 243,
+            "bytes": 2200,
+            "kb": 2.15,
+            "id": "jf-minha-logo-inline-v4-style",
+            "class": "",
+            "src": "",
+            "href": "",
+            "alt": "",
+            "preview": "<style id=\"jf-minha-logo-inline-v4-style\"> header.jf-topbar{ display:flex!important; align-items:center!important; gap:14px!important; } header.jf-topbar > .jf-minha-logo-inline-v4, header.jf-topbar .jf-minha-logo-inline-v4{ display:flex!important; align-items"
+        },
+        {
+            "index": 3,
+            "type": "style",
+            "line_start": 247,
+            "line_end": 317,
+            "bytes": 2255,
+            "kb": 2.2,
+            "id": "apolo-dev-shared-style",
+            "class": "",
+            "src": "",
+            "href": "",
+            "alt": "",
+            "preview": "<style id=\"apolo-dev-shared-style\"> .apolo-dev-credit{ display:inline-flex!important; align-items:center!important; gap:5px!important; } .apolo-dev-link{ position:relative!important; display:inline-flex!important; align-items:center!important; justify-content:"
+        },
+        {
+            "index": 4,
+            "type": "style",
+            "line_start": 321,
+            "line_end": 359,
+            "bytes": 1104,
+            "kb": 1.08,
+            "id": "apolo-admin-dev-style",
+            "class": "",
+            "src": "",
+            "href": "",
+            "alt": "",
+            "preview": "<style id=\"apolo-admin-dev-style\"> .jf-userbar .apolo-admin-dev-chip, .apolo-admin-dev-chip{ display:inline-flex!important; align-items:center!important; gap:6px!important; min-height:28px!important; padding:0 10px!important; border-radius:999px!important; bor"
+        }
+    ],
+    "script_blocks": [
+        {
+            "index": 1,
+            "type": "script",
+            "line_start": 66,
+            "line_end": 66,
+            "bytes": 69,
+            "kb": 0.07,
+            "id": "",
+            "class": "",
+            "src": "",
+            "href": "",
+            "alt": "",
+            "preview": "<script>window.location.href=' . json_encode($redirect) . ';</script>"
+        },
+        {
+            "index": 2,
+            "type": "script",
+            "line_start": 115,
+            "line_end": 160,
+            "bytes": 1307,
+            "kb": 1.28,
+            "id": "apolo-sessao-fixa-v3-script",
+            "class": "",
+            "src": "",
+            "href": "",
+            "alt": "",
+            "preview": "<script id=\"apolo-sessao-fixa-v3-script\"> (function () { if (window.__apoloSessaoFixaV3) return; window.__apoloSessaoFixaV3 = true; function normalizarTexto(s) { return String(s || '') .toLowerCase() .normalize('NFD') .replace(/[\\u0300-\\u036f]/g, '') .replace("
+        }
+    ],
+    "link_tags": [
+        {
+            "index": 1,
+            "type": "link",
+            "line_start": 79,
+            "line_end": 79,
+            "bytes": 67,
+            "kb": 0.07,
+            "id": "",
+            "class": "",
+            "src": "",
+            "href": "",
+            "alt": "",
+            "preview": "<link rel=\"icon\" type=\"image/svg+xml\" href=\"<?php echo BASE_URL; ?>"
+        },
+        {
+            "index": 2,
+            "type": "link",
+            "line_start": 80,
+            "line_end": 80,
+            "bytes": 156,
+            "kb": 0.15,
+            "id": "",
+            "class": "",
+            "src": "",
+            "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap",
+            "alt": "",
+            "preview": "<link href=\"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap\" rel=\"stylesheet\">"
+        },
+        {
+            "index": 3,
+            "type": "link",
+            "line_start": 81,
+            "line_end": 81,
+            "bytes": 72,
+            "kb": 0.07,
+            "id": "",
+            "class": "",
+            "src": "",
+            "href": "<?php echo rtrim((string)BASE_URL,",
+            "alt": "",
+            "preview": "<link rel=\"stylesheet\" href=\"<?php echo rtrim((string)BASE_URL, '/'); ?>"
+        },
+        {
+            "index": 4,
+            "type": "link",
+            "line_start": 83,
+            "line_end": 83,
+            "bytes": 72,
+            "kb": 0.07,
+            "id": "",
+            "class": "",
+            "src": "",
+            "href": "<?php echo rtrim((string)BASE_URL,",
+            "alt": "",
+            "preview": "<link rel=\"stylesheet\" href=\"<?php echo rtrim((string)BASE_URL, \"/\"); ?>"
+        },
+        {
+            "index": 5,
+            "type": "link",
+            "line_start": 85,
+            "line_end": 85,
+            "bytes": 72,
+            "kb": 0.07,
+            "id": "",
+            "class": "",
+            "src": "",
+            "href": "<?php echo rtrim((string)BASE_URL,",
+            "alt": "",
+            "preview": "<link rel=\"stylesheet\" href=\"<?php echo rtrim((string)BASE_URL, \"/\"); ?>"
+        }
+    ],
+    "apolo": {
+        "markers": [
+            {
+                "marker": "APOLO_HISTORICO_PAGAMENTOS_ENDPOINT_START",
+                "base": "APOLO_HISTORICO_PAGAMENTOS_ENDPOINT",
+                "kind": "START",
+                "offset": 9,
+                "line": 2
+            },
+            {
+                "marker": "APOLO_HISTORICO_PAGAMENTOS_ENDPOINT_END",
+                "base": "APOLO_HISTORICO_PAGAMENTOS_ENDPOINT",
+                "kind": "END",
+                "offset": 412,
+                "line": 10
+            },
+            {
+                "marker": "APOLO_HISTORICO_INSIGHTS_ENDPOINT_START",
+                "base": "APOLO_HISTORICO_INSIGHTS_ENDPOINT",
+                "kind": "START",
+                "offset": 459,
+                "line": 12
+            },
+            {
+                "marker": "APOLO_HISTORICO_INSIGHTS_ENDPOINT_END",
+                "base": "APOLO_HISTORICO_INSIGHTS_ENDPOINT",
+                "kind": "END",
+                "offset": 824,
+                "line": 20
+            },
+            {
+                "marker": "APOLO_NOTIFICACOES_ENDPOINT_START",
+                "base": "APOLO_NOTIFICACOES_ENDPOINT",
+                "kind": "START",
+                "offset": 869,
+                "line": 22
+            },
+            {
+                "marker": "APOLO_NOTIFICACOES_ENDPOINT_END",
+                "base": "APOLO_NOTIFICACOES_ENDPOINT",
+                "kind": "END",
+                "offset": 1201,
+                "line": 30
+            },
+            {
+                "marker": "APOLO_MANTER_SESSAO_TOPO_START",
+                "base": "APOLO_MANTER_SESSAO_TOPO",
+                "kind": "START",
+                "offset": 1240,
+                "line": 32
+            },
+            {
+                "marker": "APOLO_MANTER_SESSAO_TOPO_END",
+                "base": "APOLO_MANTER_SESSAO_TOPO",
+                "kind": "END",
+                "offset": 2386,
+                "line": 69
+            },
+            {
+                "marker": "APOLO_SESSAO_FIXA_V3_START",
+                "base": "APOLO_SESSAO_FIXA_V3",
+                "kind": "START",
+                "offset": 3613,
+                "line": 87
+            },
+            {
+                "marker": "APOLO_SESSAO_FIXA_V3_END",
+                "base": "APOLO_SESSAO_FIXA_V3",
+                "kind": "END",
+                "offset": 5722,
+                "line": 161
+            },
+            {
+                "marker": "APOLO_DEV_SHARED_STYLE_START",
+                "base": "APOLO_DEV_SHARED_STYLE",
+                "kind": "START",
+                "offset": 8043,
+                "line": 246
+            },
+            {
+                "marker": "APOLO_DEV_SHARED_STYLE_END",
+                "base": "APOLO_DEV_SHARED_STYLE",
+                "kind": "END",
+                "offset": 10337,
+                "line": 318
+            },
+            {
+                "marker": "APOLO_ADMIN_DEV_STYLE_START",
+                "base": "APOLO_ADMIN_DEV_STYLE",
+                "kind": "START",
+                "offset": 10374,
+                "line": 320
+            },
+            {
+                "marker": "APOLO_ADMIN_DEV_STYLE_END",
+                "base": "APOLO_ADMIN_DEV_STYLE",
+                "kind": "END",
+                "offset": 11516,
+                "line": 360
+            }
+        ],
+        "paired_blocks": [
+            {
+                "base": "APOLO_HISTORICO_PAGAMENTOS_ENDPOINT",
+                "line_start": 2,
+                "line_end": 10,
+                "bytes": 442,
+                "kb": 0.43,
+                "has_logo": false,
+                "has_style": false,
+                "has_script": false,
+                "preview": "APOLO_HISTORICO_PAGAMENTOS_ENDPOINT_START */ $apoloHistoricoPagamentosHelper = (defined(\"APP_PATH\") ? APP_PATH : dirname(__DIR__, 3)) . \"/app/core/helpers/ApoloHistoricoPagamentos.php\"; if (file_exists($apoloHistoricoPagamentosHelper)) { require_once $apoloHis"
+            },
+            {
+                "base": "APOLO_HISTORICO_INSIGHTS_ENDPOINT",
+                "line_start": 12,
+                "line_end": 20,
+                "bytes": 402,
+                "kb": 0.39,
+                "has_logo": false,
+                "has_style": false,
+                "has_script": false,
+                "preview": "APOLO_HISTORICO_INSIGHTS_ENDPOINT_START */ $apoloHistoricoHelper = (defined(\"APP_PATH\") ? APP_PATH : dirname(__DIR__, 3)) . \"/app/core/helpers/ApoloHistoricoInsights.php\"; if (file_exists($apoloHistoricoHelper)) { require_once $apoloHistoricoHelper; if (class_"
+            },
+            {
+                "base": "APOLO_NOTIFICACOES_ENDPOINT",
+                "line_start": 22,
+                "line_end": 30,
+                "bytes": 363,
+                "kb": 0.35,
+                "has_logo": false,
+                "has_style": false,
+                "has_script": false,
+                "preview": "APOLO_NOTIFICACOES_ENDPOINT_START */ $apoloNotifHelper = (defined(\"APP_PATH\") ? APP_PATH : dirname(__DIR__, 3)) . \"/app/core/helpers/ApoloNotificacoes.php\"; if (file_exists($apoloNotifHelper)) { require_once $apoloNotifHelper; if (class_exists(\"ApoloNotificaco"
+            },
+            {
+                "base": "APOLO_MANTER_SESSAO_TOPO",
+                "line_start": 32,
+                "line_end": 69,
+                "bytes": 1174,
+                "kb": 1.15,
+                "has_logo": false,
+                "has_style": false,
+                "has_script": true,
+                "preview": "APOLO_MANTER_SESSAO_TOPO_START */ if (isset($_GET[\"_apolo_renovar_sessao\"]) && (string)$_GET[\"_apolo_renovar_sessao\"] === \"1\") { if (class_exists(\"Auth\")) { if (method_exists(\"Auth\", \"renovarAgora\")) { Auth::renovarAgora(); } else { if (session_status() !== PH"
+            },
+            {
+                "base": "APOLO_SESSAO_FIXA_V3",
+                "line_start": 87,
+                "line_end": 161,
+                "bytes": 2133,
+                "kb": 2.08,
+                "has_logo": false,
+                "has_style": true,
+                "has_script": true,
+                "preview": "APOLO_SESSAO_FIXA_V3_START --> <style id=\"apolo-sessao-fixa-v3-style\"> .user-connected-line-apolo{ display:inline-flex!important; align-items:center!important; gap:8px!important; flex-wrap:wrap!important; justify-content:center!important; } .user-connected-lin"
+            },
+            {
+                "base": "APOLO_DEV_SHARED_STYLE",
+                "line_start": 246,
+                "line_end": 318,
+                "bytes": 2320,
+                "kb": 2.27,
+                "has_logo": false,
+                "has_style": true,
+                "has_script": false,
+                "preview": "APOLO_DEV_SHARED_STYLE_START --> <style id=\"apolo-dev-shared-style\"> .apolo-dev-credit{ display:inline-flex!important; align-items:center!important; gap:5px!important; } .apolo-dev-link{ position:relative!important; display:inline-flex!important; align-items:c"
+            },
+            {
+                "base": "APOLO_ADMIN_DEV_STYLE",
+                "line_start": 320,
+                "line_end": 360,
+                "bytes": 1167,
+                "kb": 1.14,
+                "has_logo": false,
+                "has_style": true,
+                "has_script": false,
+                "preview": "APOLO_ADMIN_DEV_STYLE_START --> <style id=\"apolo-admin-dev-style\"> .jf-userbar .apolo-admin-dev-chip, .apolo-admin-dev-chip{ display:inline-flex!important; align-items:center!important; gap:6px!important; min-height:28px!important; padding:0 10px!important; bo"
+            }
+        ],
+        "unmatched": []
+    },
+    "topbar_blocks": [
+        {
+            "kind": "header-topbar",
+            "index": 1,
+            "line_start": 369,
+            "line_end": 472,
+            "bytes": 5096,
+            "kb": 4.98,
+            "has_logo": true,
+            "preview": "<header class=\"jf-topbar\"> <!-- JF_MINHA_LOGO_INLINE_V4_START --> <div class=\"jf-topbar-logo jf-minha-logo-inline-v4\" data-jf-inline-logo=\"1\"> <a class=\"jf-minha-logo-link\" href=\"<?php echo linkRota('produto', 'index'); ?>\" aria-label=\"<?php echo htmlspecialchars((string)APP_NAME, ENT_QUOTES, 'UTF-8'); ?>\"> <span class"
+        },
+        {
+            "kind": "jf-topbar-logo-div",
+            "index": 1,
+            "line_start": 371,
+            "line_end": 413,
+            "bytes": 1553,
+            "kb": 1.52,
+            "has_logo": true,
+            "preview": "<div class=\"jf-topbar-logo jf-minha-logo-inline-v4\" data-jf-inline-logo=\"1\"> <a class=\"jf-minha-logo-link\" href=\"<?php echo linkRota('produto', 'index'); ?>\" aria-label=\"<?php echo htmlspecialchars((string)APP_NAME, ENT_QUOTES, 'UTF-8'); ?>\"> <span class=\"jf-minha-logo-svg\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3."
+        },
+        {
+            "kind": "jf-nav-nav",
+            "index": 1,
+            "line_start": 417,
+            "line_end": 446,
+            "bytes": 2280,
+            "kb": 2.23,
+            "has_logo": true,
+            "preview": "<nav class=\"jf-nav\"> <a href=\"<?php echo linkRota('venda', 'pdv'); ?>\"><?php echo function_exists('icone') ? icone('caixa', 16) : ''; ?> Caixa</a> <a href=\"<?php echo linkRota('produto', 'index'); ?>\"><?php echo function_exists('icone') ? icone('estoque', 16) : ''; ?> Estoque</a> <a href=\"<?php echo linkRota('compra', "
+        },
+        {
+            "kind": "jf-userbar-div",
+            "index": 1,
+            "line_start": 452,
+            "line_end": 457,
+            "bytes": 398,
+            "kb": 0.39,
+            "has_logo": false,
+            "preview": "<div class=\"jf-userbar\"> <span>Conectado como <b><?php echo htmlspecialchars(class_exists('Auth') ? Auth::nome() : '', ENT_QUOTES, 'UTF-8'); ?></b></span> <?php if (class_exists('Auth') && method_exists('Auth', 'tipoLabel')): ?> <span class=\"jf-user-badge\"><?php echo htmlspecialchars(Auth::tipoLabel(), ENT_QUOTES, 'UTF"
+        }
+    ]
+}

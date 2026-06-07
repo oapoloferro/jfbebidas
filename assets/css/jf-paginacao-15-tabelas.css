@@ -1,0 +1,32 @@
+/* ========================================================= JF Bebidas - Paginação global + Caixa 4 por seção ========================================================= */.jf-pag-wrapper{ margin:14px 0 10px !important; padding:14px 16px !important; border-radius:16px !important; border:1px solid rgba(255,184,0,.18) !important; background:linear-gradient(180deg, rgba(255,184,0,.035), rgba(255,255,255,.01)) !important; box-shadow:inset 0 1px 0 rgba(255,255,255,.03) !important;
+}
+body:not(.dark).jf-pag-wrapper{ border-color:rgba(20,20,20,.10) !important; background:linear-gradient(180deg, rgba(255,255,255,.96), rgba(255,249,235,.92)) !important; box-shadow:0 8px 20px rgba(0,0,0,.04), inset 0 1px 0 rgba(255,255,255,.9) !important;
+}.jf-pag-top{ display:grid !important; grid-template-columns:minmax(260px,1fr) 180px 150px !important; gap:12px !important; align-items:end !important;
+}.jf-pag-field{display:grid !important; gap:6px !important;}.jf-pag-field label{ color:var(--tx-soft) !important; font-size:10.5px !important; font-weight:900 !important; text-transform:uppercase !important; letter-spacing:.04em !important;
+}.jf-pag-search-wrap{position:relative !important;}.jf-pag-search-wrap svg{ position:absolute !important; left:13px !important; top:50% !important; transform:translateY(-50%) !important; width:15px !important; height:15px !important; color:var(--primary) !important; pointer-events:none !important;
+}.jf-pag-search,.jf-pag-sort{ width:100% !important; height:40px !important; min-height:40px !important; border-radius:12px !important; font-size:13px !important;
+}.jf-pag-search{padding-left:38px !important;}.jf-pag-info{ min-height:40px !important; padding:0 12px !important; border-radius:12px !important; border:1px solid rgba(255,184,0,.15) !important; background:rgba(255,184,0,.05) !important; color:var(--tx-soft) !important; display:inline-flex !important; align-items:center !important; justify-content:center !important; gap:6px !important; font-size:11.5px !important; font-weight:850 !important; white-space:nowrap !important;
+}.jf-pag-info strong{color:var(--tx) !important;}.jf-pag-controls{ display:flex !important; align-items:center !important; justify-content:space-between !important; gap:10px !important; flex-wrap:wrap !important; margin-top:10px !important; padding-top:10px !important; border-top:1px solid rgba(255,255,255,.07) !important;
+}
+body:not(.dark).jf-pag-controls{border-top-color:rgba(20,20,20,.08) !important;}.jf-pag-status{ color:var(--tx-soft) !important; font-size:12px !important; font-weight:800 !important;
+}.jf-pag-footer,.jf-card-pag-footer{ margin-top:12px !important; padding:8px 18px 4px !important; display:flex !important; align-items:center !important; justify-content:center !important; width:100% !important; box-sizing:border-box !important;
+}.jf-pag-pages,.jf-card-pag-pages{ display:flex !important; flex-direction:row !important; align-items:center !important; justify-content:center !important; flex-wrap:wrap !important; gap:7px !important; width:auto !important; max-width:calc(100% - 24px) !important; padding:4px 8px !important; box-sizing:border-box !important;
+}
+body.jf-pag-footer.jf-pag-pages button.jf-pag-btn,
+body.jf-card-pag-footer.jf-card-pag-pages button.jf-pag-btn,.jf-pag-btn{ appearance:none !important; display:inline-flex !important; align-items:center !important; justify-content:center !important; flex:0 0 36px !important; width:36px !important; min-width:36px !important; max-width:36px !important; height:36px !important; min-height:36px !important; max-height:36px !important; padding:0 !important; margin:0 !important; border-radius:10px !important; border:1px solid rgba(255,255,255,.11) !important; background:rgba(255,255,255,.025) !important; color:var(--tx) !important; font-size:12.5px !important; font-weight:900 !important; line-height:1 !important; text-align:center !important; cursor:pointer !important; box-shadow:none !important; transition:transform.15s ease,border-color.15s ease,background.15s ease,box-shadow.15s ease !important;
+}
+body:not(.dark).jf-pag-btn{ border-color:rgba(20,20,20,.14) !important; background:#fff !important;
+}.jf-pag-btn:hover{ transform:translateY(-1px) !important; border-color:rgba(255,184,0,.45) !important; box-shadow:0 6px 14px rgba(0,0,0,.08) !important;
+}.jf-pag-btn.active{ background:linear-gradient(180deg,#ffc514,#efac00) !important; color:#111 !important; border-color:rgba(255,184,0,.70) !important; box-shadow:0 6px 16px rgba(255,184,0,.20) !important;
+}.jf-pag-btn[disabled]{ opacity:.42 !important; cursor:not-allowed !important; transform:none !important; box-shadow:none !important;
+}.jf-pag-empty-row td{text-align:center !important; padding:22px !important;}.jf-pag-empty-box{ border-radius:14px !important; border:1px dashed rgba(255,184,0,.28) !important; background:rgba(255,184,0,.04) !important; color:var(--tx-soft) !important; padding:18px !important; text-align:center !important; font-size:13px !important;
+}.jf-pag-empty-box strong{ display:block !important; color:var(--tx) !important; margin-bottom:4px !important;
+}
+tr.jf-pag-row-show,.jf-card-pag-show{animation:jfPagRowIn.14s ease-out both !important;}
+@keyframes jfPagRowIn{from{opacity:.65;transform:translateY(2px)}to{opacity:1;transform:translateY(0)}} /* Caixa / PDV */.jf-card-pag-wrapper{ margin-top:12px !important; padding:12px 14px !important; border-radius:16px !important; border:1px solid rgba(255,184,0,.18) !important; background:rgba(255,184,0,.04) !important; box-sizing:border-box !important;
+}
+body:not(.dark).jf-card-pag-wrapper{ border-color:rgba(20,20,20,.10) !important; background:rgba(255,250,235,.84) !important;
+}.jf-card-pag-status{ color:var(--tx-soft) !important; font-size:12px !important; font-weight:800 !important; text-align:center !important; margin-bottom:8px !important;
+}
+@media(max-width:820px){.jf-pag-top{grid-template-columns:1fr !important;}.jf-pag-info{justify-content:flex-start !important;}.jf-pag-controls{justify-content:flex-start !important;}.jf-pag-footer,.jf-card-pag-footer{ justify-content:flex-start !important; padding-left:0 !important; padding-right:0 !important; }.jf-pag-pages,.jf-card-pag-pages{ justify-content:flex-start !important; gap:6px !important; }.jf-pag-btn{ flex-basis:34px !important; width:34px !important; min-width:34px !important; max-width:34px !important; height:34px !important; min-height:34px !important; max-height:34px !important; border-radius:9px !important; font-size:12px !important; }
+}

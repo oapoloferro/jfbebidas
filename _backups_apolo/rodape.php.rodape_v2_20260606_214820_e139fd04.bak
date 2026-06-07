@@ -1,0 +1,369 @@
+</main>
+
+<footer class="jf-footer">
+    <div class="jf-footer-grid">
+        <div>
+            <strong>JF Bebidas</strong>
+            <span>Distribuidora e sistema de gestão comercial.</span>
+            <small>© <?php echo date('Y'); ?> • Todos os direitos reservados</small>
+        </div>
+        <div>
+            <strong>Painel Administrativo</strong>
+            <span>Controle de estoque, vendas, equipe e operação de caixa.</span>
+        </div>
+        <div>
+            <strong>Apolo Ferro</strong>
+            <span>Interface, estrutura e experiência do sistema.</span>
+        </div>
+    </div>
+</footer>
+
+<script src="<?php echo rtrim((string)BASE_URL, '/'); ?>/assets/js/jf-admin-correcao-sem-duplicacoes.js?v=<?php echo @filemtime(APP_PATH . '/assets/js/jf-admin-correcao-sem-duplicacoes.js') ?: time(); ?>"></script>
+
+<?php /* JF refino Caixa/PDV + bordas tema claro */ ?>
+<link rel="stylesheet" href="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/css/jf-caixa-refino-leve-global.css?v=<?php echo @filemtime(APP_PATH . "/assets/css/jf-caixa-refino-leve-global.css") ?: time(); ?>">
+<script src="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/js/jf-caixa-refino-leve-global.js?v=<?php echo @filemtime(APP_PATH . "/assets/js/jf-caixa-refino-leve-global.js") ?: time(); ?>"></script>
+
+
+<?php /* JF sessão robusta + Histórico/MEI final */ ?>
+<script src="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/js/jf-sessao-final.js?v=<?php echo @filemtime(APP_PATH . "/assets/js/jf-sessao-final.js") ?: time(); ?>"></script>
+<script src="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/js/jf-historico-mei-final.js?v=<?php echo @filemtime(APP_PATH . "/assets/js/jf-historico-mei-final.js") ?: time(); ?>"></script>
+
+
+<!-- JF_SESSAO_FUNCIONAL_START -->
+<?php if (class_exists("Auth") && method_exists("Auth", "logado") && Auth::logado()): ?>
+<script>
+window.JF_SESSION = {
+    expiraEm: <?php echo method_exists("Auth", "timestampExpiracao") ? (int)Auth::timestampExpiracao() : 0; ?>,
+    restante: <?php echo method_exists("Auth", "segundosRestantes") ? (int)Auth::segundosRestantes() : 0; ?>,
+    logoutUrl: "<?php echo htmlspecialchars(function_exists("linkRota") ? linkRota("auth", "logout", ["motivo" => "sessao_expirada"]) : (rtrim((string)BASE_URL, "/") . "/index.php?url=auth/logout&motivo=sessao_expirada"), ENT_QUOTES, "UTF-8"); ?>",
+    avisarEm: 300
+};
+</script>
+<script src="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/js/jf-sessao.js?v=<?php echo @filemtime(APP_PATH . "/assets/js/jf-sessao.js") ?: time(); ?>"></script>
+<?php endif; ?>
+<!-- JF_SESSAO_FUNCIONAL_END -->
+
+<!-- APOLO_RODAPE_PROFISSIONAL_START -->
+<style id="apolo-rodape-profissional-style">
+/* =========================================================
+   APOLO - Rodapé profissional do painel administrativo
+   Mantém as informações existentes e melhora apenas a apresentação.
+   ========================================================= */
+
+footer{
+    margin-top:56px!important;
+    padding:0!important;
+    border-top:1px solid rgba(255,184,0,.18)!important;
+    background:
+        radial-gradient(circle at 15% 0%, rgba(255,184,0,.12), transparent 30%),
+        radial-gradient(circle at 85% 100%, rgba(255,184,0,.07), transparent 32%),
+        linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,.012)),
+        #111111!important;
+    color:#f4f4f5!important;
+    box-shadow:0 -18px 60px rgba(0,0,0,.26)!important;
+    position:relative!important;
+    overflow:hidden!important;
+}
+
+footer::before{
+    content:""!important;
+    position:absolute!important;
+    inset:0!important;
+    pointer-events:none!important;
+    background:
+        linear-gradient(90deg, transparent, rgba(255,184,0,.15), transparent) top center / 100% 1px no-repeat,
+        linear-gradient(135deg, rgba(255,184,0,.05), transparent 26%, transparent 74%, rgba(255,184,0,.035))!important;
+}
+
+footer::after{
+    content:""!important;
+    position:absolute!important;
+    left:50%!important;
+    top:0!important;
+    width:min(760px,70vw)!important;
+    height:1px!important;
+    transform:translateX(-50%)!important;
+    background:linear-gradient(90deg, transparent, rgba(255,184,0,.65), transparent)!important;
+    opacity:.75!important;
+}
+
+body:not(.dark) footer{
+    background:
+        radial-gradient(circle at 15% 0%, rgba(255,184,0,.16), transparent 30%),
+        radial-gradient(circle at 85% 100%, rgba(255,184,0,.08), transparent 32%),
+        linear-gradient(180deg, #ffffff, #f7f7f7)!important;
+    color:#202020!important;
+    border-top-color:rgba(17,24,39,.11)!important;
+    box-shadow:0 -14px 42px rgba(17,24,39,.06)!important;
+}
+
+/* Container principal */
+footer .ft{
+    position:relative!important;
+    z-index:2!important;
+    max-width:1180px!important;
+    margin:0 auto!important;
+    padding:34px 22px 28px!important;
+    display:grid!important;
+    grid-template-columns:1.05fr 1.45fr 1.05fr!important;
+    gap:28px!important;
+    align-items:stretch!important;
+}
+
+/* Blocos */
+footer .ft-bloco{
+    min-height:128px!important;
+    padding:20px 20px!important;
+    border-radius:20px!important;
+    border:1px solid rgba(255,255,255,.075)!important;
+    background:
+        linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.018))!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.035)!important;
+    display:flex!important;
+    flex-direction:column!important;
+    justify-content:center!important;
+    gap:7px!important;
+    transition:transform .18s ease, border-color .18s ease, background .18s ease, box-shadow .18s ease!important;
+}
+
+body:not(.dark) footer .ft-bloco{
+    border-color:rgba(17,24,39,.10)!important;
+    background:rgba(255,255,255,.80)!important;
+    box-shadow:0 10px 28px rgba(17,24,39,.045), inset 0 1px 0 rgba(255,255,255,.8)!important;
+}
+
+footer .ft-bloco:hover{
+    transform:translateY(-2px)!important;
+    border-color:rgba(255,184,0,.34)!important;
+    box-shadow:0 16px 34px rgba(0,0,0,.16), inset 0 1px 0 rgba(255,255,255,.045)!important;
+}
+
+body:not(.dark) footer .ft-bloco:hover{
+    box-shadow:0 16px 34px rgba(17,24,39,.07), inset 0 1px 0 rgba(255,255,255,.8)!important;
+}
+
+/* Alinhamentos */
+footer .ft-esquerda{
+    text-align:left!important;
+    align-items:flex-start!important;
+}
+
+footer .ft-centro{
+    text-align:center!important;
+    align-items:center!important;
+}
+
+footer .ft-direita{
+    text-align:right!important;
+    align-items:flex-end!important;
+}
+
+/* Títulos */
+footer .ft-bloco strong{
+    margin:0!important;
+    color:var(--primary, #FFB800)!important;
+    font-family:'Playfair Display', Georgia, serif!important;
+    font-size:18px!important;
+    line-height:1.1!important;
+    font-weight:900!important;
+    letter-spacing:-.012em!important;
+    text-shadow:0 0 20px rgba(255,184,0,.10)!important;
+}
+
+footer .ft-centro strong{
+    font-size:19px!important;
+}
+
+/* Texto */
+footer .ft-bloco span{
+    color:rgba(255,255,255,.70)!important;
+    font-size:12px!important;
+    line-height:1.55!important;
+    font-weight:600!important;
+}
+
+body:not(.dark) footer .ft-bloco span{
+    color:rgba(32,32,32,.68)!important;
+}
+
+footer .ft-copy-mini{
+    margin-top:4px!important;
+    font-size:11px!important;
+    color:rgba(255,255,255,.56)!important;
+}
+
+body:not(.dark) footer .ft-copy-mini{
+    color:rgba(32,32,32,.55)!important;
+}
+
+footer .ft-dev-label{
+    margin:0 0 1px!important;
+    color:rgba(255,255,255,.58)!important;
+    font-size:10px!important;
+    line-height:1!important;
+    font-weight:950!important;
+    text-transform:uppercase!important;
+    letter-spacing:.09em!important;
+}
+
+body:not(.dark) footer .ft-dev-label{
+    color:rgba(32,32,32,.54)!important;
+}
+
+/* Selos */
+footer .ft-tags-wrap{
+    width:100%!important;
+    display:flex!important;
+    justify-content:center!important;
+    align-items:center!important;
+    flex-wrap:wrap!important;
+    gap:9px!important;
+    margin-top:10px!important;
+}
+
+footer .ft-selo{
+    min-height:32px!important;
+    padding:0 12px!important;
+    border-radius:999px!important;
+    border:1px solid rgba(255,184,0,.28)!important;
+    background:rgba(255,184,0,.075)!important;
+    color:var(--primary, #FFB800)!important;
+    display:inline-flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    gap:7px!important;
+    font-size:10.5px!important;
+    line-height:1!important;
+    font-weight:900!important;
+    text-transform:uppercase!important;
+    letter-spacing:.025em!important;
+    box-shadow:none!important;
+}
+
+body:not(.dark) footer .ft-selo{
+    background:rgba(255,184,0,.10)!important;
+    border-color:rgba(255,184,0,.36)!important;
+    color:#c28700!important;
+}
+
+footer .ft-selo svg{
+    width:13px!important;
+    height:13px!important;
+    min-width:13px!important;
+    color:currentColor!important;
+}
+
+/* Linha inferior */
+footer .ft-bottom-line{
+    position:relative!important;
+    z-index:2!important;
+    width:min(1180px, calc(100% - 44px))!important;
+    height:1px!important;
+    margin:0 auto!important;
+    background:linear-gradient(90deg, transparent, rgba(255,184,0,.22), transparent)!important;
+}
+
+/* Assinatura inferior extra sem mexer no HTML */
+footer .ft-bottom-line::after{
+    content:"JF Bebidas • Painel Administrativo • Desenvolvido por Apolo Ferro"!important;
+    position:absolute!important;
+    left:50%!important;
+    top:14px!important;
+    transform:translateX(-50%)!important;
+    white-space:nowrap!important;
+    color:rgba(255,255,255,.42)!important;
+    font-size:10.5px!important;
+    line-height:1!important;
+    font-weight:700!important;
+    letter-spacing:.03em!important;
+}
+
+body:not(.dark) footer .ft-bottom-line::after{
+    color:rgba(32,32,32,.42)!important;
+}
+
+/* Espaço final por causa da assinatura */
+footer{
+    padding-bottom:38px!important;
+}
+
+/* Responsivo */
+@media(max-width:950px){
+    footer .ft{
+        grid-template-columns:1fr!important;
+        padding:28px 18px 24px!important;
+        gap:14px!important;
+    }
+
+    footer .ft-bloco,
+    footer .ft-esquerda,
+    footer .ft-centro,
+    footer .ft-direita{
+        text-align:center!important;
+        align-items:center!important;
+    }
+
+    footer .ft-bloco{
+        min-height:auto!important;
+        padding:18px 16px!important;
+    }
+
+    footer .ft-bottom-line::after{
+        width:calc(100vw - 36px)!important;
+        white-space:normal!important;
+        text-align:center!important;
+        line-height:1.35!important;
+    }
+}
+
+@media(max-width:560px){
+    footer{
+        margin-top:40px!important;
+        padding-bottom:48px!important;
+    }
+
+    footer .ft-bloco strong{
+        font-size:17px!important;
+    }
+
+    footer .ft-centro strong{
+        font-size:18px!important;
+    }
+
+    footer .ft-tags-wrap{
+        gap:7px!important;
+    }
+
+    footer .ft-selo{
+        width:100%!important;
+        max-width:260px!important;
+    }
+}
+</style>
+
+<script id="apolo-rodape-profissional-script">
+(function(){
+    if (window.__apoloRodapeProfissional) return;
+    window.__apoloRodapeProfissional = true;
+
+    function aplicar(){
+        var footer = document.querySelector('footer');
+        if (!footer) return;
+
+        footer.classList.add('apolo-rodape-profissional');
+
+        var blocos = footer.querySelectorAll('.ft-bloco');
+        blocos.forEach(function(bloco){
+            bloco.classList.add('apolo-rodape-card');
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', aplicar);
+    setTimeout(aplicar, 100);
+})();
+</script>
+<!-- APOLO_RODAPE_PROFISSIONAL_END -->
+
+</body>
+</html>

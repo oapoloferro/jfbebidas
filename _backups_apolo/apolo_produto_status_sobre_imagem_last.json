@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.produto_status_sobre_imagem_20260607_022034_e7f941d8.bak",
+    "token": "produto_status_sobre_imagem_20260607_022034_e7f941d8",
+    "applied_at": "2026-06-07T02:20:35+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

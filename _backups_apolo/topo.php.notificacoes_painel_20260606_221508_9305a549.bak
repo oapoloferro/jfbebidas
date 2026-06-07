@@ -1,0 +1,194 @@
+<?php
+/* APOLO_MANTER_SESSAO_TOPO_START */
+if (isset($_GET["_apolo_renovar_sessao"]) && (string)$_GET["_apolo_renovar_sessao"] === "1") {
+    if (class_exists("Auth")) {
+        if (method_exists("Auth", "renovarAgora")) {
+            Auth::renovarAgora();
+        } else {
+            if (session_status() !== PHP_SESSION_ACTIVE) {
+                session_start();
+            }
+
+            if (isset($_SESSION["login"])) {
+                $agora = time();
+                $_SESSION["auth_inicio_em"] = $agora;
+                $_SESSION["auth_ultimo_uso"] = $agora;
+                $_SESSION["auth_expira_em"] = $agora + 3600;
+            }
+        }
+    }
+
+    $params = $_GET;
+    unset($params["_apolo_renovar_sessao"], $params["_apolo_ts"]);
+
+    $path = strtok($_SERVER["REQUEST_URI"] ?? "", "?");
+    if ($path === false || $path === "") {
+        $path = "/index.php";
+    }
+
+    $redirect = $path . (!empty($params) ? "?" . http_build_query($params) : "");
+
+    if (!headers_sent()) {
+        header("Location: " . $redirect);
+        exit;
+    }
+
+    echo '<script>window.location.href=' . json_encode($redirect) . ';</script>';
+    exit;
+}
+/* APOLO_MANTER_SESSAO_TOPO_END */
+
+$dark = isset($_COOKIE["tema_escuro"]) && $_COOKIE["tema_escuro"] === "true";
+?>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title><?php echo APP_NAME; ?> - Painel</title>
+<link rel="icon" type="image/svg+xml" href="<?php echo BASE_URL; ?>/assets/img/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="<?php echo rtrim((string)BASE_URL, '/'); ?>/assets/css/jf-admin-correcao-sem-duplicacoes.css?v=<?php echo @filemtime(APP_PATH . '/assets/css/jf-admin-correcao-sem-duplicacoes.css') ?: time(); ?>">
+
+<link rel="stylesheet" href="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/css/jf-admin-minimal-performance.css?v=<?php echo @filemtime(APP_PATH . "/assets/css/jf-admin-minimal-performance.css") ?: time(); ?>">
+
+<link rel="stylesheet" href="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/css/jf-sessao.css?v=<?php echo @filemtime(APP_PATH . "/assets/css/jf-sessao.css") ?: time(); ?>">
+
+<!-- APOLO_SESSAO_FIXA_V3_START -->
+<style id="apolo-sessao-fixa-v3-style">
+.user-connected-line-apolo{
+    display:inline-flex!important;
+    align-items:center!important;
+    gap:8px!important;
+    flex-wrap:wrap!important;
+    justify-content:center!important;
+}
+.user-connected-line-apolo .user-session-chip{
+    margin-left:4px!important;
+}
+.user-session-chip.jf-session-warn,
+.user-session-chip.sessao-aviso{
+    border-color:rgba(255,184,0,.62)!important;
+    color:var(--primary-dark)!important;
+}
+body.dark .user-session-chip.jf-session-warn,
+body.dark .user-session-chip.sessao-aviso{
+    color:var(--primary)!important;
+}
+.user-session-chip.jf-session-danger,
+.user-session-chip.sessao-critica{
+    border-color:rgba(231,76,60,.72)!important;
+    color:var(--danger)!important;
+}
+</style>
+
+<script id="apolo-sessao-fixa-v3-script">
+(function () {
+    if (window.__apoloSessaoFixaV3) return;
+    window.__apoloSessaoFixaV3 = true;
+
+    function normalizarTexto(s) {
+        return String(s || '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/\s+/g, ' ')
+            .trim();
+    }
+
+    function moverChipSessao() {
+        var greeting = document.querySelector('.user-greeting');
+        if (!greeting) return;
+
+        var chip = greeting.querySelector('.user-session-chip');
+        if (!chip) return;
+
+        var spans = Array.prototype.slice.call(greeting.querySelectorAll('span'));
+        var conectado = null;
+
+        for (var i = 0; i < spans.length; i++) {
+            var t = normalizarTexto(spans[i].textContent);
+            if (t.indexOf('conectado como') >= 0) {
+                conectado = spans[i];
+                break;
+            }
+        }
+
+        if (!conectado) return;
+
+        conectado.classList.add('user-connected-line-apolo');
+
+        if (!conectado.contains(chip)) {
+            conectado.appendChild(chip);
+        }
+    }
+
+    document.addEventListener('DOMContentLoaded', moverChipSessao);
+    setTimeout(moverChipSessao, 100);
+    setTimeout(moverChipSessao, 500);
+})();
+</script>
+<!-- APOLO_SESSAO_FIXA_V3_END -->
+
+</head>
+<body class="<?php echo $dark ? 'dark' : ''; ?>">
+<?php
+$bannerCookies = APP_PATH . "/app/views/partials/banner_cookies.php";
+if (file_exists($bannerCookies)) {
+    require_once $bannerCookies;
+}
+?>
+<header class="jf-topbar">
+    <div class="jf-topbar-logo">
+        <a href="<?php echo linkRota('produto', 'index'); ?>">
+            <img src="<?php echo BASE_URL; ?>/assets/img/logo-horizontal.svg" alt="<?php echo APP_NAME; ?>">
+        </a>
+    </div>
+
+    <nav class="jf-nav">
+        <a href="<?php echo linkRota('venda', 'pdv'); ?>"><?php echo function_exists('icone') ? icone('caixa', 16) : ''; ?> Caixa</a>
+        <a href="<?php echo linkRota('produto', 'index'); ?>"><?php echo function_exists('icone') ? icone('estoque', 16) : ''; ?> Estoque</a>
+        <a href="<?php echo linkRota('compra', 'index'); ?>"><?php echo function_exists('icone') ? icone('historico', 16) : ''; ?> Histórico</a>
+
+        <?php if (class_exists('Auth') && Auth::podeGerenciar()): ?>
+            <a href="<?php echo linkRota('categoria', 'index'); ?>"><?php echo function_exists('icone') ? icone('tag', 16) : ''; ?> Categorias</a>
+        <?php endif; ?>
+
+        <?php if (class_exists('Auth') && Auth::admin()): ?>
+            <a href="<?php echo linkRota('usuario', 'index'); ?>"><?php echo function_exists('icone') ? icone('usuarios', 16) : ''; ?> Equipe</a>
+            <a href="<?php echo linkRota('auth', 'logs'); ?>"><?php echo function_exists('icone') ? icone('escudo', 16) : ''; ?> Logs</a>
+        <?php endif; ?>
+
+        <a href="<?php echo linkRota('usuario', 'minhaConta'); ?>"><?php echo function_exists('icone') ? icone('usuario', 16) : ''; ?> Conta</a>
+        <button id="tg" type="button" class="jf-theme-btn"><span id="tg-icon"><?php echo function_exists('icone') ? icone('lua', 16) : ''; ?></span><span>Tema</span></button>
+        <a href="<?php echo linkRota('auth', 'logout'); ?>" class="jf-sair"><?php echo function_exists('icone') ? icone('sair', 16) : ''; ?> Sair</a>
+    </nav>
+
+    <div class="jf-userbar">
+        <span>Conectado como <b><?php echo htmlspecialchars(class_exists('Auth') ? Auth::nome() : '', ENT_QUOTES, 'UTF-8'); ?></b></span>
+        <?php if (class_exists('Auth') && method_exists('Auth', 'tipoLabel')): ?>
+            <span class="jf-user-badge"><?php echo htmlspecialchars(Auth::tipoLabel(), ENT_QUOTES, 'UTF-8'); ?></span>
+        <?php endif; ?>
+    </div>
+
+    <!-- JF_SESSAO_PAINEL_START -->
+    <div class="user-bar">
+        <div class="user-greeting">
+            <?php if (class_exists("Auth") && method_exists("Auth", "timestampExpiracao")): ?>
+                <span class="user-session-chip" id="userSessionChip" title="Tempo restante da sessão administrativa">
+                    <span class="jf-session-dot" aria-hidden="true"></span>
+                    Sessão expira em: <strong id="sessionTimerText">--:--</strong>
+                </span>
+                <span id="sessionTimer" data-expira="<?php echo (int)Auth::timestampExpiracao(); ?>" style="display:none"></span>
+            <?php endif; ?>
+        </div>
+    </div>
+    <!-- JF_SESSAO_PAINEL_END -->
+</header>
+
+<main class="ct jf-main">
+<?php if (isset($_COOKIE['ultimo_vendido'])): ?>
+    <div class="jf-alert-last-sale">
+        <?php echo function_exists('icone') ? icone('check', 16) : ''; ?> Última venda: <b><?php echo htmlspecialchars($_COOKIE['ultimo_vendido'], ENT_QUOTES, 'UTF-8'); ?></b>
+    </div>
+<?php endif; ?>

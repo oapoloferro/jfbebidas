@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.atalhos_rapidos_canto_direito_20260607_012007_80409a2f.bak",
+    "token": "atalhos_rapidos_canto_direito_20260607_012007_80409a2f",
+    "applied_at": "2026-06-07T01:20:07+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "script": "apolo_pente_fino_historico_limite_v1",
+    "batch": "pente_fino_historico_limite_v1_20260607_074808_4262ff65",
+    "created_at": "2026-06-07T07:48:08+02:00",
+    "target": "C:\\xampp\\htdocs\\app\\models\\compra.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\pente_fino_historico_limite_v1_20260607_074808_4262ff65\\compra.php.antes_historico_limite.bak",
+    "before": {
+        "bytes": 1546,
+        "kb": 1.51,
+        "lines": 56,
+        "has_limit_offset": false,
+        "has_unlimited_query": true,
+        "sha1": "f8eee1d4e19cfe7946bebbe31e4da401b913d26b"
+    },
+    "after": {
+        "bytes": 2276,
+        "kb": 2.22,
+        "lines": 83,
+        "has_limit_offset": true,
+        "has_unlimited_query": false,
+        "sha1": "158fc4c95c5740c25fbebe388f4e63564d7a0ac5"
+    },
+    "stats": {
+        "listar_replaced": 1
+    },
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "binary": "C:\\xampp\\php\\php.exe",
+        "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apoBE9D.tmp.php"
+    },
+    "changes": [
+        "Compra::listar() agora aceita limite e offset.",
+        "Consulta padrão passa a carregar os últimos 1000 registros.",
+        "Limite máximo defensivo de 5000 registros.",
+        "Controller e view não foram alterados.",
+        "Banco de dados não foi alterado."
+    ]
+}

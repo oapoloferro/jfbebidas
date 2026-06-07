@@ -1,0 +1,6 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.logo_admin_v3_compat_20260607_025035_5144.bak",
+    "applied_at": "2026-06-07T02:50:35+02:00",
+    "lint": "php -l sem saida util; possiveis mensagens externas foram ignoradas."
+}

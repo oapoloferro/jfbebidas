@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\usuario\\editar.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\usuario_editar_campos_largos.php.editar_usuario_campos_largos_20260606_212951_c3806530.bak",
+    "token": "editar_usuario_campos_largos_20260606_212951_c3806530",
+    "applied_at": "2026-06-06T21:29:51+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\usuario\\editar.php"
+    }
+}

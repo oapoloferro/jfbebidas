@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.modal_titulo_escuro_bordas_pagamento_20260607_020324_bf36ba4f.bak",
+    "token": "modal_titulo_escuro_bordas_pagamento_20260607_020324_bf36ba4f",
+    "applied_at": "2026-06-07T02:03:25+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

@@ -1,0 +1,6 @@
+/* ========================================================= PDV - venda permitida para produto esgotando com estoque ========================================================= */.jf-pdv-venda-permitida-esgotando { border-color: rgba(34,197,94,.36) !important; box-shadow: 0 0 0 2px rgba(34,197,94,.06) !important;
+}.jf-pdv-venda-permitida-label { display: inline-flex !important; align-items: center !important; gap: 5px !important; min-height: 22px !important; padding: 0 8px !important; border-radius: 999px !important; border: 1px solid rgba(34,197,94,.30) !important; background: rgba(34,197,94,.08) !important; color: #22c55e !important; font-size: 10px !important; font-weight: 900 !important; text-transform: uppercase !important; letter-spacing:.03em !important;
+} body:not(.dark).jf-pdv-venda-permitida-label { color: #166534 !important; background: #f0fdf4 !important; border-color: rgba(22,163,74,.28) !important;
+}.jf-pdv-bloqueado-sem-estoque { opacity:.56 !important; filter: grayscale(.15) !important;
+}.jf-pdv-bloqueado-sem-estoque button,.jf-pdv-bloqueado-sem-estoque a { pointer-events: none !important;
+}

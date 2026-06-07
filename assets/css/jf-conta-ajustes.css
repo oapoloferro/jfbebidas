@@ -1,0 +1,17 @@
+/* ========================================================= JF Bebidas - Conta: título, IP e botão salvar ========================================================= */.jf-conta-title-card { position: relative; overflow: hidden; margin: 0 0 22px !important; padding: 22px !important; border-radius: 24px !important; border: 1px solid rgba(255,255,255,.09) !important; background: radial-gradient(circle at top right, rgba(255,184,0,.14), transparent 34%), linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,.012)) !important; box-shadow: 0 18px 44px rgba(0,0,0,.20) !important; animation: jfContaTitleIn.26s ease-out both;
+} body:not(.dark).jf-conta-title-card { border-color: rgba(20,20,20,.12) !important; background: radial-gradient(circle at top right, rgba(255,184,0,.17), transparent 34%), linear-gradient(180deg, rgba(255,255,255,.98), rgba(255,250,238,.95)) !important; box-shadow: 0 16px 38px rgba(0,0,0,.075) !important;
+}.jf-conta-title-inner { display: grid; grid-template-columns: 58px minmax(0,1fr) auto; gap: 16px; align-items: center;
+}.jf-conta-title-icon { width: 58px; height: 58px; border-radius: 19px; display: inline-flex; align-items: center; justify-content: center; color: #111; background: linear-gradient(180deg, #ffc514, #efac00); box-shadow: 0 14px 28px rgba(255,184,0,.20);
+}.jf-conta-title-icon svg { width: 30px; height: 30px;
+}.jf-conta-title-text h1 { margin: 0; color: var(--tx); font-size: 26px; line-height: 1; font-weight: 950; letter-spacing: -.035em;
+}.jf-conta-title-text p { margin: 8px 0 0; max-width: 820px; color: var(--tx-soft); font-size: 13px; line-height: 1.45; font-weight: 760;
+}.jf-conta-title-badge { min-height: 34px; padding: 0 13px; border-radius: 999px; border: 1px solid rgba(255,184,0,.30); background: rgba(255,184,0,.09); display: inline-flex; align-items: center; gap: 8px; color: var(--tx); font-size: 11px; font-weight: 950; text-transform: uppercase; letter-spacing:.035em; white-space: nowrap;
+}.jf-conta-title-badge svg { width: 15px; height: 15px; color: var(--primary);
+} /* IP da sessão */.jf-conta-ip-card { overflow: hidden !important;
+}.jf-conta-ip-value { white-space: nowrap !important; word-break: normal !important; overflow-wrap: normal !important; display: inline-flex !important; align-items: center !important; max-width: 100% !important; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace !important; letter-spacing: -.015em !important;
+} /* Botão salvar nova senha: ícone preto */.jf-conta-save-btn svg,.jf-conta-save-btn i,.jf-conta-save-btn.ico,.jf-conta-save-btn [class*="icon"] { color: #111 !important; stroke: #111 !important; fill: none !important;
+}.jf-conta-save-btn svg *,.jf-conta-save-btn i::before { color: #111 !important; stroke: #111 !important;
+}.jf-conta-save-btn { color: #111 !important;
+} @keyframes jfContaTitleIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); }
+} @media (max-width: 850px) {.jf-conta-title-inner { grid-template-columns: 52px minmax(0,1fr); }.jf-conta-title-badge { grid-column: 1 / -1; width: fit-content; }.jf-conta-title-text h1 { font-size: 23px; }
+}

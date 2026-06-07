@@ -1,0 +1,41 @@
+{
+    "script": "apolo_pente_fino_cookie_delete_v1",
+    "batch": "pente_fino_cookie_delete_v1_20260607_081900_87a10d87",
+    "created_at": "2026-06-07T08:19:01+02:00",
+    "target": "C:\\xampp\\htdocs\\app\\core\\helpers\\cookie.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\pente_fino_cookie_delete_v1_20260607_081900_87a10d87\\cookie.php.antes_cookie_delete.bak",
+    "before": {
+        "bytes": 926,
+        "kb": 0.9,
+        "lines": 4,
+        "has_delete_method": true,
+        "delete_uses_options_array": false,
+        "delete_uses_old_signature": true,
+        "sha1": "ee64cf61bd0fea0c1162e5abbcff48525a1beaf5"
+    },
+    "after": {
+        "bytes": 1258,
+        "kb": 1.23,
+        "lines": 19,
+        "has_delete_method": true,
+        "delete_uses_options_array": true,
+        "delete_uses_old_signature": false,
+        "sha1": "c403efdea3b17d3fbd4993f720392e9cead9ffbd"
+    },
+    "stats": {
+        "delete_replaced": 1
+    },
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "binary": "C:\\xampp\\php\\php.exe",
+        "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apo297.tmp.php"
+    },
+    "changes": [
+        "Cookie::delete() agora usa setcookie com array de opções.",
+        "Remoção de cookie agora mantém path=/, secure dinâmico, httponly=true e samesite=Lax.",
+        "Não alterou login, sessão, banco, controllers ou views.",
+        "Backup completo criado antes da escrita.",
+        "Validação PHP executada após alteração."
+    ]
+}

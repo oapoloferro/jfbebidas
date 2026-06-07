@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.modal_total_troco_bordas_20260607_014738_2d1a844b.bak",
+    "token": "modal_total_troco_bordas_20260607_014738_2d1a844b",
+    "applied_at": "2026-06-07T01:47:38+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

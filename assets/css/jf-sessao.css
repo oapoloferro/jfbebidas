@@ -1,0 +1,178 @@
+/* ==========================================================================
+   JF Bebidas - Sessão do Painel Administrativo
+   ========================================================================== */
+
+.user-session-chip {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 7px !important;
+    padding: 5px 11px !important;
+    border-radius: 999px !important;
+    background: var(--bg2) !important;
+    border: 1px solid var(--cb) !important;
+    color: var(--tx-soft) !important;
+    font-size: 11px !important;
+    font-weight: 800 !important;
+    line-height: 1 !important;
+    white-space: nowrap !important;
+    cursor: default !important;
+    transition: border-color .18s ease, background .18s ease, color .18s ease, box-shadow .18s ease !important;
+}
+
+.user-session-chip strong,
+#sessionTimerText {
+    color: var(--primary-dark) !important;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+    font-size: 12px !important;
+    font-weight: 950 !important;
+}
+
+body.dark .user-session-chip strong,
+body.dark #sessionTimerText {
+    color: var(--primary) !important;
+}
+
+.jf-session-dot {
+    width: 8px !important;
+    height: 8px !important;
+    min-width: 8px !important;
+    min-height: 8px !important;
+    border-radius: 999px !important;
+    background: var(--success) !important;
+    box-shadow: 0 0 0 3px rgba(39, 174, 96, .12) !important;
+}
+
+.user-session-chip.jf-session-warn {
+    border-color: rgba(255, 184, 0, .58) !important;
+    background: rgba(255, 184, 0, .08) !important;
+}
+
+.user-session-chip.jf-session-warn .jf-session-dot {
+    background: var(--primary) !important;
+    box-shadow: 0 0 0 3px rgba(255, 184, 0, .16) !important;
+}
+
+.user-session-chip.jf-session-danger {
+    border-color: rgba(231, 76, 60, .72) !important;
+    background: rgba(231, 76, 60, .08) !important;
+    color: var(--danger) !important;
+}
+
+.user-session-chip.jf-session-danger .jf-session-dot {
+    background: var(--danger) !important;
+    box-shadow: 0 0 0 3px rgba(231, 76, 60, .15) !important;
+}
+
+.user-session-chip.jf-session-expired {
+    border-color: rgba(231, 76, 60, .9) !important;
+    background: rgba(231, 76, 60, .12) !important;
+    color: var(--danger) !important;
+}
+
+.jf-session-toast {
+    position: fixed !important;
+    right: 18px !important;
+    bottom: 18px !important;
+    z-index: 99999 !important;
+    width: min(390px, calc(100vw - 32px)) !important;
+    border-radius: 18px !important;
+    border: 1px solid rgba(255, 184, 0, .46) !important;
+    background: var(--cd) !important;
+    color: var(--tx) !important;
+    box-shadow: 0 22px 55px rgba(0, 0, 0, .26) !important;
+    padding: 16px !important;
+    display: none !important;
+    gap: 12px !important;
+    align-items: flex-start !important;
+}
+
+.jf-session-toast.ativo {
+    display: flex !important;
+    animation: jfSessionToastIn .18s ease-out both !important;
+}
+
+@keyframes jfSessionToastIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.jf-session-toast-icon {
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    border-radius: 13px !important;
+    background: var(--gold-grad) !important;
+    color: #111 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-weight: 950 !important;
+}
+
+.jf-session-toast h3 {
+    margin: 0 0 5px !important;
+    font-size: 14px !important;
+    line-height: 1.2 !important;
+    font-weight: 950 !important;
+    color: var(--tx) !important;
+}
+
+.jf-session-toast p {
+    margin: 0 !important;
+    color: var(--tx-soft) !important;
+    font-size: 12px !important;
+    line-height: 1.45 !important;
+    font-weight: 650 !important;
+}
+
+.jf-session-toast-actions {
+    display: flex !important;
+    gap: 8px !important;
+    margin-top: 12px !important;
+}
+
+.jf-session-toast-actions button {
+    width: auto !important;
+    min-height: 34px !important;
+    margin: 0 !important;
+    padding: 0 12px !important;
+    border-radius: 11px !important;
+    font-size: 10.5px !important;
+    font-weight: 950 !important;
+    text-transform: uppercase !important;
+}
+
+.jf-session-toast-actions .jf-session-renew {
+    background: var(--gold-grad) !important;
+    color: #111 !important;
+    border: 0 !important;
+}
+
+.jf-session-toast-actions .jf-session-dismiss {
+    background: transparent !important;
+    color: var(--tx) !important;
+    border: 1px solid var(--cb) !important;
+}
+
+@media (max-width: 768px) {
+    .user-session-chip {
+        width: 100% !important;
+        justify-content: center !important;
+        margin-top: 4px !important;
+    }
+
+    .jf-session-toast {
+        left: 12px !important;
+        right: 12px !important;
+        bottom: 12px !important;
+        width: auto !important;
+    }
+
+    .jf-session-toast-actions {
+        flex-direction: column !important;
+    }
+
+    .jf-session-toast-actions button {
+        width: 100% !important;
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\usuario\\editar.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\usuario_editar_layout_final.php.usuario_editar_layout_final_20260606_212701_7a7b0e36.bak",
+    "token": "usuario_editar_layout_final_20260606_212701_7a7b0e36",
+    "applied_at": "2026-06-06T21:27:01+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\usuario\\editar.php"
+    }
+}

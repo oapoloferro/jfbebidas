@@ -1,0 +1,77 @@
+{
+    "script": "apolo_headers_minimalistas_v3",
+    "batch": "headers_minimalistas_v3_20260607_085749_fa3ba40f",
+    "created_at": "2026-06-07T08:57:50+02:00",
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\headers_minimalistas_v3_20260607_085749_fa3ba40f\\rodape.php.antes_headers_minimalistas_v3.bak",
+    "before": {
+        "bytes": 226725,
+        "kb": 221.41,
+        "lines": 6458,
+        "style_blocks": 17,
+        "script_blocks": 23,
+        "apolo_markers": 36,
+        "has_old_header": false,
+        "has_wrong_header": false,
+        "has_minimal_header": false,
+        "sha1": "e2318dc59615f05bcf10c1bb9da45ddd296978c9"
+    },
+    "after": {
+        "bytes": 234914,
+        "kb": 229.41,
+        "lines": 6731,
+        "style_blocks": 18,
+        "script_blocks": 24,
+        "apolo_markers": 38,
+        "has_old_header": false,
+        "has_wrong_header": false,
+        "has_minimal_header": true,
+        "sha1": "9a6a3e1fcbc27ff593470e8a20b116f94beffe35"
+    },
+    "removed_header_blocks": [
+        {
+            "marker": "APOLO_HEADERS_ESTOQUE_V7",
+            "removed_blocks": 0
+        },
+        {
+            "marker": "APOLO_HEADERS_PAGINAS_RESTAURADO_V2",
+            "removed_blocks": 0
+        },
+        {
+            "marker": "APOLO_HEADERS_PAGINAS_MINIMALISTA_V3",
+            "removed_blocks": 0
+        },
+        {
+            "marker": "APOLO_HEADERS_PAGINAS_MINIMAL_V3",
+            "removed_blocks": 0
+        }
+    ],
+    "protected_markers_checked": [
+        "APOLO_MANTER_SESSAO_JS",
+        "APOLO_HISTORICO_INSIGHTS_UI",
+        "APOLO_CORRIGIR_FILTROS_HISTORICO",
+        "APOLO_HISTORICO_PAGAMENTO_COLUNA",
+        "APOLO_QUANTIDADE_DIGITACAO_SEM_REFRESH",
+        "APOLO_FORMA_PAGAMENTO_ESTILO_NOVO_V4",
+        "APOLO_PAGAMENTO_V4_BLOQUEIO_SEM_PRODUTO",
+        "APOLO_MODAL_PAGAMENTO_ALINHAMENTO",
+        "APOLO_CAIXA_FINALIZAR_VENDA_V1",
+        "APOLO_PRODUTOS_LAYOUT_ZERO_V4",
+        "APOLO_NOTIFICACOES_SINO_V2"
+    ],
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "binary": "C:\\xampp\\php\\php.exe",
+        "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apo8AE5.tmp.php"
+    },
+    "changes": [
+        "Removidos headers custom existentes/antigos.",
+        "Inserido um único header minimalista para Caixa, Estoque, Histórico, Categorias, Equipe, Logs e Conta.",
+        "Não restaurou APOLO_HEADERS_ESTOQUE_V7.",
+        "Não manteve APOLO_HEADERS_PAGINAS_RESTAURADO_V2.",
+        "Não alterou controllers, models, banco, topo.php ou views.",
+        "Backup completo criado antes da escrita.",
+        "Validação PHP executada após alteração."
+    ]
+}

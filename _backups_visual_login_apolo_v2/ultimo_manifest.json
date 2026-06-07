@@ -1,0 +1,62 @@
+{
+    "script": "visual_login_apolo_v2",
+    "batch": "20260607_045947_08a2e496",
+    "created_at": "2026-06-07T04:59:47+02:00",
+    "files": {
+        "topo": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_visual_login_apolo_v2\\20260607_045947_08a2e496\\topo.php.topo.bak"
+        },
+        "rodape": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_visual_login_apolo_v2\\20260607_045947_08a2e496\\rodape.php.rodape.bak"
+        },
+        "login": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\auth\\login.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_visual_login_apolo_v2\\20260607_045947_08a2e496\\login.php.login.bak"
+        }
+    },
+    "stats": {
+        "topo": {
+            "shared_style_removed": 0,
+            "admin_style_removed": 0,
+            "login_style_removed": 0,
+            "admin_styles_inserted_in_head": 1,
+            "admin_chip_already_present": 1
+        },
+        "rodape": {
+            "shared_style_removed": 0,
+            "admin_style_removed": 0,
+            "login_style_removed": 0,
+            "rodape_styles_inserted_after_main": 1,
+            "footer_direct_replace_0": 0,
+            "footer_direct_replace_1": 0
+        },
+        "login": {
+            "shared_style_removed": 0,
+            "admin_style_removed": 0,
+            "login_style_removed": 0,
+            "login_styles_inserted_head": 1,
+            "login_copy_updated": 1,
+            "login_button_copy_updated": 1,
+            "card_estoque_enhanced": 1,
+            "card_caixa_enhanced": 1,
+            "card_equipe_enhanced": 1,
+            "login_footer_replaced": 1
+        }
+    },
+    "validations": {
+        "topo": {
+            "ok": true,
+            "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\jf_9F0A.tmp.php"
+        },
+        "rodape": {
+            "ok": true,
+            "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\jf_A082.tmp.php"
+        },
+        "login": {
+            "ok": true,
+            "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\jf_A333.tmp.php"
+        }
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.modal_titulo_preto_solido_20260607_015710_1f54dc82.bak",
+    "token": "modal_titulo_preto_solido_20260607_015710_1f54dc82",
+    "applied_at": "2026-06-07T01:57:10+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

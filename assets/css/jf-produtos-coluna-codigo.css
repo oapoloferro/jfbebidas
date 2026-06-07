@@ -1,0 +1,11 @@
+/* ========================================================= JF Bebidas - Lista de Produtos: Código em coluna própria ========================================================= */ th.jf-prod-codigo-th,
+td.jf-prod-codigo-td { width: 118px !important; min-width: 118px !important; max-width: 150px !important; text-align: left !important; vertical-align: middle !important;
+} th.jf-prod-codigo-th { color: var(--primary) !important; font-weight: 950 !important; white-space: nowrap !important;
+}.jf-prod-codigo-head { display: inline-flex !important; align-items: center !important; gap: 7px !important;
+}.jf-prod-codigo-head svg { width: 13px !important; height: 13px !important; color: var(--primary) !important; flex: 0 0 auto !important;
+}.jf-prod-codigo-badge { display: inline-flex !important; align-items: center !important; justify-content: center !important; min-height: 24px !important; padding: 0 9px !important; border-radius: 8px !important; border: 1px solid rgba(255,184,0,.28) !important; background: rgba(255,184,0,.055) !important; color: var(--primary) !important; font-size: 11px !important; font-weight: 950 !important; line-height: 1 !important; letter-spacing:.025em !important; white-space: nowrap !important; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace !important;
+} body:not(.dark).jf-prod-codigo-badge { background: rgba(255,184,0,.075) !important; border-color: rgba(255,184,0,.34) !important; color: #9a6800 !important;
+} td.jf-prod-nome-limpo { vertical-align: middle !important;
+}.jf-prod-codigo-removido { display: none !important;
+} @media (max-width: 920px) { th.jf-prod-codigo-th, td.jf-prod-codigo-td { min-width: 96px !important; width: 96px !important; }.jf-prod-codigo-badge { font-size: 10.5px !important; padding: 0 7px !important; }
+}

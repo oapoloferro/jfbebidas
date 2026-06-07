@@ -1,0 +1,75 @@
+{
+    "script": "apolo_limpar_rodape_auxiliares_v1",
+    "batch": "limpar_rodape_auxiliares_v1_20260607_084516_6a3da9dd",
+    "created_at": "2026-06-07T08:45:17+02:00",
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\limpar_rodape_auxiliares_v1_20260607_084516_6a3da9dd\\rodape.php.antes_limpar_auxiliares.bak",
+    "before": {
+        "bytes": 246233,
+        "kb": 240.46,
+        "lines": 7107,
+        "style_blocks": 19,
+        "script_blocks": 25,
+        "link_tags": 1,
+        "apolo_markers": 40,
+        "sha1": "c93ab05572c712129f2ad95fdcf1cc6554673185"
+    },
+    "after": {
+        "bytes": 226725,
+        "kb": 221.41,
+        "lines": 6458,
+        "style_blocks": 17,
+        "script_blocks": 23,
+        "link_tags": 1,
+        "apolo_markers": 36,
+        "sha1": "e2318dc59615f05bcf10c1bb9da45ddd296978c9"
+    },
+    "removed": [
+        {
+            "marker": "APOLO_BOTOES_BUSCAR_SALVAR",
+            "line_start_before": 1942,
+            "line_end_before": 2327,
+            "kb_removed": 10.88,
+            "bytes_removed": 11144
+        },
+        {
+            "marker": "APOLO_ATALHOS_RAPIDOS_CANTO_DIREITO",
+            "line_start_before": 3882,
+            "line_end_before": 4146,
+            "kb_removed": 8.17,
+            "bytes_removed": 8364
+        }
+    ],
+    "not_found": [],
+    "protected_markers_checked": [
+        "APOLO_MANTER_SESSAO_JS",
+        "APOLO_HISTORICO_INSIGHTS_UI",
+        "APOLO_CORRIGIR_FILTROS_HISTORICO",
+        "APOLO_HISTORICO_PAGAMENTO_COLUNA",
+        "APOLO_QUANTIDADE_DIGITACAO_SEM_REFRESH",
+        "APOLO_FORMA_PAGAMENTO_ESTILO_NOVO_V4",
+        "APOLO_PAGAMENTO_V4_BLOQUEIO_SEM_PRODUTO",
+        "APOLO_MODAL_PAGAMENTO_ALINHAMENTO",
+        "APOLO_CAIXA_FINALIZAR_VENDA_V1",
+        "APOLO_MODAL_FINALIZAR_MODO_CLARO",
+        "APOLO_MODAL_CLARO_BORDAS_EFEITOS",
+        "APOLO_MODAL_TOTAL_TROCO_BORDAS",
+        "APOLO_MODAL_SEM_ICONE_BORDAS_PAGAMENTO",
+        "APOLO_MODAL_TITULO_ESCURO_BORDAS_PAGAMENTO",
+        "APOLO_PRODUTOS_LAYOUT_ZERO_V4",
+        "APOLO_OTIMIZACAO_MOBILE_PERFORMANCE_V1",
+        "APOLO_NOTIFICACOES_SINO_V2"
+    ],
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "binary": "C:\\xampp\\php\\php.exe",
+        "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apoE50.tmp.php"
+    },
+    "changes": [
+        "Removidos blocos auxiliares antigos de botões/atalhos.",
+        "Preservados blocos principais de Caixa/PDV, produtos, pagamentos, modal, histórico, notificações, sessão e performance.",
+        "Backup completo criado antes da escrita.",
+        "Validação PHP executada após a limpeza."
+    ]
+}

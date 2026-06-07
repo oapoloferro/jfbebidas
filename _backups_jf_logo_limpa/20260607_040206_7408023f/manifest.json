@@ -1,0 +1,66 @@
+{
+    "task": "jf_logo_oficial_limpa",
+    "batch_id": "20260607_040206_7408023f",
+    "created_at": "2026-06-07T04:02:06+02:00",
+    "root": "C:\\xampp\\htdocs",
+    "files": {
+        "topo": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_jf_logo_limpa\\20260607_040206_7408023f\\topo.php.topo.bak",
+            "exists": true,
+            "changed": true
+        },
+        "rodape": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_jf_logo_limpa\\20260607_040206_7408023f\\rodape.php.rodape.bak",
+            "exists": true,
+            "changed": true
+        },
+        "login": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\auth\\login.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_jf_logo_limpa\\20260607_040206_7408023f\\login.php.login.bak",
+            "exists": true,
+            "changed": true
+        }
+    },
+    "stats": {
+        "topo": {
+            "jf_logo_marker_removed": 0,
+            "old_topbar_logo_divs_removed": 0,
+            "generic_logo_blocks_0": 0,
+            "generic_logo_blocks_1": 0,
+            "generic_logo_blocks_2": 0,
+            "official_logo_inserted": 1
+        },
+        "rodape": {
+            "explicit_logo_blocks_removed": 2,
+            "generic_logo_blocks_0": 0,
+            "generic_logo_blocks_1": 0,
+            "generic_logo_blocks_2": 0,
+            "visible_branding_cleaned": true
+        },
+        "login": {
+            "visible_branding_cleaned": true
+        }
+    },
+    "validations": {
+        "topo": {
+            "ok": true,
+            "mode": "php_lint",
+            "binary": "C:\\xampp\\php\\php.exe",
+            "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\jf_CF6C.tmp.php"
+        },
+        "rodape": {
+            "ok": true,
+            "mode": "php_lint",
+            "binary": "C:\\xampp\\php\\php.exe",
+            "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\jf_D24C.tmp.php"
+        },
+        "login": {
+            "ok": true,
+            "mode": "php_lint",
+            "binary": "C:\\xampp\\php\\php.exe",
+            "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\jf_D4BE.tmp.php"
+        }
+    }
+}

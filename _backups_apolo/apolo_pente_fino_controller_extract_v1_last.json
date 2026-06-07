@@ -1,0 +1,43 @@
+{
+    "script": "apolo_pente_fino_controller_extract_v1",
+    "batch": "pente_fino_controller_extract_v1_20260607_083209_f6a0c305",
+    "created_at": "2026-06-07T08:32:10+02:00",
+    "target": "C:\\xampp\\htdocs\\app\\core\\controller.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\pente_fino_controller_extract_v1_20260607_083209_f6a0c305\\controller.php.antes_extract_skip.bak",
+    "before": {
+        "bytes": 2871,
+        "kb": 2.8,
+        "lines": 79,
+        "has_extract_plain": true,
+        "has_extract_skip": false,
+        "has_view_method": true,
+        "has_logger_method": true,
+        "sha1": "e52289c322471d511da0b90f06f229fa4e9afe9d"
+    },
+    "after": {
+        "bytes": 2882,
+        "kb": 2.81,
+        "lines": 79,
+        "has_extract_plain": false,
+        "has_extract_skip": true,
+        "has_view_method": true,
+        "has_logger_method": true,
+        "sha1": "c084a5abe9026fca3df9b44e169b1a3b93c79bee"
+    },
+    "stats": {
+        "extract_replaced": 1
+    },
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "binary": "C:\\xampp\\php\\php.exe",
+        "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apoD7D.tmp.php"
+    },
+    "changes": [
+        "extract($data) foi trocado para extract($data, EXTR_SKIP).",
+        "Isso preserva compatibilidade com as views e reduz risco de sobrescrever variáveis internas.",
+        "Não alterou rotas, controllers filhos, models, banco ou layout.",
+        "Backup completo criado antes da escrita.",
+        "Validação PHP executada após alteração."
+    ]
+}

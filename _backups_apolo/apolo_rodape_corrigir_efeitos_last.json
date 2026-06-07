@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.rodape_corrigir_efeitos_20260606_222439_31bf7062.bak",
+    "token": "rodape_corrigir_efeitos_20260606_222439_31bf7062",
+    "applied_at": "2026-06-06T22:24:39+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

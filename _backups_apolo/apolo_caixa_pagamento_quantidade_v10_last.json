@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.caixa_pagamento_quantidade_v10_20260607_000206_2461362d.bak",
+    "token": "caixa_pagamento_quantidade_v10_20260607_000206_2461362d",
+    "applied_at": "2026-06-07T00:02:06+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

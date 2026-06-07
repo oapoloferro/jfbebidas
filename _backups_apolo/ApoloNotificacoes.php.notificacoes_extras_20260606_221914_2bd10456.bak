@@ -1,0 +1,395 @@
+<?php
+/**
+ * ApoloNotificacoes
+ * Notificações internas do painel JF Bebidas.
+ */
+
+class ApoloNotificacoes
+{
+    private static function dir(): string
+    {
+        $base = defined('APP_PATH') ? APP_PATH : dirname(__DIR__, 3);
+        return $base . DIRECTORY_SEPARATOR . 'app' . DIRECTORY_SEPARATOR . 'storage' . DIRECTORY_SEPARATOR . 'apolo_notificacoes';
+    }
+
+    private static function ensureDir(): void
+    {
+        $dir = self::dir();
+
+        if (!is_dir($dir)) {
+            @mkdir($dir, 0775, true);
+        }
+    }
+
+    private static function path(string $name): string
+    {
+        self::ensureDir();
+        return self::dir() . DIRECTORY_SEPARATOR . $name . '.json';
+    }
+
+    private static function read(string $name, $default)
+    {
+        $file = self::path($name);
+
+        if (!is_file($file)) {
+            return $default;
+        }
+
+        $json = @file_get_contents($file);
+        $data = json_decode((string)$json, true);
+
+        return is_array($data) ? $data : $default;
+    }
+
+    private static function write(string $name, $data): void
+    {
+        $file = self::path($name);
+        @file_put_contents($file, json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES), LOCK_EX);
+    }
+
+    private static function userName(): string
+    {
+        if (class_exists('Auth') && method_exists('Auth', 'nome')) {
+            $nome = (string)Auth::nome();
+            return $nome !== '' ? $nome : 'Usuário';
+        }
+
+        if (session_status() !== PHP_SESSION_ACTIVE) {
+            @session_start();
+        }
+
+        return (string)($_SESSION['nome'] ?? $_SESSION['usuario_nome'] ?? 'Usuário');
+    }
+
+    private static function userId(): string
+    {
+        if (class_exists('Auth') && method_exists('Auth', 'id')) {
+            return (string)Auth::id();
+        }
+
+        if (session_status() !== PHP_SESSION_ACTIVE) {
+            @session_start();
+        }
+
+        return (string)($_SESSION['id'] ?? $_SESSION['usuario_id'] ?? session_id());
+    }
+
+    private static function userRole(): string
+    {
+        if (class_exists('Auth') && method_exists('Auth', 'tipo')) {
+            return mb_strtolower((string)Auth::tipo(), 'UTF-8');
+        }
+
+        if (session_status() !== PHP_SESSION_ACTIVE) {
+            @session_start();
+        }
+
+        return mb_strtolower((string)($_SESSION['tipo'] ?? $_SESSION['nivel'] ?? $_SESSION['perfil'] ?? ''), 'UTF-8');
+    }
+
+    private static function canSee(string $audience, string $role): bool
+    {
+        if ($audience === 'all' || $audience === '') {
+            return true;
+        }
+
+        if ($audience === 'admin_gerente') {
+            return in_array($role, ['admin', 'administrador', 'gerente'], true);
+        }
+
+        return true;
+    }
+
+    public static function publish(string $type, string $title, string $message, string $audience = 'all', array $extra = []): void
+    {
+        self::ensureDir();
+
+        $items = self::read('notifications', []);
+
+        $items[] = [
+            'id' => uniqid('apn_', true),
+            'ts' => time(),
+            'type' => $type,
+            'title' => $title,
+            'message' => $message,
+            'audience' => $audience,
+            'extra' => $extra,
+        ];
+
+        $items = array_slice($items, -250);
+
+        self::write('notifications', $items);
+    }
+
+    public static function loginFalhou(string $identificador = ''): void
+    {
+        $identificador = trim($identificador);
+        $ip = $_SERVER['REMOTE_ADDR'] ?? 'IP não identificado';
+
+        $msg = 'Tentativa de acesso com credenciais inválidas';
+        if ($identificador !== '') {
+            $msg .= ' para: ' . $identificador;
+        }
+        $msg .= '. IP: ' . $ip;
+
+        self::publish(
+            'login_failed',
+            'Tentativa de login falhou',
+            $msg,
+            'admin_gerente',
+            [
+                'ip' => $ip,
+                'login' => $identificador,
+            ]
+        );
+    }
+
+    private static function formatMoney($value): string
+    {
+        $n = is_numeric($value) ? (float)$value : 0.0;
+        return 'R$ ' . number_format($n, 2, ',', '.');
+    }
+
+    private static function firstValue(array $row, array $keys, $default = '')
+    {
+        foreach ($keys as $key) {
+            if (array_key_exists($key, $row) && $row[$key] !== null && $row[$key] !== '') {
+                return $row[$key];
+            }
+        }
+
+        return $default;
+    }
+
+    private static function tableExists($conn, string $table): bool
+    {
+        $safe = preg_replace('/[^a-zA-Z0-9_]/', '', $table);
+        $q = @mysqli_query($conn, "SHOW TABLES LIKE '" . mysqli_real_escape_string($conn, $safe) . "'");
+        return $q && mysqli_num_rows($q) > 0;
+    }
+
+    private static function latestRow($conn, string $table): ?array
+    {
+        if (!self::tableExists($conn, $table)) {
+            return null;
+        }
+
+        $safe = preg_replace('/[^a-zA-Z0-9_]/', '', $table);
+        $q = @mysqli_query($conn, "SELECT * FROM `{$safe}` ORDER BY id DESC LIMIT 1");
+
+        if (!$q) {
+            return null;
+        }
+
+        $row = mysqli_fetch_assoc($q);
+        return is_array($row) ? $row : null;
+    }
+
+    private static function detectarEventosBanco(): void
+    {
+        if (!class_exists('Database')) {
+            return;
+        }
+
+        try {
+            $conn = (new Database())->connect();
+        } catch (Throwable $e) {
+            return;
+        }
+
+        if (!$conn) {
+            return;
+        }
+
+        $state = self::read('state', []);
+
+        $map = [
+            'vendas' => [
+                'state' => 'last_venda_id',
+                'type' => 'venda',
+            ],
+            'produtos' => [
+                'state' => 'last_produto_id',
+                'type' => 'produto',
+            ],
+            'categorias' => [
+                'state' => 'last_categoria_id',
+                'type' => 'categoria',
+            ],
+        ];
+
+        foreach ($map as $table => $cfg) {
+            $row = self::latestRow($conn, $table);
+            if (!$row || empty($row['id'])) {
+                continue;
+            }
+
+            $id = (int)$row['id'];
+            $stateKey = $cfg['state'];
+
+            if (!isset($state[$stateKey])) {
+                $state[$stateKey] = $id;
+                continue;
+            }
+
+            if ($id <= (int)$state[$stateKey]) {
+                continue;
+            }
+
+            $state[$stateKey] = $id;
+
+            if ($cfg['type'] === 'venda') {
+                $valor = self::firstValue($row, ['valor_total', 'valor_final', 'total', 'valor', 'total_venda', 'receita_bruta'], 0);
+                $vendedor = self::firstValue($row, ['usuario_nome', 'vendedor_nome', 'operador', 'nome_usuario', 'atendente'], '');
+
+                if ($vendedor === '' && !empty($row['usuario_id']) && self::tableExists($conn, 'usuarios')) {
+                    $uid = (int)$row['usuario_id'];
+                    $q = @mysqli_query($conn, "SELECT nome FROM usuarios WHERE id = {$uid} LIMIT 1");
+                    if ($q && ($u = mysqli_fetch_assoc($q))) {
+                        $vendedor = $u['nome'] ?? '';
+                    }
+                }
+
+                if ($vendedor === '') {
+                    $vendedor = 'Operador';
+                }
+
+                self::publish(
+                    'venda',
+                    'Venda confirmada',
+                    'Venda de ' . self::formatMoney($valor) . ' registrada por ' . $vendedor . '.',
+                    'all',
+                    [
+                        'valor' => self::formatMoney($valor),
+                        'vendedor' => $vendedor,
+                        'id' => $id,
+                    ]
+                );
+            }
+
+            if ($cfg['type'] === 'produto') {
+                $nome = (string)self::firstValue($row, ['nome', 'produto', 'descricao'], 'Novo produto');
+                self::publish('produto', 'Produto cadastrado', 'Novo produto cadastrado: ' . $nome . '.', 'all', ['id' => $id, 'nome' => $nome]);
+            }
+
+            if ($cfg['type'] === 'categoria') {
+                $nome = (string)self::firstValue($row, ['nome', 'categoria', 'descricao'], 'Nova categoria');
+                self::publish('categoria', 'Categoria cadastrada', 'Nova categoria cadastrada: ' . $nome . '.', 'all', ['id' => $id, 'nome' => $nome]);
+            }
+        }
+
+        self::write('state', $state);
+    }
+
+    private static function heartbeat(): void
+    {
+        if (session_status() !== PHP_SESSION_ACTIVE) {
+            @session_start();
+        }
+
+        if (empty($_SESSION['login'])) {
+            return;
+        }
+
+        $presence = self::read('presence', []);
+        $now = time();
+        $sid = session_id();
+        $name = self::userName();
+        $uid = self::userId();
+
+        if (!isset($presence[$sid]) || !empty($presence[$sid]['offline'])) {
+            self::publish('usuario_online', 'Usuário entrou no painel', $name . ' entrou no site.', 'all', ['usuario' => $name, 'id' => $uid]);
+        }
+
+        $presence[$sid] = [
+            'user_id' => $uid,
+            'name' => $name,
+            'last_seen' => $now,
+            'offline' => false,
+        ];
+
+        foreach ($presence as $key => $data) {
+            if ($key === $sid) {
+                continue;
+            }
+
+            $last = (int)($data['last_seen'] ?? 0);
+            $offline = !empty($data['offline']);
+
+            if (!$offline && $last > 0 && ($now - $last) > 75) {
+                $presence[$key]['offline'] = true;
+                self::publish(
+                    'usuario_offline',
+                    'Usuário saiu do painel',
+                    ((string)($data['name'] ?? 'Usuário')) . ' saiu do site.',
+                    'all',
+                    [
+                        'usuario' => (string)($data['name'] ?? 'Usuário'),
+                        'id' => (string)($data['user_id'] ?? ''),
+                    ]
+                );
+            }
+
+            if ($offline && $last > 0 && ($now - $last) > 3600) {
+                unset($presence[$key]);
+            }
+        }
+
+        self::write('presence', $presence);
+    }
+
+    public static function handleEndpoint(): void
+    {
+        if (!isset($_GET['apolo_notificacoes']) || (string)$_GET['apolo_notificacoes'] !== '1') {
+            return;
+        }
+
+        if (session_status() !== PHP_SESSION_ACTIVE) {
+            @session_start();
+        }
+
+        header('Content-Type: application/json; charset=utf-8');
+        header('Cache-Control: no-store, no-cache, must-revalidate, max-age=0');
+
+        if (empty($_SESSION['login'])) {
+            echo json_encode(['ok' => false, 'notifications' => []], JSON_UNESCAPED_UNICODE);
+            exit;
+        }
+
+        self::detectarEventosBanco();
+        self::heartbeat();
+
+        $role = self::userRole();
+        $sessionKey = session_id();
+        $seen = self::read('seen', []);
+        $lastSeen = (int)($seen[$sessionKey] ?? 0);
+        $items = self::read('notifications', []);
+
+        $out = [];
+        $maxTs = $lastSeen;
+
+        foreach ($items as $item) {
+            $ts = (int)($item['ts'] ?? 0);
+            $audience = (string)($item['audience'] ?? 'all');
+
+            if ($ts <= $lastSeen) {
+                continue;
+            }
+
+            if (!self::canSee($audience, $role)) {
+                continue;
+            }
+
+            $out[] = $item;
+            if ($ts > $maxTs) {
+                $maxTs = $ts;
+            }
+        }
+
+        $seen[$sessionKey] = max($maxTs, time() - 1);
+        self::write('seen', $seen);
+
+        echo json_encode(['ok' => true, 'notifications' => $out], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        exit;
+    }
+}

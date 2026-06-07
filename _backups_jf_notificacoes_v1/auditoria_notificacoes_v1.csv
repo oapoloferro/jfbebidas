@@ -1,0 +1,2 @@
+data_hora,arquivo,status,mensagem
+"2026-06-07 04:15:04","C:\xampp\htdocs\app\core\helpers\ApoloNotificacoes.php | C:\xampp\htdocs\app\views\partials\rodape.php",SUCESSO,"Notificações limitadas aplicadas. Batch: 20260607_041503_93329399"

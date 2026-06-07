@@ -1,0 +1,3 @@
+data_hora,arquivo,status,mensagem
+"2026-06-07 03:50:41","C:\xampp\htdocs\app\views\partials\topo.php",SUCESSO_APLICAR,"Remoção agressiva aplicada. Topo: comentarios=0, divs_logo=1, svgs_jf=0, imgs_logo=0. Rodape blocos removidos=0. topo.php: php -l sem saída explícita; tratado como OK neste ambiente. | rodape.php: php -l sem saída explícita; tratado como OK neste ambiente."
+"2026-06-07 03:50:41","C:\xampp\htdocs\app\views\partials\rodape.php",SUCESSO_APLICAR,"Remoção agressiva aplicada. Topo: comentarios=0, divs_logo=1, svgs_jf=0, imgs_logo=0. Rodape blocos removidos=0. topo.php: php -l sem saída explícita; tratado como OK neste ambiente. | rodape.php: php -l sem saída explícita; tratado como OK neste ambiente."

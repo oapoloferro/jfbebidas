@@ -1,0 +1,47 @@
+{
+    "script": "apolo_pente_fino_upload_produto_v1",
+    "batch": "pente_fino_upload_produto_v1_20260607_060806_dd447195",
+    "created_at": "2026-06-07T06:08:08+02:00",
+    "files": {
+        "controller": {
+            "target": "C:\\xampp\\htdocs\\app\\core\\controllers\\produtocontroller.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\pente_fino_upload_produto_v1_20260607_060806_dd447195\\produtocontroller.php.controller.bak"
+        },
+        "model": {
+            "target": "C:\\xampp\\htdocs\\app\\models\\produto.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\pente_fino_upload_produto_v1_20260607_060806_dd447195\\produto.php.model.bak"
+        }
+    },
+    "stats": {
+        "controller": {
+            "processarUploadImagem_replaced": 1,
+            "imagem_edit_block_replaced": 1,
+            "produto_atualizar_call_patched": 1
+        },
+        "model": {
+            "produto_model_atualizar_replaced": 1
+        }
+    },
+    "validations": {
+        "controller": {
+            "ok": true,
+            "mode": "php_lint",
+            "binary": "C:\\xampp\\php\\php.exe",
+            "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apo2B0C.tmp.php"
+        },
+        "model": {
+            "ok": true,
+            "mode": "php_lint",
+            "binary": "C:\\xampp\\php\\php.exe",
+            "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apo2DCC.tmp.php"
+        }
+    },
+    "changes": [
+        "Upload agora valida MIME real com finfo/mime_content_type.",
+        "Upload agora valida imagem real com getimagesize.",
+        "Upload limitado a 2 MB.",
+        "Diretório assets/uploads/produtos é criado se não existir.",
+        "Produto::atualizar agora diferencia manter imagem de remover imagem.",
+        "Remover imagem agora grava NULL na coluna imagem."
+    ]
+}

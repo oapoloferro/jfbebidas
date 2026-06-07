@@ -1,0 +1,12 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\core\\helpers\\auth.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\auth.php.auth_sessao_nao_resetar_20260606_211346_c1ac8580.bak",
+    "token": "auth_sessao_nao_resetar_20260606_211346_c1ac8580",
+    "applied_at": "2026-06-06T21:13:46+02:00",
+    "replace_mode": "method_replace",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\core\\helpers\\auth.php"
+    }
+}

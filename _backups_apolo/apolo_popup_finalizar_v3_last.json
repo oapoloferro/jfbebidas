@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\venda\\pdv.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\pdv.php.pdv_popup_v3_20260606_205051_d5e9240f.bak",
+    "token": "pdv_popup_v3_20260606_205051_d5e9240f",
+    "applied_at": "2026-06-06T20:50:51+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\venda\\pdv.php"
+    }
+}

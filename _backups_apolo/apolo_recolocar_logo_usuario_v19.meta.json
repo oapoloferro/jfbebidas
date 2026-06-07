@@ -1,0 +1,17 @@
+{
+    "files": {
+        "topo": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\topo.php.antes_recolocar_logo_usuario_v19_topo.20260607_034013.bak"
+        },
+        "rodape": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.antes_recolocar_logo_usuario_v19_rodape.20260607_034013.bak"
+        }
+    },
+    "insert_mode": "inseriu_antes_da_jf_nav",
+    "removed_top_apolo_artifacts": 0,
+    "removed_rodape_apolo_blocks": 0,
+    "userbar_inserted": 0,
+    "applied_at": "2026-06-07T03:40:14+02:00"
+}

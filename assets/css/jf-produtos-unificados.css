@@ -1,0 +1,20 @@
+/* ========================================================= JF Bebidas - Pesquisa + Lista de Produtos Unificadas ========================================================= */ /* Bloco de busca reposicionado dentro da lista */.jf-produtos-lista-unificada { overflow: visible !important;
+}.jf-prod-search-unified { margin: 16px 0 20px !important; padding: 16px !important; border-radius: 16px !important; border: 1px solid rgba(255,184,0,.22) !important; background: linear-gradient(180deg, rgba(255,184,0,.045), rgba(255,255,255,.012)) !important; box-shadow: inset 0 1px 0 rgba(255,255,255,.05) !important;
+} body:not(.dark).jf-prod-search-unified { background: linear-gradient(180deg, rgba(255,255,255,.97), rgba(255,250,235,.92)) !important; border-color: rgba(255,184,0,.34) !important; box-shadow: 0 8px 20px rgba(0,0,0,.045), inset 0 1px 0 rgba(255,255,255,.92) !important;
+}.jf-prod-search-unified-title { display: flex !important; align-items: center !important; gap: 9px !important; color: var(--tx) !important; font-size: 13px !important; font-weight: 950 !important; text-transform: uppercase !important; letter-spacing:.02em !important; margin-bottom: 13px !important;
+}.jf-prod-search-unified-title svg { width: 16px !important; height: 16px !important; color: var(--primary) !important;
+} /* Organiza a grid do formulário de pesquisa quando movida */.jf-prod-search-unified form,.jf-prod-search-unified.ln,.jf-prod-search-unified.jf-form-grid,.jf-prod-search-unified.produto-search-grid { margin: 0 !important;
+}.jf-prod-search-unified.ln,.jf-prod-search-unified.jf-form-grid,.jf-prod-search-unified.produto-search-grid { display: grid !important; grid-template-columns: minmax(0, 1fr) minmax(220px,.55fr) 170px !important; gap: 14px !important; align-items: end !important;
+} /* Caso a tela tenha campos soltos */.jf-prod-search-unified form > div:not(.jf-prod-search-unified-title) { align-items: end !important;
+}.jf-prod-search-unified label { font-size: 11px !important; font-weight: 850 !important; text-transform: uppercase !important; letter-spacing:.03em !important; color: var(--tx-soft) !important;
+}.jf-prod-search-unified input,.jf-prod-search-unified select { min-height: 44px !important; border-radius: 13px !important;
+}.jf-prod-search-unified button,.jf-prod-search-unified.bs { min-height: 44px !important; border-radius: 13px !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important;
+} /* Esconde o card antigo caso o JS não remova por algum motivo */.jf-prod-search-old-hidden { display: none !important;
+} /* Remove botão vender da lista de produtos */.jf-vender-removido { display: none !important;
+} /* A coluna de ações fica mais limpa após remover vender */.jf-produtos-lista-unificada td:last-child,.jf-produtos-lista-unificada th:last-child { white-space: nowrap !important;
+}.jf-produtos-lista-unificada td:last-child a,.jf-produtos-lista-unificada td:last-child button { margin-right: 6px !important;
+} /* Lista mais integrada com a pesquisa */.jf-produtos-lista-unificada table { margin-top: 8px !important;
+} /* Remove excesso de margem entre o título e conteúdo da lista */.jf-produtos-lista-unificada > h1,.jf-produtos-lista-unificada > h2,.jf-produtos-lista-unificada > h3,.jf-produtos-lista-unificada > h4 { margin-bottom: 10px !important;
+} /* Responsivo */
+@media (max-width: 900px) {.jf-prod-search-unified.ln,.jf-prod-search-unified.jf-form-grid,.jf-prod-search-unified.produto-search-grid { grid-template-columns: 1fr !important; }.jf-prod-search-unified { padding: 14px !important; }
+}

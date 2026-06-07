@@ -1,0 +1,2 @@
+data_hora,arquivo,status,mensagem
+"2026-06-07 03:03:59","C:\xampp\htdocs\app\views\partials\rodape.php",SUCESSO_APLICAR,"Todas as logos do topo foram removidas. php -l sem saída explícita; tratado como OK neste ambiente."

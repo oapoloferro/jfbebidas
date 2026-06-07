@@ -1,0 +1,5 @@
+/* ========================================================= PDV - remover Venda Permitida e permitir estoque igual a 1 ========================================================= */.jf-pdv-venda-permitida-label { display: none !important;
+}.jf-pdv-venda-permitida-esgotando { box-shadow: none !important;
+}.jf-pdv-estoque-ok { opacity: 1 !important; filter: none !important;
+}.jf-pdv-estoque-ok button,.jf-pdv-estoque-ok a { pointer-events: auto !important;
+}

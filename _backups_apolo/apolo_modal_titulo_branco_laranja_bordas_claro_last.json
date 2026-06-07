@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.modal_titulo_branco_laranja_bordas_claro_20260607_020015_40c72e76.bak",
+    "token": "modal_titulo_branco_laranja_bordas_claro_20260607_020015_40c72e76",
+    "applied_at": "2026-06-07T02:00:16+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

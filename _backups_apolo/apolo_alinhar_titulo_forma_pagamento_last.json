@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.alinhar_titulo_forma_pagamento_20260607_010835_9b9f85b8.bak",
+    "token": "alinhar_titulo_forma_pagamento_20260607_010835_9b9f85b8",
+    "applied_at": "2026-06-07T01:08:36+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

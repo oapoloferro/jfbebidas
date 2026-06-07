@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.produtos_layout_zero_v4_20260607_023107_9dbe387f.bak",
+    "token": "produtos_layout_zero_v4_20260607_023107_9dbe387f",
+    "applied_at": "2026-06-07T02:31:08+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

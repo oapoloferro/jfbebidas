@@ -1,0 +1,59 @@
+/*
+|--------------------------------------------------------------------------
+| JF Bebidas - Ajustes finais de alinhamento visual
+|--------------------------------------------------------------------------
+| Mantém a paleta original e respeita tema claro/escuro.
+|--------------------------------------------------------------------------
+*/ /* Remove qualquer sobra visual de placeholder. */
+body { overflow-x: hidden;
+} /* Garantia contra ícones duplicados do patch anterior. */.route-icon { display: none !important;
+} /* Alinhamento global de ícones. */.jf-icon { display: inline-flex !important; align-items: center !important; justify-content: center !important; color: var(--primary-dark) !important; line-height: 1 !important; vertical-align: -2px !important; flex: 0 0 auto !important;
+} body.dark.jf-icon { color: var(--primary) !important;
+}.jf-icon svg { display: block !important; stroke: currentColor !important;
+} /* Rótulos com ícone sempre alinhados à esquerda. */.jf-icon-label,.jf-label-icon,
+label.jf-icon-label,.bx h2,.jf-section-title,
+th.jf-icon-label { display: inline-flex !important; align-items: center !important; justify-content: flex-start !important; gap: 8px !important; text-align: left !important; line-height: 1.2 !important;
+} label.jf-icon-label { width: auto !important;
+}.jf-icon-label.jf-icon,
+label.jf-icon,.bx h2.jf-icon { color: var(--primary-dark) !important;
+} body.dark.jf-icon-label.jf-icon,
+body.dark label.jf-icon,
+body.dark.bx h2.jf-icon { color: var(--primary) !important;
+} /* Header/menu: ícone e texto alinhados, sem duplicidade. */.nv-links a,.nv-links button { display: inline-flex !important; align-items: center !important; justify-content: flex-start !important; gap: 8px !important; text-align: left !important; white-space: nowrap !important;
+}.nv-links a > svg,.nv-links button > svg,.nv-links a.jf-icon,.nv-links button.jf-icon { color: var(--primary-dark) !important; flex: 0 0 auto !important;
+} body.dark.nv-links a > svg,
+body.dark.nv-links button > svg,
+body.dark.nv-links a.jf-icon,
+body.dark.nv-links button.jf-icon { color: var(--primary) !important;
+} /* Cards de métricas: conteúdo não estoura, ícone fica à esquerda. */.jf-metric-grid,.cds.jf-metric-grid { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(235px, 1fr)) !important; gap: 16px !important; align-items: stretch !important;
+}.jf-metric-card { display: grid !important; grid-template-columns: 50px minmax(0, 1fr) !important; align-items: center !important; gap: 16px !important; min-width: 0 !important; overflow: hidden !important;
+}.jf-metric-card > div:last-child { min-width: 0 !important; overflow: hidden !important;
+}.jf-metric-card.cd-l { display: block !important; white-space: normal !important; overflow-wrap: anywhere !important; color: var(--tx-soft) !important;
+}.jf-metric-card.cd-v { display: block !important; min-width: 0 !important; max-width: 100% !important; white-space: normal !important; overflow-wrap: anywhere !important; word-break: break-word !important; line-height: 1.12 !important;
+} /* E-mail e textos compridos nos cards. */.jf-metric-card.cd-v,.info-value,.info-value.mono { overflow-wrap: anywhere !important; word-break: break-word !important;
+}.jf-card-icon { width: 44px !important; height: 44px !important; min-width: 44px !important; border-radius: 13px !important; margin: 0 !important;
+}.jf-card-icon svg { width: 22px !important; height: 22px !important;
+} /* Cards grandes de Admin/Gerente/Vendedor. */.jf-card-icon.admin,.jf-card-icon.gerente,.jf-card-icon.vendedor { width: 58px !important; height: 58px !important; min-width: 58px !important; border-radius: 18px !important;
+}.jf-card-icon.admin svg,.jf-card-icon.gerente svg,.jf-card-icon.vendedor svg { width: 34px !important; height: 34px !important;
+} /* Formulários: labels e campos com respiro. */.jf-form-grid { gap: 16px !important;
+}.jf-form-grid > div { min-width: 0 !important;
+}.jf-form-grid label,
+form label { display: inline-flex !important; align-items: center !important; gap: 8px !important; justify-content: flex-start !important; text-align: left !important;
+}.jf-help { color: var(--tx-soft) !important;
+} /* Botões de ação não devem ficar desproporcionais. */.jf-actions { display: flex !important; align-items: center !important; justify-content: flex-end !important; gap: 12px !important;
+}.jf-actions button,.jf-actions a { width: auto !important; min-width: 145px !important; margin-top: 0 !important;
+} /* Correção do PDV: campo de busca + botão. */.pdv-busca { display: flex !important; align-items: stretch !important; gap: 12px !important; width: 100% !important; margin-bottom: 20px !important;
+}.pdv-busca.input-busca-wrap { flex: 1 1 auto !important; min-width: 240px !important; position: relative !important;
+}.pdv-busca.input-busca-wrap input { width: 100% !important; height: 46px !important; min-height: 46px !important; margin: 0 !important; padding-left: 46px !important; border-radius: 9px !important;
+}.pdv-busca.input-busca-wrap svg,.pdv-busca.input-busca-wrap.jf-icon { position: absolute !important; left: 14px !important; top: 50% !important; transform: translateY(-50%) !important; color: var(--primary-dark) !important; pointer-events: none !important;
+} body.dark.pdv-busca.input-busca-wrap svg,
+body.dark.pdv-busca.input-busca-wrap.jf-icon { color: var(--primary) !important;
+}.pdv-busca button,.pdv-busca.bs,.pdv-busca a { width: auto !important; min-width: 145px !important; height: 46px !important; min-height: 46px !important; margin: 0 !important; padding: 0 22px !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; border-radius: 9px !important;
+} /* Botões de tabela mais alinhados. */.ac { align-items: center !important;
+}.bt,.ac a { display: inline-flex !important; align-items: center !important; justify-content: center !important;
+} /* Títulos de seção: ícone com destaque sem exagero. */.bx h2 { width: 100% !important; margin-bottom: 18px !important;
+}.bx h2::before { display: none !important;
+} /* Limita o visual de cards para não ficar quebrado em telas médias. */
+@media (max-width: 900px) {.jf-metric-grid,.cds.jf-metric-grid { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)) !important; }.pdv-busca { flex-direction: column !important; }.pdv-busca button,.pdv-busca.bs,.pdv-busca a { width: 100% !important; }
+} @media (max-width: 640px) {.jf-metric-card { grid-template-columns: 44px minmax(0, 1fr) !important; }.jf-card-icon { width: 40px !important; height: 40px !important; min-width: 40px !important; }.jf-actions { justify-content: stretch !important; }.jf-actions button,.jf-actions a { width: 100% !important; }
+}

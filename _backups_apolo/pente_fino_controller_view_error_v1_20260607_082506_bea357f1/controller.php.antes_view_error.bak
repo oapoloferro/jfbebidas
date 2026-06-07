@@ -1,0 +1,44 @@
+<?php
+if (!class_exists("Controller")) {
+    class Controller
+    {
+        protected function view($viewName, $data = [])
+        {
+            extract($data);
+
+            // Tenta encontrar a view em vários caminhos possíveis
+            $caminhosPossiveis = [
+                APP_PATH . "/app/views/{$viewName}.php",
+                APP_PATH . "/app/Views/{$viewName}.php",
+                APP_PATH . "/views/{$viewName}.php",
+                APP_PATH . "/Views/{$viewName}.php",
+            ];
+
+            foreach ($caminhosPossiveis as $viewFile) {
+                if (file_exists($viewFile)) {
+                    require_once $viewFile;
+                    return;
+                }
+            }
+
+            // Se não achou, mostra erro detalhado
+            die(
+                "<h2>View não encontrada: {$viewName}</h2>" .
+                    "<p>Tentei nos seguintes caminhos:</p>" .
+                    "<ul><li>" .
+                    implode("</li><li>", $caminhosPossiveis) .
+                    "</li></ul>"
+            );
+        }
+
+        protected function validarCsrf()
+        {
+            $token = $_POST["csrf_token"] ?? "";
+            if (!csrfValido($token)) {
+                die(
+                    "Token de segurança inválido. Recarregue a página e tente novamente."
+                );
+            }
+        }
+    }
+}

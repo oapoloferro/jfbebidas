@@ -1,0 +1,14 @@
+{
+    "last_venda_id": 4,
+    "last_produto_id": 3,
+    "last_categoria_id": 20,
+    "produto_status": {
+        "3": "out",
+        "2": "ok"
+    },
+    "produto_preco_zero": [],
+    "resumos": {
+        "2026-06-06": true
+    },
+    "metas_vendas": []
+}

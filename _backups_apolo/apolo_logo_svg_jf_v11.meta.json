@@ -1,0 +1,14 @@
+{
+    "files": {
+        "topo": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\topo.php.antes_logo_svg_jf_v11_topo.20260607_031153.bak"
+        },
+        "rodape": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.antes_logo_svg_jf_v11_rodape.20260607_031153.bak"
+        }
+    },
+    "insert_mode": "inseriu_antes_da_jf_nav",
+    "applied_at": "2026-06-07T03:11:55+02:00"
+}

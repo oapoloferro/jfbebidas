@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.rodape_cnpj_icons_20260606_220256_e31fc76c.bak",
+    "token": "rodape_cnpj_icons_20260606_220256_e31fc76c",
+    "applied_at": "2026-06-06T22:02:56+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

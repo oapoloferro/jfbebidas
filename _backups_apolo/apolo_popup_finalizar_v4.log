@@ -1,0 +1,4 @@
+[2026-06-06 20:57:29] APLICADO V4 | target=C:\xampp\htdocs\app\views\venda\pdv.php | backup=C:\xampp\htdocs\_backups_apolo\pdv.php.pdv_popup_v4_20260606_205729_c8b5f566.bak | validation=php_lint
+[2026-06-06 20:58:11] REVERTIDO V4 | target=C:\xampp\htdocs\app\views\venda\pdv.php | backup=C:\xampp\htdocs\_backups_apolo\pdv.php.pdv_popup_v4_20260606_205729_c8b5f566.bak
+[2026-06-06 21:01:51] APLICADO V4 | target=C:\xampp\htdocs\app\views\venda\pdv.php | backup=C:\xampp\htdocs\_backups_apolo\pdv.php.pdv_popup_v4_20260606_210151_1ecee099.bak | validation=php_lint
+[2026-06-06 21:03:26] REVERTIDO V4 | target=C:\xampp\htdocs\app\views\venda\pdv.php | backup=C:\xampp\htdocs\_backups_apolo\pdv.php.pdv_popup_v4_20260606_210151_1ecee099.bak

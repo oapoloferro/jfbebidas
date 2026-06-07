@@ -1,0 +1,7 @@
+[2026-06-06 20:45:23] ERRO: Falha na validação PHP após alteração:
+[Sat Jun 06 15:45:23.669557 2026] [mpm_winnt:crit] [pid 19104:tid 424] AH02965: Child: Unable to retrieve my generation from the parent
+[2026-06-06 20:45:39] ERRO: Nenhum metadata de reversão encontrado.
+[2026-06-06 20:48:17] ERRO: Nenhum metadata de reversão encontrado.
+[2026-06-06 20:48:21] ERRO: Falha na validação PHP após alteração:
+[Sat Jun 06 15:48:21.139930 2026] [mpm_winnt:crit] [pid 8212:tid 432] AH02965: Child: Unable to retrieve my generation from the parent
+[2026-06-06 20:48:41] ERRO: Nenhum metadata de reversão encontrado.

@@ -1,0 +1,28 @@
+/*
+|--------------------------------------------------------------------------
+| JF Bebidas - Fonte menor nos cards do painel
+|--------------------------------------------------------------------------
+| Reduz a fonte dos valores grandes abaixo dos rótulos dos cards.
+| Mantém legibilidade, alinhamento, tema claro/escuro e paleta original.
+|--------------------------------------------------------------------------
+*/ /* Valores dos cards principais: Nome, Email, Nível, IP, Tempo, Membro desde */.jf-metric-card.cd-v,.jf-metric-card.info-value,.info-card.info-value,.cd.cd-v { font-size: 20px !important; line-height: 1.16 !important; font-weight: 850 !important; letter-spacing: -0.025em !important; text-shadow: none !important;
+} /* Cards com números simples podem ficar um pouco maiores, mas sem exagero */.jf-metric-card.cd-v:only-child { font-size: 20px !important;
+} /* E-mail e textos compridos: menor para não quebrar feio */.jf-metric-card.cd-v,.info-value,.info-value.mono { max-width: 100% !important; overflow-wrap: anywhere !important; word-break: break-word !important;
+} /* Rótulos continuam pequenos e profissionais */.jf-metric-card.cd-l,.info-card.info-label,.cd.cd-l { font-size: 10.5px !important; line-height: 1.2 !important; font-weight: 800 !important; letter-spacing:.02em !important;
+} /* Cards de estatísticas, categorias, equipe e dashboard */.stat-info h3,.equipe-card-valor,.categoria-card-valor,.produto-preco,.modal-total-valor,.resumo-linha.total span:last-child { font-size: 22px !important; line-height: 1.14 !important; font-weight: 850 !important; letter-spacing: -0.025em !important;
+} /* Valores monetários ainda destacados, mas menores */.cd-v,.jf-metric-card.cd-v,.stat-info h3 { font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif !important;
+} /* Área Minha Conta especificamente */
+body.cds.jf-metric-grid.jf-metric-card.cd-v { font-size: 20px !important;
+} /* E-mail em Minha Conta: reduz mais para caber melhor */
+body.cds.jf-metric-grid.jf-metric-card.cd-v { overflow-wrap: anywhere !important;
+} body.cds.jf-metric-grid.jf-metric-card:nth-child(3).cd-v { font-size: 18px !important; line-height: 1.12 !important;
+} /* Nomes grandes tipo Administrador */
+body.cds.jf-metric-grid.jf-metric-card:nth-child(2).cd-v,
+body.cds.jf-metric-grid.jf-metric-card:nth-child(4).cd-v { font-size: 20px !important;
+} /* IP e datas */
+body.cds.jf-metric-grid.jf-metric-card:nth-child(5).cd-v,
+body.cds.jf-metric-grid.jf-metric-card:nth-child(7).cd-v { font-size: 19px !important;
+} /* Deixa os cards com mais respiro quando o texto diminui */.jf-metric-card { min-height: 88px !important;
+} /* Responsivo */
+@media (max-width: 760px) {.jf-metric-card.cd-v,.cd.cd-v,.info-card.info-value { font-size: 18px !important; } body.cds.jf-metric-grid.jf-metric-card:nth-child(3).cd-v { font-size: 17px !important; }
+}

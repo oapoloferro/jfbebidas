@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\compra\\index.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\compra_index_cards_alinhamento.php.historico_cards_alinhamento_20260606_213727_1a20757c.bak",
+    "token": "historico_cards_alinhamento_20260606_213727_1a20757c",
+    "applied_at": "2026-06-06T21:37:27+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\compra\\index.php"
+    }
+}

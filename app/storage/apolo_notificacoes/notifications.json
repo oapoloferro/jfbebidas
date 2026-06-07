@@ -1,0 +1,27 @@
+[
+    {
+        "id": "apn_6a2480c5eaabc6.31187090",
+        "ts": 1780777157,
+        "type": "resumo_dia",
+        "title": "Resumo do caixa hoje",
+        "message": "Hoje já foram registradas 1 venda(s), totalizando R$ 5,00.",
+        "audience": "all",
+        "extra": {
+            "dia": "2026-06-06",
+            "dedup": "resumo_dia_2026-06-06"
+        }
+    },
+    {
+        "id": "apn_6a24b6c5257e78.86149527",
+        "ts": 1780790981,
+        "type": "estoque_zero",
+        "title": "Produto esgotado",
+        "message": "Refrig. Coca Cola Lata 350 ml ficou sem estoque.",
+        "audience": "all",
+        "extra": {
+            "id": 3,
+            "produto": "Refrig. Coca Cola Lata 350 ml",
+            "dedup": "produto_out_3_20260606"
+        }
+    }
+]

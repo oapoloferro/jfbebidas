@@ -1,0 +1,71 @@
+{
+    "script": "apolo_limpar_rodape_secundario_v1",
+    "batch": "limpar_rodape_secundario_v1_20260607_084256_f7e0538d",
+    "created_at": "2026-06-07T08:42:57+02:00",
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\limpar_rodape_secundario_v1_20260607_084256_f7e0538d\\rodape.php.antes_limpar_secundario.bak",
+    "before": {
+        "bytes": 276231,
+        "kb": 269.76,
+        "lines": 7927,
+        "style_blocks": 21,
+        "script_blocks": 27,
+        "link_tags": 1,
+        "apolo_markers": 44,
+        "sha1": "72089aeb583258b47ba319fa621a6a64b2444c63"
+    },
+    "after": {
+        "bytes": 246233,
+        "kb": 240.46,
+        "lines": 7107,
+        "style_blocks": 19,
+        "script_blocks": 25,
+        "link_tags": 1,
+        "apolo_markers": 40,
+        "sha1": "c93ab05572c712129f2ad95fdcf1cc6554673185"
+    },
+    "removed": [
+        {
+            "marker": "APOLO_HEADERS_ESTOQUE_V7",
+            "line_start_before": 526,
+            "line_end_before": 867,
+            "kb_removed": 12.15,
+            "bytes_removed": 12442
+        },
+        {
+            "marker": "APOLO_LOGS_TABELA_MELHORADA",
+            "line_start_before": 532,
+            "line_end_before": 1011,
+            "kb_removed": 17.14,
+            "bytes_removed": 17556
+        }
+    ],
+    "not_found": [],
+    "protected_markers_checked": [
+        "APOLO_PRODUTOS_LAYOUT_ZERO_V4",
+        "APOLO_CAIXA_FINALIZAR_VENDA_V1",
+        "APOLO_FORMA_PAGAMENTO_ESTILO_NOVO_V4",
+        "APOLO_MODAL_PAGAMENTO_ALINHAMENTO",
+        "APOLO_MODAL_TITULO_ESCURO_BORDAS_PAGAMENTO",
+        "APOLO_MODAL_SEM_ICONE_BORDAS_PAGAMENTO",
+        "APOLO_MODAL_TOTAL_TROCO_BORDAS",
+        "APOLO_PAGAMENTO_V4_BLOQUEIO_SEM_PRODUTO",
+        "APOLO_NOTIFICACOES_SINO_V2",
+        "APOLO_HISTORICO_INSIGHTS_UI",
+        "APOLO_HISTORICO_PAGAMENTO_COLUNA",
+        "APOLO_CORRIGIR_FILTROS_HISTORICO",
+        "APOLO_MANTER_SESSAO_JS"
+    ],
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "binary": "C:\\xampp\\php\\php.exe",
+        "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apoEAD3.tmp.php"
+    },
+    "changes": [
+        "Removidos blocos secundários de headers/logs.",
+        "Preservados blocos principais de Caixa/PDV, produtos, pagamentos, modal, notificações, histórico e sessão.",
+        "Backup completo criado antes da escrita.",
+        "Validação PHP executada após a limpeza."
+    ]
+}

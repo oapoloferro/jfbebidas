@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.quantidade_digitacao_sem_refresh_20260607_002419_d356a560.bak",
+    "token": "quantidade_digitacao_sem_refresh_20260607_002419_d356a560",
+    "applied_at": "2026-06-07T00:24:20+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

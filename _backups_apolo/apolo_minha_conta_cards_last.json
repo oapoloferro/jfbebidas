@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\minha_conta.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\minha_conta.php.minha_conta_cards_20260606_214209_1cd8fcf0.bak",
+    "token": "minha_conta_cards_20260606_214209_1cd8fcf0",
+    "applied_at": "2026-06-06T21:42:09+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\minha_conta.php"
+    }
+}

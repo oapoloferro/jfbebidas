@@ -1,0 +1,4775 @@
+</main>
+
+<style id="apolo-rodape-corrigir-efeitos-style">
+/* =========================================================
+   APOLO - Rodapé correção de efeitos
+   Mantém hover das caixas e remove fundo amarelo decorativo.
+   ========================================================= */
+
+.apolo-admin-footer{
+    --apolo-footer-card-bg:
+        linear-gradient(180deg, rgba(255,255,255,.040), rgba(255,255,255,.014));
+    --apolo-footer-card-border: rgba(255,255,255,.09);
+    --apolo-footer-card-shadow:
+        inset 0 1px 0 rgba(255,255,255,.045),
+        0 14px 32px rgba(0,0,0,.10);
+
+    position:relative;
+    margin-top:64px;
+    padding:72px 22px 44px;
+    border-top:1px solid rgba(255,255,255,.12);
+    background:
+        linear-gradient(180deg, rgba(255,255,255,.026), rgba(255,255,255,.010)),
+        #111;
+    color:#f5f5f5;
+    font-family:'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    overflow:hidden;
+}
+
+body:not(.dark) .apolo-admin-footer{
+    --apolo-footer-card-bg:
+        rgba(255,255,255,.84);
+    --apolo-footer-card-border: rgba(17,24,39,.10);
+    --apolo-footer-card-shadow:
+        inset 0 1px 0 rgba(255,255,255,.86),
+        0 12px 28px rgba(17,24,39,.045);
+
+    border-top-color:rgba(17,24,39,.12);
+    background:linear-gradient(180deg, #fff, #f7f7f7);
+    color:#202020;
+}
+
+.apolo-admin-footer::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+    height:1px;
+    background:linear-gradient(90deg, transparent, rgba(255,255,255,.18), transparent);
+    pointer-events:none;
+}
+
+body:not(.dark) .apolo-admin-footer::before{
+    background:linear-gradient(90deg, transparent, rgba(17,24,39,.15), transparent);
+}
+
+/* Remove o amarelado de fundo decorativo */
+.apolo-admin-footer::after{
+    content:none!important;
+    display:none!important;
+}
+
+.apolo-footer-shell{
+    position:relative;
+    z-index:2;
+    max-width:1180px;
+    margin:0 auto;
+}
+
+.apolo-footer-grid{
+    display:grid;
+    grid-template-columns:1fr 1.12fr 1fr;
+    gap:18px;
+    align-items:stretch;
+}
+
+.apolo-footer-card,
+.apolo-footer-bottom-panel{
+    border-radius:22px;
+    border:1px solid var(--apolo-footer-card-border);
+    background:var(--apolo-footer-card-bg);
+    box-shadow:var(--apolo-footer-card-shadow);
+    position:relative;
+    overflow:hidden;
+}
+
+/* Efeito de hover das caixas restaurado */
+.apolo-footer-card::before,
+.apolo-footer-bottom-panel::before{
+    content:"";
+    position:absolute;
+    top:-45%;
+    left:-70%;
+    width:52%;
+    height:190%;
+    transform:rotate(18deg);
+    background:linear-gradient(90deg, transparent, rgba(255,255,255,.070), transparent);
+    opacity:0;
+    transition:left .55s ease, opacity .25s ease;
+    pointer-events:none;
+}
+
+.apolo-footer-card:hover::before,
+.apolo-footer-bottom-panel:hover::before{
+    left:125%;
+    opacity:1;
+}
+
+.apolo-footer-card:hover,
+.apolo-footer-bottom-panel:hover{
+    transform:translateY(-2px)!important;
+    border-color:rgba(255,184,0,.28)!important;
+    box-shadow:
+        0 18px 38px rgba(0,0,0,.15),
+        inset 0 1px 0 rgba(255,255,255,.05)!important;
+}
+
+body:not(.dark) .apolo-footer-card:hover,
+body:not(.dark) .apolo-footer-bottom-panel:hover{
+    border-color:rgba(255,184,0,.34)!important;
+    box-shadow:
+        0 18px 38px rgba(17,24,39,.07),
+        inset 0 1px 0 rgba(255,255,255,.86)!important;
+}
+
+.apolo-footer-card{
+    min-height:142px;
+    padding:28px 24px 24px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    text-align:center;
+    transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+
+.apolo-footer-title{
+    margin:0;
+    color:var(--primary, #FFB800);
+    font-size:16px;
+    line-height:1.12;
+    font-weight:900;
+    letter-spacing:-.015em;
+    text-align:center;
+}
+
+.apolo-footer-text{
+    margin:0;
+    max-width:390px;
+    color:rgba(255,255,255,.68);
+    font-size:12px;
+    line-height:1.46;
+    font-weight:600;
+    text-align:center;
+}
+
+body:not(.dark) .apolo-footer-text{
+    color:rgba(32,32,32,.68);
+}
+
+.apolo-footer-kicker{
+    margin:0 0 1px;
+    color:rgba(255,255,255,.46);
+    font-size:9.5px;
+    line-height:1;
+    font-weight:900;
+    text-transform:uppercase;
+    letter-spacing:.09em;
+    text-align:center;
+}
+
+body:not(.dark) .apolo-footer-kicker{
+    color:rgba(32,32,32,.48);
+}
+
+.apolo-footer-cnpj{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+    margin:3px 0 0;
+    padding:6px 11px;
+    border-radius:999px;
+    border:1px solid rgba(255,255,255,.08);
+    background:rgba(255,255,255,.025);
+    color:rgba(255,255,255,.58);
+    font-size:10.8px;
+    line-height:1.2;
+    font-weight:700;
+    text-align:center;
+}
+
+body:not(.dark) .apolo-footer-cnpj{
+    color:rgba(32,32,32,.58);
+    border-color:rgba(17,24,39,.10);
+    background:rgba(255,255,255,.58);
+}
+
+.apolo-footer-cnpj svg{
+    width:12px;
+    height:12px;
+    min-width:12px;
+    display:block;
+    stroke:currentColor;
+}
+
+.apolo-footer-instagram{
+    position:relative;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+    font-size:17px;
+    line-height:1.12;
+    font-weight:950;
+    letter-spacing:-.018em;
+    text-decoration:none;
+    background:linear-gradient(90deg, #FFB800 0%, #FFE08A 24%, #FFFFFF 42%, #FFB800 62%, #D89200 82%, #FFB800 100%);
+    background-size:260% 100%;
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    color:transparent;
+    animation:apoloFooterGradientMove 4.2s ease-in-out infinite;
+    filter:drop-shadow(0 0 12px rgba(255,184,0,.12));
+}
+
+.apolo-footer-instagram::after{
+    content:"↗";
+    font-size:11px;
+    line-height:1;
+    font-weight:950;
+    opacity:.88;
+    background:linear-gradient(90deg, #FFB800, #FFFFFF, #FFB800);
+    background-size:220% 100%;
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    color:transparent;
+    animation:apoloFooterGradientMove 4.2s ease-in-out infinite;
+    transform:translateY(-1px);
+}
+
+.apolo-footer-bottom-panel{
+    margin:18px 0 0;
+    padding:18px 20px 16px;
+    transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+
+.apolo-footer-badges{
+    position:relative;
+    z-index:2;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:9px;
+    margin:0 auto;
+}
+
+.apolo-footer-badge{
+    min-height:30px;
+    padding:0 12px;
+    border-radius:999px;
+    border:1px solid rgba(255,184,0,.30);
+    background:rgba(255,184,0,.08);
+    color:var(--primary, #FFB800);
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:7px;
+    font-size:9.8px;
+    line-height:1;
+    font-weight:900;
+    text-transform:uppercase;
+    letter-spacing:.025em;
+}
+
+body:not(.dark) .apolo-footer-badge{
+    background:rgba(255,184,0,.11);
+    border-color:rgba(255,184,0,.38);
+    color:#c28700;
+}
+
+.apolo-footer-badge svg{
+    width:13px;
+    height:13px;
+    min-width:13px;
+    display:block;
+    stroke:currentColor;
+}
+
+.apolo-footer-line{
+    position:relative;
+    z-index:2;
+    width:min(100%, 820px);
+    height:1px;
+    margin:16px auto 0;
+    background:linear-gradient(90deg, transparent, rgba(255,255,255,.12), transparent);
+}
+
+body:not(.dark) .apolo-footer-line{
+    background:linear-gradient(90deg, transparent, rgba(17,24,39,.12), transparent);
+}
+
+.apolo-footer-signature,
+.apolo-footer-bottom-copy{
+    position:relative;
+    z-index:2;
+    margin:12px 0 0;
+    text-align:center;
+    color:rgba(255,255,255,.34);
+    font-size:9.8px;
+    line-height:1.35;
+    font-weight:600;
+    letter-spacing:.03em;
+}
+
+.apolo-footer-bottom-copy{
+    margin-top:10px;
+    color:rgba(255,255,255,.42);
+}
+
+body:not(.dark) .apolo-footer-signature,
+body:not(.dark) .apolo-footer-bottom-copy{
+    color:rgba(17,24,39,.38);
+}
+
+body:not(.dark) .apolo-footer-bottom-copy{
+    color:rgba(17,24,39,.46);
+}
+
+@keyframes apoloFooterGradientMove{
+    0%{ background-position:0% 50%; }
+    50%{ background-position:100% 50%; }
+    100%{ background-position:0% 50%; }
+}
+
+@media(max-width:950px){
+    .apolo-admin-footer{
+        padding-top:46px;
+    }
+
+    .apolo-footer-grid{
+        grid-template-columns:1fr;
+        gap:14px;
+    }
+
+    .apolo-footer-card{
+        min-height:auto;
+        padding:22px 18px;
+    }
+}
+
+@media(max-width:560px){
+    .apolo-admin-footer{
+        margin-top:42px;
+        padding:40px 16px 40px;
+    }
+
+    .apolo-footer-instagram{
+        font-size:16px;
+    }
+
+    .apolo-footer-badge{
+        width:100%;
+        max-width:270px;
+    }
+}
+</style>
+
+<footer class="apolo-admin-footer">
+    <div class="apolo-footer-shell">
+        <div class="apolo-footer-grid">
+            <section class="apolo-footer-card">
+                <h3 class="apolo-footer-title">JF Bebidas</h3>
+                <p class="apolo-footer-cnpj">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M7 9h10"></path><path d="M7 13h6"></path><path d="M16 17h1"></path></svg>
+                    CNPJ: 66.948.798/0001-06
+                </p>
+            </section>
+
+            <section class="apolo-footer-card">
+                <h3 class="apolo-footer-title">Painel Administrativo</h3>
+                <p class="apolo-footer-text">Controle de estoque, vendas, equipe e operação de caixa.</p>
+            </section>
+
+            <section class="apolo-footer-card">
+                <span class="apolo-footer-kicker">Desenvolvimento</span>
+                <h3 class="apolo-footer-title">
+                    <a href="https://www.instagram.com/sf_apolo/" target="_blank" rel="noopener noreferrer" class="apolo-footer-instagram">Apolo Ferro</a>
+                </h3>
+                <p class="apolo-footer-text">Interface, estrutura e experiência do sistema.</p>
+            </section>
+        </div>
+
+        <div class="apolo-footer-bottom-panel">
+            <div class="apolo-footer-badges">
+                <span class="apolo-footer-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5l-8-3z"></path><path d="m9 12 2 2 4-5"></path></svg>
+                    Ambiente seguro
+                </span>
+                <span class="apolo-footer-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"></path><path d="M7 15l4-4 3 3 5-6"></path></svg>
+                    Gestão inteligente
+                </span>
+                <span class="apolo-footer-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+                    Controle em tempo real
+                </span>
+            </div>
+
+            <div class="apolo-footer-line"></div>
+            <p class="apolo-footer-bottom-copy">© 2026 • Todos os direitos reservados</p>
+            <p class="apolo-footer-signature">JF Bebidas • Painel Administrativo • Desenvolvimento Apolo Ferro</p>
+        </div>
+    </div>
+</footer>
+
+<script src="<?php echo rtrim((string)BASE_URL, '/'); ?>/assets/js/jf-admin-correcao-sem-duplicacoes.js?v=<?php echo @filemtime(APP_PATH . '/assets/js/jf-admin-correcao-sem-duplicacoes.js') ?: time(); ?>"></script>
+
+<?php /* JF refino Caixa/PDV + bordas tema claro */ ?>
+<link rel="stylesheet" href="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/css/jf-caixa-refino-leve-global.css?v=<?php echo @filemtime(APP_PATH . "/assets/css/jf-caixa-refino-leve-global.css") ?: time(); ?>">
+<script src="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/js/jf-caixa-refino-leve-global.js?v=<?php echo @filemtime(APP_PATH . "/assets/js/jf-caixa-refino-leve-global.js") ?: time(); ?>"></script>
+
+
+<?php /* JF sessão robusta + Histórico/MEI final */ ?>
+<script src="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/js/jf-sessao-final.js?v=<?php echo @filemtime(APP_PATH . "/assets/js/jf-sessao-final.js") ?: time(); ?>"></script>
+<script src="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/js/jf-historico-mei-final.js?v=<?php echo @filemtime(APP_PATH . "/assets/js/jf-historico-mei-final.js") ?: time(); ?>"></script>
+
+
+<!-- JF_SESSAO_FUNCIONAL_START -->
+<?php if (class_exists("Auth") && method_exists("Auth", "logado") && Auth::logado()): ?>
+<script>
+window.JF_SESSION = {
+    expiraEm: <?php echo method_exists("Auth", "timestampExpiracao") ? (int)Auth::timestampExpiracao() : 0; ?>,
+    restante: <?php echo method_exists("Auth", "segundosRestantes") ? (int)Auth::segundosRestantes() : 0; ?>,
+    logoutUrl: "<?php echo htmlspecialchars(function_exists("linkRota") ? linkRota("auth", "logout", ["motivo" => "sessao_expirada"]) : (rtrim((string)BASE_URL, "/") . "/index.php?url=auth/logout&motivo=sessao_expirada"), ENT_QUOTES, "UTF-8"); ?>",
+    avisarEm: 300
+};
+</script>
+<script src="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/js/jf-sessao.js?v=<?php echo @filemtime(APP_PATH . "/assets/js/jf-sessao.js") ?: time(); ?>"></script>
+<?php endif; ?>
+<!-- JF_SESSAO_FUNCIONAL_END -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- APOLO_MANTER_SESSAO_JS_START -->
+<script id="apolo-manter-sessao-fix">
+(function(){
+    if (window.__apoloManterSessaoFix) return;
+    window.__apoloManterSessaoFix = true;
+
+    function normalizarTexto(s) {
+        return String(s || '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/\s+/g, ' ')
+            .trim();
+    }
+
+    function isBotaoManterSessao(elemento) {
+        if (!elemento || !elemento.closest) return false;
+
+        var botao = elemento.closest('button, a, [role="button"], input[type="button"], input[type="submit"]');
+        if (!botao) return false;
+
+        var texto = normalizarTexto(botao.textContent || botao.value || botao.getAttribute('aria-label') || '');
+
+        return (
+            texto.indexOf('manter sessao') >= 0 ||
+            texto.indexOf('renovar sessao') >= 0 ||
+            texto.indexOf('continuar sessao') >= 0
+        );
+    }
+
+    function urlRenovarSessao() {
+        var url = new URL(window.location.href);
+        url.searchParams.set('_apolo_renovar_sessao', '1');
+        url.searchParams.set('_apolo_ts', String(Date.now()));
+        return url.toString();
+    }
+
+    function renovarSessaoAgora(evento) {
+        if (evento) {
+            evento.preventDefault();
+            evento.stopPropagation();
+
+            if (typeof evento.stopImmediatePropagation === 'function') {
+                evento.stopImmediatePropagation();
+            }
+        }
+
+        window.location.href = urlRenovarSessao();
+    }
+
+    document.addEventListener('click', function(evento){
+        if (isBotaoManterSessao(evento.target)) {
+            renovarSessaoAgora(evento);
+        }
+    }, true);
+
+    document.addEventListener('keydown', function(evento){
+        if ((evento.key === 'Enter' || evento.key === ' ') && isBotaoManterSessao(evento.target)) {
+            renovarSessaoAgora(evento);
+        }
+    }, true);
+
+    window.apoloRenovarSessaoAgora = renovarSessaoAgora;
+})();
+</script>
+<!-- APOLO_MANTER_SESSAO_JS_END -->
+
+
+
+
+
+<!-- APOLO_NOTIFICACOES_UI_START -->
+<style id="apolo-notificacoes-ui-style">
+.apolo-notif-wrap{
+    position:fixed;
+    right:22px;
+    top:22px;
+    z-index:999999;
+    display:grid;
+    gap:12px;
+    width:min(390px, calc(100vw - 32px));
+    pointer-events:none;
+}
+.apolo-notif-card{
+    pointer-events:auto;
+    border-radius:24px;
+    border:1px solid rgba(255,255,255,.10);
+    background:
+        radial-gradient(circle at top left, rgba(34,197,94,.16), transparent 36%),
+        linear-gradient(180deg, rgba(24,24,24,.98), rgba(12,12,12,.97));
+    box-shadow:0 30px 90px rgba(0,0,0,.42);
+    color:#fff;
+    padding:18px 18px;
+    display:grid;
+    grid-template-columns:54px minmax(0,1fr);
+    gap:14px;
+    align-items:center;
+    transform:translateX(18px);
+    opacity:0;
+    animation:apoloNotifIn .34s ease forwards;
+    overflow:hidden;
+    position:relative;
+}
+.apolo-notif-card::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+    background:linear-gradient(135deg, rgba(255,255,255,.05), transparent 42%);
+}
+.apolo-notif-icon{
+    position:relative;
+    z-index:1;
+    width:54px;
+    height:54px;
+    border-radius:999px;
+    display:grid;
+    place-items:center;
+    background:linear-gradient(180deg, #28d76b, #16a34a);
+    box-shadow:0 14px 32px rgba(34,197,94,.30), inset 0 1px 0 rgba(255,255,255,.22);
+}
+.apolo-notif-icon svg{
+    width:27px;
+    height:27px;
+    fill:none;
+    stroke:#fff;
+    stroke-width:2.7;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+}
+.apolo-notif-body{
+    position:relative;
+    z-index:1;
+    min-width:0;
+}
+.apolo-notif-title{
+    margin:0 0 4px;
+    font-family:'Inter', system-ui, sans-serif;
+    font-size:15px;
+    line-height:1.15;
+    font-weight:950;
+    letter-spacing:-.015em;
+}
+.apolo-notif-message{
+    margin:0;
+    color:rgba(255,255,255,.78);
+    font-family:'Inter', system-ui, sans-serif;
+    font-size:12px;
+    line-height:1.42;
+    font-weight:650;
+}
+.apolo-notif-card.apolo-notif-login_failed,
+.apolo-notif-card.apolo-notif-estoque_zero,
+.apolo-notif-card.apolo-notif-produto_sem_preco{
+    background:
+        radial-gradient(circle at top left, rgba(239,68,68,.17), transparent 36%),
+        linear-gradient(180deg, rgba(24,24,24,.98), rgba(12,12,12,.97));
+}
+.apolo-notif-card.apolo-notif-login_failed .apolo-notif-icon,
+.apolo-notif-card.apolo-notif-estoque_zero .apolo-notif-icon,
+.apolo-notif-card.apolo-notif-produto_sem_preco .apolo-notif-icon{
+    background:linear-gradient(180deg, #f87171, #dc2626);
+    box-shadow:0 14px 32px rgba(239,68,68,.28), inset 0 1px 0 rgba(255,255,255,.22);
+}
+.apolo-notif-card.apolo-notif-produto .apolo-notif-icon,
+.apolo-notif-card.apolo-notif-categoria .apolo-notif-icon,
+.apolo-notif-card.apolo-notif-estoque_baixo .apolo-notif-icon,
+.apolo-notif-card.apolo-notif-meta_vendas .apolo-notif-icon,
+.apolo-notif-card.apolo-notif-desconto .apolo-notif-icon{
+    background:linear-gradient(180deg, #ffca2c, #e0a000);
+    box-shadow:0 14px 32px rgba(255,184,0,.26), inset 0 1px 0 rgba(255,255,255,.22);
+}
+.apolo-notif-card.apolo-notif-usuario_online .apolo-notif-icon,
+.apolo-notif-card.apolo-notif-usuario_offline .apolo-notif-icon,
+.apolo-notif-card.apolo-notif-resumo_dia .apolo-notif-icon{
+    background:linear-gradient(180deg, #60a5fa, #2563eb);
+    box-shadow:0 14px 32px rgba(37,99,235,.25), inset 0 1px 0 rgba(255,255,255,.22);
+}
+.apolo-notif-close{
+    position:absolute;
+    top:8px;
+    right:10px;
+    z-index:2;
+    border:0;
+    background:transparent;
+    color:rgba(255,255,255,.58);
+    font-size:18px;
+    line-height:1;
+    cursor:pointer;
+}
+@keyframes apoloNotifIn{
+    to{transform:translateX(0);opacity:1;}
+}
+@keyframes apoloNotifOut{
+    to{transform:translateX(18px);opacity:0;}
+}
+@media(max-width:600px){
+    .apolo-notif-wrap{
+        right:16px;
+        left:16px;
+        width:auto;
+    }
+}
+</style>
+
+<script id="apolo-notificacoes-ui-script">
+(function(){
+    if (window.__apoloNotificacoesPainel) return;
+    window.__apoloNotificacoesPainel = true;
+
+    var pollingAtivo = false;
+
+    function svg(type){
+        if (type === 'login_failed' || type === 'estoque_zero' || type === 'produto_sem_preco') {
+            return '<svg viewBox="0 0 24 24"><path d="M12 9v4"></path><path d="M12 17h.01"></path><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path></svg>';
+        }
+
+        if (type === 'produto' || type === 'categoria' || type === 'estoque_baixo' || type === 'meta_vendas' || type === 'desconto') {
+            return '<svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg>';
+        }
+
+        if (type === 'usuario_online' || type === 'usuario_offline') {
+            return '<svg viewBox="0 0 24 24"><path d="M20 21a8 8 0 0 0-16 0"></path><circle cx="12" cy="7" r="4"></circle></svg>';
+        }
+
+        if (type === 'resumo_dia') {
+            return '<svg viewBox="0 0 24 24"><path d="M3 3v18h18"></path><path d="M7 15l4-4 3 3 5-6"></path></svg>';
+        }
+
+        return '<svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg>';
+    }
+
+    function wrap(){
+        var el = document.getElementById('apoloNotifWrap');
+        if (el) return el;
+
+        el = document.createElement('div');
+        el.id = 'apoloNotifWrap';
+        el.className = 'apolo-notif-wrap';
+        document.body.appendChild(el);
+        return el;
+    }
+
+    function mostrar(n){
+        if (!n || !n.title) return;
+
+        var card = document.createElement('div');
+        var type = String(n.type || 'info');
+
+        card.className = 'apolo-notif-card apolo-notif-' + type;
+        card.innerHTML =
+            '<button type="button" class="apolo-notif-close" aria-label="Fechar">×</button>' +
+            '<div class="apolo-notif-icon">' + svg(type) + '</div>' +
+            '<div class="apolo-notif-body">' +
+                '<h3 class="apolo-notif-title"></h3>' +
+                '<p class="apolo-notif-message"></p>' +
+            '</div>';
+
+        card.querySelector('.apolo-notif-title').textContent = n.title || '';
+        card.querySelector('.apolo-notif-message').textContent = n.message || '';
+
+        card.querySelector('.apolo-notif-close').addEventListener('click', function(){
+            remover(card);
+        });
+
+        wrap().prepend(card);
+
+        setTimeout(function(){
+            remover(card);
+        }, type === 'login_failed' ? 8000 : 5600);
+    }
+
+    function remover(card){
+        if (!card || card.dataset.saindo === '1') return;
+        card.dataset.saindo = '1';
+        card.style.animation = 'apoloNotifOut .24s ease forwards';
+        setTimeout(function(){
+            if (card.parentNode) card.parentNode.removeChild(card);
+        }, 260);
+    }
+
+    function endpointUrl(){
+        var url = new URL(window.location.href);
+        url.searchParams.set('apolo_notificacoes', '1');
+        url.searchParams.set('_', String(Date.now()));
+        return url.toString();
+    }
+
+    function poll(){
+        if (pollingAtivo) return;
+        pollingAtivo = true;
+
+        fetch(endpointUrl(), {
+            method:'GET',
+            credentials:'same-origin',
+            cache:'no-store',
+            headers:{'Accept':'application/json'}
+        })
+        .then(function(r){ return r.json(); })
+        .then(function(data){
+            if (!data || !data.ok || !Array.isArray(data.notifications)) return;
+            data.notifications.forEach(mostrar);
+        })
+        .catch(function(){})
+        .finally(function(){
+            pollingAtivo = false;
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', function(){
+        poll();
+        setInterval(poll, 7000);
+    });
+})();
+</script>
+<!-- APOLO_NOTIFICACOES_UI_END -->
+
+
+
+
+
+
+
+
+<!-- APOLO_HEADERS_ESTOQUE_V7_START -->
+<style id="apolo-headers-estoque-v7-style">
+.apolo-estoque-model-hero{
+    width:100%!important;
+    min-height:126px!important;
+    margin:0 0 22px!important;
+    padding:24px 26px!important;
+    border-radius:22px!important;
+    border:1px solid rgba(255,255,255,.09)!important;
+    background:var(--cd, #171717)!important;
+    color:var(--tx, #f4f4f5)!important;
+    box-shadow:0 14px 34px rgba(0,0,0,.16)!important;
+    display:flex!important;
+    align-items:center!important;
+    gap:18px!important;
+    overflow:hidden!important;
+    font-family:'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif!important;
+}
+body:not(.dark) .apolo-estoque-model-hero{
+    border-color:rgba(17,24,39,.10)!important;
+    background:#ffffff!important;
+    color:#202020!important;
+    box-shadow:0 12px 28px rgba(17,24,39,.055)!important;
+}
+.apolo-estoque-model-icon{
+    width:58px!important;
+    height:58px!important;
+    min-width:58px!important;
+    border-radius:18px!important;
+    display:inline-flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    color:var(--primary, #ffb800)!important;
+    background:rgba(255,184,0,.085)!important;
+    border:1px solid rgba(255,184,0,.30)!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.045)!important;
+}
+body:not(.dark) .apolo-estoque-model-icon{
+    background:rgba(255,184,0,.10)!important;
+    border-color:rgba(255,184,0,.36)!important;
+    color:#c28700!important;
+}
+.apolo-estoque-model-icon svg{
+    width:28px!important;
+    height:28px!important;
+    display:block!important;
+    stroke:currentColor!important;
+}
+.apolo-estoque-model-content{
+    min-width:0!important;
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:flex-start!important;
+    justify-content:center!important;
+    gap:6px!important;
+}
+.apolo-estoque-model-content h1{
+    margin:0!important;
+    padding:0!important;
+    color:var(--tx, #f4f4f5)!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:26px!important;
+    line-height:1.06!important;
+    font-weight:950!important;
+    letter-spacing:-.035em!important;
+}
+body:not(.dark) .apolo-estoque-model-content h1{
+    color:#202020!important;
+}
+.apolo-estoque-model-content p{
+    margin:0!important;
+    max-width:760px!important;
+    color:var(--tx-soft, rgba(255,255,255,.68))!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:13px!important;
+    line-height:1.42!important;
+    font-weight:650!important;
+}
+body:not(.dark) .apolo-estoque-model-content p{
+    color:rgba(32,32,32,.66)!important;
+}
+.apolo-estoque-model-content span{
+    min-height:25px!important;
+    padding:0 11px!important;
+    border-radius:999px!important;
+    border:1px solid rgba(255,184,0,.28)!important;
+    background:rgba(255,184,0,.08)!important;
+    color:var(--primary, #ffb800)!important;
+    display:inline-flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:10px!important;
+    line-height:1!important;
+    font-weight:900!important;
+    text-transform:uppercase!important;
+    letter-spacing:.045em!important;
+}
+body:not(.dark) .apolo-estoque-model-content span{
+    background:rgba(255,184,0,.10)!important;
+    color:#b98200!important;
+}
+.apolo-header-antigo-oculto{
+    display:none!important;
+}
+@media(max-width:720px){
+    .apolo-estoque-model-hero{
+        min-height:auto!important;
+        padding:20px 18px!important;
+        border-radius:18px!important;
+        align-items:flex-start!important;
+        gap:14px!important;
+    }
+    .apolo-estoque-model-icon{
+        width:48px!important;
+        height:48px!important;
+        min-width:48px!important;
+        border-radius:16px!important;
+    }
+    .apolo-estoque-model-icon svg{
+        width:24px!important;
+        height:24px!important;
+    }
+    .apolo-estoque-model-content h1{
+        font-size:22px!important;
+    }
+    .apolo-estoque-model-content p{
+        font-size:12px!important;
+    }
+}
+</style>
+
+<script id="apolo-headers-estoque-v7-script">
+(function(){
+    if (window.__apoloHeadersEstoqueV7) return;
+    window.__apoloHeadersEstoqueV7 = true;
+
+    var pages = {
+        historico: {
+            title: 'Histórico',
+            description: 'Consulta de vendas, relatórios, movimentações e registros operacionais.',
+            label: 'Painel administrativo',
+            icon: 'history'
+        },
+        categorias: {
+            title: 'Categorias',
+            description: 'Gestão de grupos, classificações e organização dos produtos.',
+            label: 'Painel administrativo',
+            icon: 'category'
+        },
+        equipe: {
+            title: 'Equipe',
+            description: 'Gestão de usuários, níveis de acesso e membros cadastrados.',
+            label: 'Painel administrativo',
+            icon: 'team'
+        },
+        logs: {
+            title: 'Logs',
+            description: 'Acompanhamento de acessos, ações do sistema e eventos administrativos.',
+            label: 'Painel administrativo',
+            icon: 'logs'
+        },
+        conta: {
+            title: 'Minha Conta',
+            description: 'Dados do usuário conectado, sessão atual e informações de acesso.',
+            label: 'Painel administrativo',
+            icon: 'account'
+        }
+    };
+
+    function normalize(s){
+        return String(s || '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/\s+/g, ' ')
+            .trim();
+    }
+
+    function route(){
+        var params = new URLSearchParams(window.location.search);
+        return normalize(params.get('url') || window.location.pathname || '');
+    }
+
+    function detectPage(){
+        var r = route();
+
+        if (r.indexOf('categoria') >= 0 || r.indexOf('categorias') >= 0) return 'categorias';
+        if (r.indexOf('log') >= 0 || r.indexOf('logs') >= 0 || r.indexOf('auditoria') >= 0) return 'logs';
+        if (r.indexOf('minhaconta') >= 0 || r.indexOf('minha-conta') >= 0 || r.indexOf('minha_conta') >= 0 || r.indexOf('conta') >= 0) return 'conta';
+        if (r.indexOf('usuario') >= 0 || r.indexOf('usuarios') >= 0 || r.indexOf('equipe') >= 0) return 'equipe';
+        if (r.indexOf('compra') >= 0 || r.indexOf('historico') >= 0 || r.indexOf('histórico') >= 0) return 'historico';
+
+        /*
+         * Rotas que NÃO devem receber header dinâmico:
+         * estoque, caixa/pdv, venda/pdv, dashboard etc.
+         */
+        return null;
+    }
+
+    function svg(name){
+        var icons = {
+            history: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"></path><path d="M3 3v6h6"></path><path d="M12 7v5l3 2"></path></svg>',
+            category: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h7v7H4z"></path><path d="M13 4h7v7h-7z"></path><path d="M4 13h7v7H4z"></path><path d="M13 13h7v7h-7z"></path></svg>',
+            team: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>',
+            logs: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"></path><path d="M8 8h8"></path><path d="M8 12h8"></path><path d="M8 16h5"></path></svg>',
+            account: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 0 0-16 0"></path><circle cx="12" cy="7" r="4"></circle></svg>'
+        };
+        return icons[name] || icons.history;
+    }
+
+    function makeHero(config, key){
+        var section = document.createElement('section');
+        section.className = 'apolo-estoque-model-hero apolo-estoque-model-' + key;
+        section.setAttribute('data-apolo-header-v7', '1');
+
+        section.innerHTML =
+            '<div class="apolo-estoque-model-icon" aria-hidden="true">' + svg(config.icon) + '</div>' +
+            '<div class="apolo-estoque-model-content">' +
+                '<h1></h1>' +
+                '<p></p>' +
+                '<span></span>' +
+            '</div>';
+
+        section.querySelector('h1').textContent = config.title;
+        section.querySelector('p').textContent = config.description;
+        section.querySelector('span').textContent = config.label;
+
+        return section;
+    }
+
+    function contentRoot(){
+        var selectors = ['.ct', 'main', '.container', '.content', '.page-content', '.wrap'];
+
+        for (var i = 0; i < selectors.length; i++) {
+            var el = document.querySelector(selectors[i]);
+            if (el) return el;
+        }
+
+        return document.body;
+    }
+
+    function isOldHeader(el){
+        if (!el || el.nodeType !== 1) return false;
+        if (el.hasAttribute('data-apolo-header-v7')) return false;
+
+        var tag = el.tagName.toLowerCase();
+        var cls = normalize(el.className || '');
+        var txt = normalize(el.textContent || '');
+
+        if (cls.indexOf('apolo-estoque-model-hero') >= 0) return true;
+        if (cls.indexOf('apolo-page-hero') >= 0) return true;
+        if (cls.indexOf('apolo-header-substituido') >= 0) return true;
+        if (txt.indexOf('logs de autenticacao') >= 0) return true;
+        if (txt.indexOf('consulta restaurada e isolada') >= 0) return true;
+
+        if (tag === 'h1' || tag === 'h2') return true;
+        if (/(hero|header|cabecalho|page-title|hist-hero|conta-hero|jf-page-header|topo|title)/.test(cls)) return true;
+        if ((tag === 'section' || tag === 'div') && el.querySelector('h1,h2') && txt.length < 650) return true;
+
+        return false;
+    }
+
+    function removeAllApoloHeaders(root){
+        root.querySelectorAll('.apolo-estoque-model-hero, .apolo-page-hero, .apolo-header-substituido, [data-apolo-header-v3], [data-apolo-header-v4], [data-apolo-header-v5], [data-apolo-header-v6], [data-apolo-header-v7]').forEach(function(el){
+            el.remove();
+        });
+    }
+
+    function removeOldInitialHeaders(root){
+        var checks = 0;
+
+        while (root.firstElementChild && checks < 14) {
+            var first = root.firstElementChild;
+
+            if (first.matches('script, style')) break;
+
+            if (isOldHeader(first)) {
+                first.remove();
+                checks++;
+                continue;
+            }
+
+            break;
+        }
+
+        /*
+         * Limpeza específica do bloco de logs se ficou em outro ponto.
+         */
+        root.querySelectorAll('section, div, header').forEach(function(el){
+            var txt = normalize(el.textContent || '');
+            if ((txt.indexOf('logs de autenticacao') >= 0 || txt.indexOf('consulta restaurada e isolada') >= 0) && txt.length < 900) {
+                el.remove();
+            }
+        });
+    }
+
+    function apply(){
+        var root = contentRoot();
+        if (!root) return;
+
+        var key = detectPage();
+
+        /*
+         * Primeiro sempre remove headers Apolo antigos de qualquer página.
+         * Isso limpa "Minha Conta" em Estoque/Caixa.
+         */
+        removeAllApoloHeaders(root);
+
+        /*
+         * Se não é uma das páginas mapeadas, para aqui.
+         * Isso impede header em Estoque, Caixa/PDV etc.
+         */
+        if (!key || !pages[key]) return;
+
+        removeOldInitialHeaders(root);
+
+        var hero = makeHero(pages[key], key);
+
+        var firstUseful = null;
+        var children = Array.prototype.slice.call(root.children || []);
+
+        for (var i = 0; i < children.length; i++) {
+            if (children[i].matches && children[i].matches('script, style, footer')) continue;
+            firstUseful = children[i];
+            break;
+        }
+
+        if (firstUseful) {
+            root.insertBefore(hero, firstUseful);
+        } else {
+            root.prepend(hero);
+        }
+    }
+
+    document.addEventListener('DOMContentLoaded', apply);
+    setTimeout(apply, 100);
+    setTimeout(apply, 500);
+})();
+</script>
+<!-- APOLO_HEADERS_ESTOQUE_V7_END -->
+
+
+<!-- APOLO_LIMPAR_ABA_ANTIGA_LOGS_START -->
+<script id="apolo-limpar-aba-antiga-logs-script">
+(function(){
+    if (window.__apoloLimparAbaAntigaLogs) return;
+    window.__apoloLimparAbaAntigaLogs = true;
+
+    function normalize(s){
+        return String(s || '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/\s+/g, ' ')
+            .trim();
+    }
+
+    function isLogsRoute(){
+        var params = new URLSearchParams(window.location.search);
+        var r = normalize(params.get('url') || window.location.pathname || '');
+        return r.indexOf('log') >= 0 || r.indexOf('logs') >= 0 || r.indexOf('auditoria') >= 0;
+    }
+
+    function removeElementSafe(el){
+        if (!el || !el.parentNode) return;
+        el.parentNode.removeChild(el);
+    }
+
+    function closestRemovable(el){
+        if (!el) return null;
+
+        var selectors = [
+            'section',
+            'header',
+            '.card',
+            '.box',
+            '.panel',
+            '.aba',
+            '.tab',
+            '.tabs',
+            '.page-title',
+            '.hero',
+            '.header',
+            '.jf-page-header',
+            'li',
+            'button',
+            'a'
+        ];
+
+        for (var i = 0; i < selectors.length; i++) {
+            var found = el.closest && el.closest(selectors[i]);
+            if (found && found !== document.body) {
+                var txt = normalize(found.textContent || '');
+                if (txt.length < 1800) return found;
+            }
+        }
+
+        return el;
+    }
+
+    function limparPorTexto(){
+        var needles = [
+            'logs de autenticacao',
+            'consulta restaurada e isolada',
+            'evitar interferencia dos ajustes visuais do painel'
+        ];
+
+        var all = Array.prototype.slice.call(document.querySelectorAll('h1,h2,h3,h4,p,small,span,a,button,li,div,section,header'));
+
+        all.forEach(function(el){
+            var txt = normalize(el.textContent || '');
+            if (!txt) return;
+
+            for (var i = 0; i < needles.length; i++) {
+                if (txt.indexOf(needles[i]) >= 0) {
+                    removeElementSafe(closestRemovable(el));
+                    return;
+                }
+            }
+        });
+    }
+
+    function limparBlocosVaziosDepoisDoHeader(){
+        var root = document.querySelector('.ct') || document.querySelector('main') || document.querySelector('.container') || document.body;
+        var hero = root.querySelector('[data-apolo-header-v7="1"], [data-apolo-header-v6="1"], .apolo-estoque-model-logs');
+
+        if (!hero) return;
+
+        var sib = hero.nextElementSibling;
+        var count = 0;
+
+        while (sib && count < 8) {
+            var next = sib.nextElementSibling;
+            var txt = normalize(sib.textContent || '');
+            var hasUseful = !!sib.querySelector('table, form, input, select, textarea, canvas, iframe');
+
+            /*
+             * Remove blocos residuais muito pequenos/vazios logo depois do novo header.
+             */
+            if (!hasUseful && txt.length <= 3 && !sib.matches('script,style')) {
+                removeElementSafe(sib);
+            }
+
+            /*
+             * Remove bloco antigo específico de autenticação se ficou sem texto mas com classe suspeita.
+             */
+            var cls = normalize(sib.className || '');
+            if (!hasUseful && /(auth|autenticacao|login|restaurada|isolada|legacy|old)/.test(cls) && txt.length < 120) {
+                removeElementSafe(sib);
+            }
+
+            sib = next;
+            count++;
+        }
+    }
+
+    function aplicar(){
+        if (!isLogsRoute()) return;
+        limparPorTexto();
+        limparBlocosVaziosDepoisDoHeader();
+    }
+
+    document.addEventListener('DOMContentLoaded', aplicar);
+    setTimeout(aplicar, 100);
+    setTimeout(aplicar, 400);
+    setTimeout(aplicar, 1000);
+})();
+</script>
+<!-- APOLO_LIMPAR_ABA_ANTIGA_LOGS_END -->
+
+
+<!-- APOLO_REMOVER_BLOCO_AUDITORIA_LOGS_START -->
+<script id="apolo-remover-bloco-auditoria-logs-script">
+(function(){
+    if (window.__apoloRemoverBlocoAuditoriaLogs) return;
+    window.__apoloRemoverBlocoAuditoriaLogs = true;
+
+    function normalize(s){
+        return String(s || '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/\s+/g, ' ')
+            .trim();
+    }
+
+    function isLogsRoute(){
+        var params = new URLSearchParams(window.location.search);
+        var r = normalize(params.get('url') || window.location.pathname || '');
+        return r.indexOf('log') >= 0 || r.indexOf('logs') >= 0 || r.indexOf('auditoria') >= 0;
+    }
+
+    function removeSafe(el){
+        if (el && el.parentNode) el.parentNode.removeChild(el);
+    }
+
+    function shouldRemoveContainer(el){
+        if (!el || el === document.body) return false;
+        var txt = normalize(el.textContent || '');
+        if (txt.indexOf('auditoria') === -1) return false;
+        if (el.querySelector('table, tbody, thead, tr, form, input, select, textarea')) return false;
+        return txt.length < 1200;
+    }
+
+    function closestRemovable(el){
+        if (!el) return null;
+        var selectors = [
+            '.card', '.box', '.panel', '.tab', '.tabs', '.aba', '.toolbar', '.actions', '.filtros',
+            'section', 'header', 'div', 'li', 'button', 'a'
+        ];
+
+        for (var i = 0; i < selectors.length; i++) {
+            var found = el.closest && el.closest(selectors[i]);
+            if (shouldRemoveContainer(found)) return found;
+        }
+        return shouldRemoveContainer(el) ? el : null;
+    }
+
+    function removeByText(){
+        var nodes = Array.prototype.slice.call(document.querySelectorAll('button,a,span,div,section,header,li'));
+        nodes.forEach(function(el){
+            var txt = normalize(el.textContent || '');
+            if (!txt) return;
+            if (txt === 'auditoria' || txt.indexOf('auditoria') >= 0) {
+                var target = closestRemovable(el);
+                if (target) removeSafe(target);
+            }
+        });
+    }
+
+    function removeResidualNearHeader(){
+        var root = document.querySelector('.ct') || document.querySelector('main') || document.querySelector('.container') || document.body;
+        var hero = root.querySelector('[data-apolo-header-v7="1"], [data-apolo-header-v6="1"], .apolo-estoque-model-logs');
+        if (!hero) return;
+
+        var sib = hero.nextElementSibling;
+        var count = 0;
+        while (sib && count < 8) {
+            var next = sib.nextElementSibling;
+            var txt = normalize(sib.textContent || '');
+            if (txt.indexOf('auditoria') >= 0 && !sib.querySelector('table,tbody,thead,tr,form,input,select,textarea')) {
+                removeSafe(sib);
+            }
+            sib = next;
+            count++;
+        }
+    }
+
+    function apply(){
+        if (!isLogsRoute()) return;
+        removeByText();
+        removeResidualNearHeader();
+    }
+
+    document.addEventListener('DOMContentLoaded', apply);
+    setTimeout(apply, 100);
+    setTimeout(apply, 500);
+    setTimeout(apply, 1200);
+})();
+</script>
+<!-- APOLO_REMOVER_BLOCO_AUDITORIA_LOGS_END -->
+
+
+<!-- APOLO_LOGS_TABELA_MELHORADA_START -->
+<style id="apolo-logs-tabela-melhorada-style">
+/* =========================================================
+   APOLO - Logs: tabela melhorada com ícones e filtros rápidos
+   Apenas visual/cliente. Não altera consulta nem banco.
+   ========================================================= */
+
+.apolo-logs-tools{
+    width:100%;
+    margin:0 0 12px!important;
+    padding:12px 14px!important;
+    border-radius:18px!important;
+    border:1px solid rgba(255,255,255,.09)!important;
+    background:
+        linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,.014)),
+        var(--cd, #171717)!important;
+    box-shadow:0 12px 28px rgba(0,0,0,.14)!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    gap:12px!important;
+    flex-wrap:wrap!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+}
+
+body:not(.dark) .apolo-logs-tools{
+    border-color:rgba(17,24,39,.10)!important;
+    background:#fff!important;
+    box-shadow:0 10px 24px rgba(17,24,39,.05)!important;
+}
+
+.apolo-logs-tools-title{
+    display:flex!important;
+    align-items:center!important;
+    gap:8px!important;
+    color:var(--tx, #f4f4f5)!important;
+    font-size:11px!important;
+    font-weight:950!important;
+    text-transform:uppercase!important;
+    letter-spacing:.055em!important;
+}
+
+body:not(.dark) .apolo-logs-tools-title{
+    color:#202020!important;
+}
+
+.apolo-logs-tools-title svg{
+    width:15px!important;
+    height:15px!important;
+    color:var(--primary, #ffb800)!important;
+    stroke:currentColor!important;
+}
+
+.apolo-logs-filter-list{
+    display:flex!important;
+    align-items:center!important;
+    justify-content:flex-end!important;
+    gap:8px!important;
+    flex-wrap:wrap!important;
+}
+
+.apolo-logs-filter{
+    min-height:32px!important;
+    padding:0 12px!important;
+    border-radius:999px!important;
+    border:1px solid rgba(255,184,0,.24)!important;
+    background:rgba(255,184,0,.06)!important;
+    color:var(--primary, #ffb800)!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:10px!important;
+    font-weight:900!important;
+    text-transform:uppercase!important;
+    letter-spacing:.035em!important;
+    cursor:pointer!important;
+    transition:background .16s ease, border-color .16s ease, transform .16s ease!important;
+}
+
+.apolo-logs-filter:hover,
+.apolo-logs-filter.apolo-active{
+    transform:translateY(-1px)!important;
+    background:rgba(255,184,0,.13)!important;
+    border-color:rgba(255,184,0,.50)!important;
+}
+
+.apolo-logs-table-enhanced{
+    border-collapse:separate!important;
+    border-spacing:0!important;
+    width:100%!important;
+    overflow:hidden!important;
+}
+
+.apolo-logs-table-enhanced th{
+    vertical-align:middle!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:10px!important;
+    line-height:1.15!important;
+    font-weight:950!important;
+    letter-spacing:.045em!important;
+    text-transform:uppercase!important;
+}
+
+.apolo-log-th-wrap{
+    display:inline-flex!important;
+    align-items:center!important;
+    gap:7px!important;
+    white-space:nowrap!important;
+}
+
+.apolo-log-th-icon{
+    width:25px!important;
+    height:25px!important;
+    min-width:25px!important;
+    border-radius:9px!important;
+    display:inline-flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    color:var(--primary, #ffb800)!important;
+    background:rgba(255,184,0,.08)!important;
+    border:1px solid rgba(255,184,0,.26)!important;
+}
+
+.apolo-log-th-icon svg{
+    width:14px!important;
+    height:14px!important;
+    display:block!important;
+    stroke:currentColor!important;
+}
+
+.apolo-logs-table-enhanced td{
+    vertical-align:top!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:12px!important;
+    line-height:1.35!important;
+}
+
+.apolo-log-action-badge{
+    display:inline-flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    min-height:24px!important;
+    padding:0 9px!important;
+    border-radius:999px!important;
+    border:1px solid rgba(255,255,255,.10)!important;
+    background:rgba(255,255,255,.035)!important;
+    color:#f4f4f5!important;
+    font-size:9.5px!important;
+    font-weight:950!important;
+    text-transform:uppercase!important;
+    letter-spacing:.035em!important;
+    white-space:nowrap!important;
+}
+
+.apolo-log-action-badge.apolo-ok{
+    border-color:rgba(34,197,94,.35)!important;
+    background:rgba(34,197,94,.10)!important;
+    color:#4ade80!important;
+}
+
+.apolo-log-action-badge.apolo-warn{
+    border-color:rgba(255,184,0,.35)!important;
+    background:rgba(255,184,0,.10)!important;
+    color:var(--primary, #ffb800)!important;
+}
+
+.apolo-log-action-badge.apolo-danger{
+    border-color:rgba(239,68,68,.38)!important;
+    background:rgba(239,68,68,.10)!important;
+    color:#f87171!important;
+}
+
+.apolo-log-ip{
+    display:inline-flex!important;
+    align-items:center!important;
+    gap:6px!important;
+    cursor:pointer!important;
+    color:#fff!important;
+    font-weight:800!important;
+    border-bottom:1px dashed rgba(255,184,0,.35)!important;
+}
+
+body:not(.dark) .apolo-log-ip{
+    color:#202020!important;
+}
+
+.apolo-log-ip::after{
+    content:"copiar";
+    display:inline-flex;
+    align-items:center;
+    min-height:18px;
+    padding:0 6px;
+    border-radius:999px;
+    border:1px solid rgba(255,184,0,.22);
+    color:var(--primary, #ffb800);
+    font-size:8.5px;
+    font-weight:900;
+    text-transform:uppercase;
+    letter-spacing:.03em;
+    opacity:.72;
+}
+
+.apolo-log-browser{
+    display:block!important;
+    max-width:300px!important;
+    overflow:hidden!important;
+    text-overflow:ellipsis!important;
+    white-space:nowrap!important;
+    color:var(--tx-soft, rgba(255,255,255,.68))!important;
+}
+
+.apolo-log-details{
+    display:block!important;
+    max-width:390px!important;
+    color:#fff!important;
+    font-weight:650!important;
+}
+
+body:not(.dark) .apolo-log-details{
+    color:#202020!important;
+}
+
+tr.apolo-log-row-hidden{
+    display:none!important;
+}
+
+.apolo-copy-toast{
+    position:fixed!important;
+    right:22px!important;
+    bottom:22px!important;
+    z-index:999999!important;
+    padding:12px 14px!important;
+    border-radius:14px!important;
+    border:1px solid rgba(34,197,94,.35)!important;
+    background:rgba(13,23,17,.96)!important;
+    color:#dcfce7!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:12px!important;
+    font-weight:800!important;
+    box-shadow:0 18px 44px rgba(0,0,0,.34)!important;
+    opacity:0!important;
+    transform:translateY(8px)!important;
+    transition:opacity .18s ease, transform .18s ease!important;
+}
+
+.apolo-copy-toast.show{
+    opacity:1!important;
+    transform:translateY(0)!important;
+}
+
+@media(max-width:900px){
+    .apolo-logs-tools{
+        align-items:flex-start!important;
+        flex-direction:column!important;
+    }
+
+    .apolo-logs-filter-list{
+        justify-content:flex-start!important;
+    }
+
+    .apolo-log-browser,
+    .apolo-log-details{
+        max-width:220px!important;
+    }
+}
+</style>
+
+<script id="apolo-logs-tabela-melhorada-script">
+(function(){
+    if (window.__apoloLogsTabelaMelhorada) return;
+    window.__apoloLogsTabelaMelhorada = true;
+
+    function normalize(s){
+        return String(s || '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/\s+/g, ' ')
+            .trim();
+    }
+
+    function isLogsRoute(){
+        var params = new URLSearchParams(window.location.search);
+        var r = normalize(params.get('url') || window.location.pathname || '');
+        return r.indexOf('log') >= 0 || r.indexOf('logs') >= 0 || r.indexOf('auditoria') >= 0;
+    }
+
+    function icon(name){
+        var icons = {
+            data: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"></rect><path d="M16 2v4"></path><path d="M8 2v4"></path><path d="M3 10h18"></path></svg>',
+            ip: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="14" rx="2"></rect><path d="M8 9h8"></path><path d="M8 13h5"></path><path d="M9 19v3"></path><path d="M15 19v3"></path></svg>',
+            user: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 0 0-16 0"></path><circle cx="12" cy="7" r="4"></circle></svg>',
+            action: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M5 21h14"></path></svg>',
+            details: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"></path><path d="M8 8h8"></path><path d="M8 12h8"></path><path d="M8 16h5"></path></svg>',
+            browser: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 0 20"></path><path d="M12 2a15.3 15.3 0 0 0 0 20"></path></svg>',
+            tools: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7"></path><path d="M4 10V3"></path><path d="M12 21v-9"></path><path d="M12 8V3"></path><path d="M20 21v-5"></path><path d="M20 12V3"></path><path d="M1 14h6"></path><path d="M9 8h6"></path><path d="M17 16h6"></path></svg>'
+        };
+        return icons[name] || icons.details;
+    }
+
+    function headerType(text){
+        var t = normalize(text);
+        if (t.indexOf('data') >= 0 || t.indexOf('hora') >= 0) return 'data';
+        if (t === 'ip' || t.indexOf(' ip') >= 0) return 'ip';
+        if (t.indexOf('usuario') >= 0 || t.indexOf('usuário') >= 0) return 'user';
+        if (t.indexOf('acao') >= 0 || t.indexOf('ação') >= 0) return 'action';
+        if (t.indexOf('detalhe') >= 0) return 'details';
+        if (t.indexOf('navegador') >= 0 || t.indexOf('browser') >= 0) return 'browser';
+        return null;
+    }
+
+    function findLogsTable(){
+        var tables = Array.prototype.slice.call(document.querySelectorAll('table'));
+        for (var i = 0; i < tables.length; i++) {
+            var thText = normalize(Array.prototype.slice.call(tables[i].querySelectorAll('th')).map(function(th){ return th.textContent; }).join(' '));
+            if (
+                thText.indexOf('data') >= 0 &&
+                thText.indexOf('ip') >= 0 &&
+                thText.indexOf('usuario') >= 0 &&
+                thText.indexOf('acao') >= 0
+            ) {
+                return tables[i];
+            }
+        }
+        return null;
+    }
+
+    function enhanceHeaders(table){
+        var ths = Array.prototype.slice.call(table.querySelectorAll('th'));
+        ths.forEach(function(th){
+            if (th.dataset.apoloIconed === '1') return;
+
+            var type = headerType(th.textContent);
+            if (!type) return;
+
+            var label = th.textContent.trim();
+            th.innerHTML =
+                '<span class="apolo-log-th-wrap">' +
+                    '<span class="apolo-log-th-icon" aria-hidden="true">' + icon(type) + '</span>' +
+                    '<span>' + label + '</span>' +
+                '</span>';
+
+            th.dataset.apoloIconed = '1';
+            th.dataset.apoloType = type;
+        });
+    }
+
+    function actionClass(text){
+        var t = normalize(text);
+        if (t.indexOf('falha') >= 0 || t.indexOf('bloqueio') >= 0 || t.indexOf('erro') >= 0 || t.indexOf('negado') >= 0) return 'apolo-danger';
+        if (t.indexOf('saida') >= 0 || t.indexOf('saiu') >= 0 || t.indexOf('expir') >= 0 || t.indexOf('logout') >= 0) return 'apolo-warn';
+        if (t.indexOf('sucesso') >= 0 || t.indexOf('acessou') >= 0 || t.indexOf('login') >= 0 || t.indexOf('visualizou') >= 0) return 'apolo-ok';
+        return '';
+    }
+
+    function enhanceRows(table){
+        var headers = Array.prototype.slice.call(table.querySelectorAll('th')).map(function(th){ return th.dataset.apoloType || headerType(th.textContent) || ''; });
+        var rows = Array.prototype.slice.call(table.querySelectorAll('tbody tr'));
+
+        rows.forEach(function(tr){
+            if (tr.dataset.apoloEnhanced === '1') return;
+
+            var cells = Array.prototype.slice.call(tr.children);
+            cells.forEach(function(td, index){
+                var type = headers[index] || '';
+
+                if (type === 'ip') {
+                    var ip = td.textContent.trim();
+                    if (ip && !td.querySelector('.apolo-log-ip')) {
+                        td.innerHTML = '<span class="apolo-log-ip" title="Clique para copiar o IP">' + ip + '</span>';
+                    }
+                }
+
+                if (type === 'action') {
+                    var action = td.textContent.trim();
+                    if (action && !td.querySelector('.apolo-log-action-badge')) {
+                        td.innerHTML = '<span class="apolo-log-action-badge ' + actionClass(action) + '">' + action + '</span>';
+                    }
+                }
+
+                if (type === 'details') {
+                    td.classList.add('apolo-log-details');
+                }
+
+                if (type === 'browser') {
+                    var browser = td.textContent.trim();
+                    td.title = browser;
+                    td.innerHTML = '<span class="apolo-log-browser">' + browser + '</span>';
+                }
+            });
+
+            tr.dataset.apoloEnhanced = '1';
+        });
+    }
+
+    function rowType(tr){
+        var t = normalize(tr.textContent || '');
+        if (t.indexOf('falha') >= 0 || t.indexOf('bloqueio') >= 0 || t.indexOf('erro') >= 0 || t.indexOf('negado') >= 0) return 'falhas';
+        if (t.indexOf('saida') >= 0 || t.indexOf('saiu') >= 0 || t.indexOf('expir') >= 0 || t.indexOf('logout') >= 0) return 'saidas';
+        if (t.indexOf('sucesso') >= 0 || t.indexOf('acessou') >= 0 || t.indexOf('visualizou') >= 0 || t.indexOf('login') >= 0) return 'sucessos';
+        return 'outros';
+    }
+
+    function createTools(table){
+        if (document.querySelector('.apolo-logs-tools')) return;
+
+        var tools = document.createElement('div');
+        tools.className = 'apolo-logs-tools';
+        tools.innerHTML =
+            '<div class="apolo-logs-tools-title">' + icon('tools') + '<span>Filtros rápidos dos logs</span></div>' +
+            '<div class="apolo-logs-filter-list">' +
+                '<button type="button" class="apolo-logs-filter apolo-active" data-filter="todos">Todos</button>' +
+                '<button type="button" class="apolo-logs-filter" data-filter="sucessos">Sucessos</button>' +
+                '<button type="button" class="apolo-logs-filter" data-filter="falhas">Falhas / Bloqueios</button>' +
+                '<button type="button" class="apolo-logs-filter" data-filter="saidas">Saídas / Expirações</button>' +
+            '</div>';
+
+        var container = table.closest('.table-wrap, .card, .box, .panel, section, div') || table.parentNode;
+        container.parentNode.insertBefore(tools, container);
+
+        tools.querySelectorAll('.apolo-logs-filter').forEach(function(btn){
+            btn.addEventListener('click', function(){
+                tools.querySelectorAll('.apolo-logs-filter').forEach(function(b){ b.classList.remove('apolo-active'); });
+                btn.classList.add('apolo-active');
+
+                var filter = btn.getAttribute('data-filter');
+                Array.prototype.slice.call(table.querySelectorAll('tbody tr')).forEach(function(row){
+                    var type = rowType(row);
+                    row.classList.toggle('apolo-log-row-hidden', filter !== 'todos' && type !== filter);
+                });
+            });
+        });
+    }
+
+    function toast(msg){
+        var el = document.querySelector('.apolo-copy-toast');
+        if (!el) {
+            el = document.createElement('div');
+            el.className = 'apolo-copy-toast';
+            document.body.appendChild(el);
+        }
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(el.__timer);
+        el.__timer = setTimeout(function(){ el.classList.remove('show'); }, 1600);
+    }
+
+    function bindCopyIp(){
+        document.addEventListener('click', function(ev){
+            var target = ev.target.closest && ev.target.closest('.apolo-log-ip');
+            if (!target) return;
+
+            var value = target.textContent.replace('copiar', '').trim();
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(value).then(function(){ toast('IP copiado: ' + value); });
+            } else {
+                toast('IP: ' + value);
+            }
+        });
+    }
+
+    function apply(){
+        if (!isLogsRoute()) return;
+
+        var table = findLogsTable();
+        if (!table) return;
+
+        table.classList.add('apolo-logs-table-enhanced');
+        enhanceHeaders(table);
+        enhanceRows(table);
+        createTools(table);
+        bindCopyIp();
+    }
+
+    document.addEventListener('DOMContentLoaded', apply);
+    setTimeout(apply, 150);
+    setTimeout(apply, 600);
+})();
+</script>
+<!-- APOLO_LOGS_TABELA_MELHORADA_END -->
+
+
+<!-- APOLO_HISTORICO_INSIGHTS_UI_START -->
+<style id="apolo-historico-insights-style">
+/* =========================================================
+   APOLO - Histórico Insights + tabela melhorada
+   Apenas visual/endpoint. Não altera tabela original nem banco.
+   ========================================================= */
+
+.apolo-hist-insights{
+    display:grid!important;
+    grid-template-columns:1fr 1fr!important;
+    gap:16px!important;
+    margin:0 0 18px!important;
+}
+
+.apolo-hist-rank-card{
+    border-radius:22px!important;
+    border:1px solid rgba(255,255,255,.09)!important;
+    background:
+        linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,.014)),
+        var(--cd, #171717)!important;
+    box-shadow:0 14px 34px rgba(0,0,0,.16)!important;
+    padding:18px!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+    overflow:hidden!important;
+}
+
+body:not(.dark) .apolo-hist-rank-card{
+    border-color:rgba(17,24,39,.10)!important;
+    background:#fff!important;
+    box-shadow:0 12px 28px rgba(17,24,39,.055)!important;
+}
+
+.apolo-hist-rank-head{
+    display:flex!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    gap:12px!important;
+    margin:0 0 14px!important;
+}
+
+.apolo-hist-rank-title{
+    display:flex!important;
+    align-items:center!important;
+    gap:10px!important;
+    color:var(--tx, #f4f4f5)!important;
+    font-size:13px!important;
+    font-weight:950!important;
+    text-transform:uppercase!important;
+    letter-spacing:.045em!important;
+}
+
+body:not(.dark) .apolo-hist-rank-title{
+    color:#202020!important;
+}
+
+.apolo-hist-rank-title span:first-child{
+    width:34px!important;
+    height:34px!important;
+    border-radius:12px!important;
+    display:inline-flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    color:var(--primary, #ffb800)!important;
+    background:rgba(255,184,0,.085)!important;
+    border:1px solid rgba(255,184,0,.30)!important;
+}
+
+.apolo-hist-rank-title svg{
+    width:17px!important;
+    height:17px!important;
+    stroke:currentColor!important;
+}
+
+.apolo-hist-rank-sub{
+    color:var(--tx-soft, rgba(255,255,255,.62))!important;
+    font-size:10px!important;
+    font-weight:800!important;
+    text-transform:uppercase!important;
+    letter-spacing:.05em!important;
+}
+
+.apolo-hist-rank-list{
+    display:grid!important;
+    gap:9px!important;
+}
+
+.apolo-hist-rank-item{
+    display:grid!important;
+    grid-template-columns:32px minmax(0,1fr) auto!important;
+    align-items:center!important;
+    gap:10px!important;
+    min-height:48px!important;
+    padding:9px 10px!important;
+    border-radius:15px!important;
+    border:1px solid rgba(255,255,255,.07)!important;
+    background:rgba(255,255,255,.025)!important;
+}
+
+body:not(.dark) .apolo-hist-rank-item{
+    border-color:rgba(17,24,39,.08)!important;
+    background:rgba(17,24,39,.025)!important;
+}
+
+.apolo-hist-rank-pos{
+    width:32px!important;
+    height:32px!important;
+    border-radius:11px!important;
+    display:inline-flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    background:rgba(255,184,0,.10)!important;
+    color:var(--primary, #ffb800)!important;
+    font-size:12px!important;
+    font-weight:950!important;
+}
+
+.apolo-hist-rank-name{
+    min-width:0!important;
+    color:var(--tx, #f4f4f5)!important;
+    font-size:12px!important;
+    font-weight:900!important;
+    white-space:nowrap!important;
+    overflow:hidden!important;
+    text-overflow:ellipsis!important;
+}
+
+body:not(.dark) .apolo-hist-rank-name{
+    color:#202020!important;
+}
+
+.apolo-hist-rank-meta{
+    margin-top:3px!important;
+    color:var(--tx-soft, rgba(255,255,255,.60))!important;
+    font-size:10.5px!important;
+    font-weight:650!important;
+}
+
+.apolo-hist-rank-value{
+    text-align:right!important;
+    color:var(--primary, #ffb800)!important;
+    font-size:12px!important;
+    font-weight:950!important;
+    white-space:nowrap!important;
+}
+
+.apolo-hist-empty{
+    color:var(--tx-soft, rgba(255,255,255,.62))!important;
+    font-size:12px!important;
+    font-weight:700!important;
+    padding:12px!important;
+    border-radius:14px!important;
+    background:rgba(255,255,255,.025)!important;
+}
+
+.apolo-hist-tools{
+    width:100%;
+    margin:0 0 12px!important;
+    padding:12px 14px!important;
+    border-radius:18px!important;
+    border:1px solid rgba(255,255,255,.09)!important;
+    background:
+        linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,.014)),
+        var(--cd, #171717)!important;
+    box-shadow:0 12px 28px rgba(0,0,0,.14)!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    gap:12px!important;
+    flex-wrap:wrap!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+}
+
+body:not(.dark) .apolo-hist-tools{
+    border-color:rgba(17,24,39,.10)!important;
+    background:#fff!important;
+    box-shadow:0 10px 24px rgba(17,24,39,.05)!important;
+}
+
+.apolo-hist-tools-title{
+    display:flex!important;
+    align-items:center!important;
+    gap:8px!important;
+    color:var(--tx, #f4f4f5)!important;
+    font-size:11px!important;
+    font-weight:950!important;
+    text-transform:uppercase!important;
+    letter-spacing:.055em!important;
+}
+
+.apolo-hist-tools-title svg{
+    width:15px!important;
+    height:15px!important;
+    color:var(--primary, #ffb800)!important;
+    stroke:currentColor!important;
+}
+
+.apolo-hist-filter-list{
+    display:flex!important;
+    align-items:center!important;
+    justify-content:flex-end!important;
+    gap:8px!important;
+    flex-wrap:wrap!important;
+}
+
+.apolo-hist-filter{
+    min-height:32px!important;
+    padding:0 12px!important;
+    border-radius:999px!important;
+    border:1px solid rgba(255,184,0,.24)!important;
+    background:rgba(255,184,0,.06)!important;
+    color:var(--primary, #ffb800)!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:10px!important;
+    font-weight:900!important;
+    text-transform:uppercase!important;
+    letter-spacing:.035em!important;
+    cursor:pointer!important;
+}
+
+.apolo-hist-filter:hover,
+.apolo-hist-filter.apolo-active{
+    background:rgba(255,184,0,.13)!important;
+    border-color:rgba(255,184,0,.50)!important;
+}
+
+.apolo-hist-table-enhanced th{
+    vertical-align:middle!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:10px!important;
+    line-height:1.15!important;
+    font-weight:950!important;
+    letter-spacing:.045em!important;
+    text-transform:uppercase!important;
+}
+
+.apolo-hist-th-wrap{
+    display:inline-flex!important;
+    align-items:center!important;
+    gap:7px!important;
+    white-space:nowrap!important;
+}
+
+.apolo-hist-th-icon{
+    width:25px!important;
+    height:25px!important;
+    min-width:25px!important;
+    border-radius:9px!important;
+    display:inline-flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    color:var(--primary, #ffb800)!important;
+    background:rgba(255,184,0,.08)!important;
+    border:1px solid rgba(255,184,0,.26)!important;
+}
+
+.apolo-hist-th-icon svg{
+    width:14px!important;
+    height:14px!important;
+    display:block!important;
+    stroke:currentColor!important;
+}
+
+.apolo-hist-table-enhanced td{
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:12px!important;
+    line-height:1.35!important;
+}
+
+.apolo-hist-row-hidden{
+    display:none!important;
+}
+
+@media(max-width:900px){
+    .apolo-hist-insights{
+        grid-template-columns:1fr!important;
+    }
+
+    .apolo-hist-tools{
+        align-items:flex-start!important;
+        flex-direction:column!important;
+    }
+
+    .apolo-hist-filter-list{
+        justify-content:flex-start!important;
+    }
+}
+</style>
+
+<script id="apolo-historico-insights-script">
+(function(){
+    if (window.__apoloHistoricoInsights) return;
+    window.__apoloHistoricoInsights = true;
+
+    var currentFilter = 'todos';
+
+    function normalize(s){
+        return String(s || '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/\s+/g, ' ')
+            .trim();
+    }
+
+    function isHistoricoRoute(){
+        var params = new URLSearchParams(window.location.search);
+        var r = normalize(params.get('url') || window.location.pathname || '');
+        return r.indexOf('compra') >= 0 || r.indexOf('historico') >= 0 || r.indexOf('histórico') >= 0;
+    }
+
+    function icon(name){
+        var icons = {
+            trophy: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8"></path><path d="M12 17v4"></path><path d="M7 4h10v4a5 5 0 0 1-10 0V4z"></path><path d="M5 5H3v2a4 4 0 0 0 4 4"></path><path d="M19 5h2v2a4 4 0 0 1-4 4"></path></svg>',
+            box: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8l9 5 9-5z"></path><path d="M3 8v8l9 5 9-5V8"></path><path d="M12 13v8"></path></svg>',
+            calendar: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"></rect><path d="M16 2v4"></path><path d="M8 2v4"></path><path d="M3 10h18"></path></svg>',
+            money: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22"></path><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>',
+            user: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 0 0-16 0"></path><circle cx="12" cy="7" r="4"></circle></svg>',
+            details: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"></path><path d="M8 8h8"></path><path d="M8 12h8"></path><path d="M8 16h5"></path></svg>',
+            tools: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7"></path><path d="M4 10V3"></path><path d="M12 21v-9"></path><path d="M12 8V3"></path><path d="M20 21v-5"></path><path d="M20 12V3"></path><path d="M1 14h6"></path><path d="M9 8h6"></path><path d="M17 16h6"></path></svg>'
+        };
+        return icons[name] || icons.details;
+    }
+
+    function endpointUrl(){
+        var url = new URL(window.location.href);
+        url.searchParams.set('apolo_historico_insights', '1');
+        url.searchParams.set('_', String(Date.now()));
+        return url.toString();
+    }
+
+    function renderList(items, type){
+        if (!items || !items.length) {
+            return '<div class="apolo-hist-empty">Sem dados suficientes para montar este ranking.</div>';
+        }
+
+        return '<div class="apolo-hist-rank-list">' + items.map(function(item, index){
+            var meta = type === 'vendedores'
+                ? (item.qtd + ' venda(s)')
+                : (item.qtd + ' unidade(s)');
+
+            return '<div class="apolo-hist-rank-item">' +
+                '<div class="apolo-hist-rank-pos">' + (index + 1) + '</div>' +
+                '<div>' +
+                    '<div class="apolo-hist-rank-name" title="' + escapeHtml(item.nome || '') + '">' + escapeHtml(item.nome || '-') + '</div>' +
+                    '<div class="apolo-hist-rank-meta">' + escapeHtml(meta) + '</div>' +
+                '</div>' +
+                '<div class="apolo-hist-rank-value">' + escapeHtml(item.total || '') + '</div>' +
+            '</div>';
+        }).join('') + '</div>';
+    }
+
+    function escapeHtml(s){
+        return String(s || '').replace(/[&<>"']/g, function(m){
+            return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'})[m];
+        });
+    }
+
+    function findMainContainer(){
+        return document.querySelector('.ct') || document.querySelector('main') || document.querySelector('.container') || document.querySelector('.content') || document.body;
+    }
+
+    function findHistoricoTable(){
+        var tables = Array.prototype.slice.call(document.querySelectorAll('table'));
+        for (var i = 0; i < tables.length; i++) {
+            var text = normalize(Array.prototype.slice.call(tables[i].querySelectorAll('th')).map(function(th){return th.textContent;}).join(' '));
+            if (
+                text.indexOf('data') >= 0 ||
+                text.indexOf('produto') >= 0 ||
+                text.indexOf('valor') >= 0 ||
+                text.indexOf('venda') >= 0 ||
+                text.indexOf('cliente') >= 0
+            ) {
+                return tables[i];
+            }
+        }
+        return tables[0] || null;
+    }
+
+    function insertInsights(data){
+        if (document.querySelector('.apolo-hist-insights')) return;
+
+        var root = findMainContainer();
+        var table = findHistoricoTable();
+
+        var wrap = document.createElement('section');
+        wrap.className = 'apolo-hist-insights';
+        wrap.innerHTML =
+            '<div class="apolo-hist-rank-card">' +
+                '<div class="apolo-hist-rank-head">' +
+                    '<div class="apolo-hist-rank-title"><span>' + icon('trophy') + '</span><strong>Top 5 vendedores</strong></div>' +
+                    '<span class="apolo-hist-rank-sub">Ranking</span>' +
+                '</div>' +
+                renderList(data.top_vendedores || [], 'vendedores') +
+            '</div>' +
+            '<div class="apolo-hist-rank-card">' +
+                '<div class="apolo-hist-rank-head">' +
+                    '<div class="apolo-hist-rank-title"><span>' + icon('box') + '</span><strong>Top 5 produtos</strong></div>' +
+                    '<span class="apolo-hist-rank-sub">Mais vendidos</span>' +
+                '</div>' +
+                renderList(data.top_produtos || [], 'produtos') +
+            '</div>';
+
+        if (table) {
+            var container = table.closest('.table-wrap, .card, .box, .panel, section, div') || table;
+            container.parentNode.insertBefore(wrap, container);
+        } else {
+            root.appendChild(wrap);
+        }
+    }
+
+    function headerType(text){
+        var t = normalize(text);
+        if (t.indexOf('data') >= 0 || t.indexOf('hora') >= 0 || t.indexOf('periodo') >= 0) return 'calendar';
+        if (t.indexOf('valor') >= 0 || t.indexOf('receita') >= 0 || t.indexOf('total') >= 0 || t.indexOf('preco') >= 0) return 'money';
+        if (t.indexOf('usuario') >= 0 || t.indexOf('vendedor') >= 0 || t.indexOf('cliente') >= 0 || t.indexOf('operador') >= 0) return 'user';
+        if (t.indexOf('produto') >= 0 || t.indexOf('item') >= 0) return 'box';
+        if (t.indexOf('detalhe') >= 0 || t.indexOf('observacao') >= 0 || t.indexOf('ação') >= 0 || t.indexOf('acao') >= 0) return 'details';
+        return 'details';
+    }
+
+    function enhanceTable(){
+        var table = findHistoricoTable();
+        if (!table) return;
+
+        table.classList.add('apolo-hist-table-enhanced');
+
+        Array.prototype.slice.call(table.querySelectorAll('th')).forEach(function(th){
+            if (th.dataset.apoloIconed === '1') return;
+
+            var label = th.textContent.trim();
+            var type = headerType(label);
+
+            th.innerHTML =
+                '<span class="apolo-hist-th-wrap">' +
+                    '<span class="apolo-hist-th-icon" aria-hidden="true">' + icon(type) + '</span>' +
+                    '<span>' + escapeHtml(label) + '</span>' +
+                '</span>';
+
+            th.dataset.apoloIconed = '1';
+        });
+
+        createTools(table);
+    }
+
+    function rowType(row){
+        var t = normalize(row.textContent || '');
+        if (t.indexOf('cancel') >= 0 || t.indexOf('estorno') >= 0) return 'canceladas';
+        if (t.indexOf('pix') >= 0) return 'pix';
+        if (t.indexOf('dinheiro') >= 0) return 'dinheiro';
+        if (t.indexOf('credito') >= 0 || t.indexOf('crédito') >= 0 || t.indexOf('debito') >= 0 || t.indexOf('débito') >= 0 || t.indexOf('cartao') >= 0 || t.indexOf('cartão') >= 0) return 'cartao';
+        return 'outras';
+    }
+
+    function createTools(table){
+        if (document.querySelector('.apolo-hist-tools')) return;
+
+        var tools = document.createElement('div');
+        tools.className = 'apolo-hist-tools';
+        tools.innerHTML =
+            '<div class="apolo-hist-tools-title">' + icon('tools') + '<span>Filtros rápidos do histórico</span></div>' +
+            '<div class="apolo-hist-filter-list">' +
+                '<button type="button" class="apolo-hist-filter apolo-active" data-filter="todos">Todos</button>' +
+                '<button type="button" class="apolo-hist-filter" data-filter="pix">PIX</button>' +
+                '<button type="button" class="apolo-hist-filter" data-filter="dinheiro">Dinheiro</button>' +
+                '<button type="button" class="apolo-hist-filter" data-filter="cartao">Cartão</button>' +
+                '<button type="button" class="apolo-hist-filter" data-filter="canceladas">Canceladas</button>' +
+            '</div>';
+
+        var container = table.closest('.table-wrap, .card, .box, .panel, section, div') || table.parentNode;
+        container.parentNode.insertBefore(tools, container);
+
+        tools.querySelectorAll('.apolo-hist-filter').forEach(function(btn){
+            btn.addEventListener('click', function(){
+                tools.querySelectorAll('.apolo-hist-filter').forEach(function(b){ b.classList.remove('apolo-active'); });
+                btn.classList.add('apolo-active');
+
+                var filter = btn.getAttribute('data-filter');
+                Array.prototype.slice.call(table.querySelectorAll('tbody tr')).forEach(function(row){
+                    var type = rowType(row);
+                    row.classList.toggle('apolo-hist-row-hidden', filter !== 'todos' && type !== filter);
+                });
+            });
+        });
+    }
+
+    function loadInsights(){
+        fetch(endpointUrl(), {
+            method:'GET',
+            credentials:'same-origin',
+            cache:'no-store',
+            headers:{'Accept':'application/json'}
+        })
+        .then(function(r){ return r.json(); })
+        .then(function(data){
+            if (!data || !data.ok) {
+                insertInsights({top_vendedores:[], top_produtos:[]});
+                return;
+            }
+            insertInsights(data);
+        })
+        .catch(function(){
+            insertInsights({top_vendedores:[], top_produtos:[]});
+        });
+    }
+
+    function apply(){
+        if (!isHistoricoRoute()) return;
+        enhanceTable();
+        loadInsights();
+    }
+
+    document.addEventListener('DOMContentLoaded', apply);
+    setTimeout(apply, 150);
+    setTimeout(apply, 700);
+})();
+</script>
+<!-- APOLO_HISTORICO_INSIGHTS_UI_END -->
+
+
+<!-- APOLO_CORRIGIR_FILTROS_HISTORICO_START -->
+<style id="apolo-corrigir-filtros-historico-style">
+/* =========================================================
+   APOLO - Correção dos filtros do Histórico
+   ========================================================= */
+
+.apolo-hist-row-hidden,
+tr.apolo-hist-row-hidden{
+    display:none!important;
+}
+
+.apolo-hist-tools.apolo-filtros-corrigidos{
+    width:100%;
+    margin:0 0 12px!important;
+    padding:12px 14px!important;
+    border-radius:18px!important;
+    border:1px solid rgba(255,255,255,.09)!important;
+    background:
+        linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,.014)),
+        var(--cd, #171717)!important;
+    box-shadow:0 12px 28px rgba(0,0,0,.14)!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    gap:12px!important;
+    flex-wrap:wrap!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+}
+
+body:not(.dark) .apolo-hist-tools.apolo-filtros-corrigidos{
+    border-color:rgba(17,24,39,.10)!important;
+    background:#fff!important;
+    box-shadow:0 10px 24px rgba(17,24,39,.05)!important;
+}
+
+.apolo-hist-tools-title{
+    display:flex!important;
+    align-items:center!important;
+    gap:8px!important;
+    color:var(--tx, #f4f4f5)!important;
+    font-size:11px!important;
+    font-weight:950!important;
+    text-transform:uppercase!important;
+    letter-spacing:.055em!important;
+}
+
+body:not(.dark) .apolo-hist-tools-title{
+    color:#202020!important;
+}
+
+.apolo-hist-tools-title svg{
+    width:15px!important;
+    height:15px!important;
+    color:var(--primary, #ffb800)!important;
+    stroke:currentColor!important;
+}
+
+.apolo-hist-filter-list{
+    display:flex!important;
+    align-items:center!important;
+    justify-content:flex-end!important;
+    gap:8px!important;
+    flex-wrap:wrap!important;
+}
+
+.apolo-hist-filter{
+    min-height:32px!important;
+    padding:0 12px!important;
+    border-radius:999px!important;
+    border:1px solid rgba(255,184,0,.24)!important;
+    background:rgba(255,184,0,.06)!important;
+    color:var(--primary, #ffb800)!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:10px!important;
+    font-weight:900!important;
+    text-transform:uppercase!important;
+    letter-spacing:.035em!important;
+    cursor:pointer!important;
+    transition:background .16s ease, border-color .16s ease, transform .16s ease!important;
+}
+
+.apolo-hist-filter:hover,
+.apolo-hist-filter.apolo-active{
+    transform:translateY(-1px)!important;
+    background:rgba(255,184,0,.13)!important;
+    border-color:rgba(255,184,0,.50)!important;
+}
+
+.apolo-hist-filter small{
+    margin-left:4px!important;
+    opacity:.72!important;
+    font-size:9px!important;
+    font-weight:950!important;
+}
+
+@media(max-width:900px){
+    .apolo-hist-tools.apolo-filtros-corrigidos{
+        align-items:flex-start!important;
+        flex-direction:column!important;
+    }
+
+    .apolo-hist-filter-list{
+        justify-content:flex-start!important;
+    }
+}
+</style>
+
+<script id="apolo-corrigir-filtros-historico-script">
+(function(){
+    if (window.__apoloCorrigirFiltrosHistorico) return;
+    window.__apoloCorrigirFiltrosHistorico = true;
+
+    var filtroAtual = 'todos';
+    var observerStarted = false;
+
+    function normalize(s){
+        return String(s || '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/\s+/g, ' ')
+            .trim();
+    }
+
+    function isHistoricoRoute(){
+        var params = new URLSearchParams(window.location.search);
+        var r = normalize(params.get('url') || window.location.pathname || '');
+
+        return r.indexOf('compra') >= 0 || r.indexOf('historico') >= 0 || r.indexOf('histórico') >= 0;
+    }
+
+    function iconTools(){
+        return '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7"></path><path d="M4 10V3"></path><path d="M12 21v-9"></path><path d="M12 8V3"></path><path d="M20 21v-5"></path><path d="M20 12V3"></path><path d="M1 14h6"></path><path d="M9 8h6"></path><path d="M17 16h6"></path></svg>';
+    }
+
+    function findSalesTable(){
+        var tables = Array.prototype.slice.call(document.querySelectorAll('table'));
+        var best = null;
+        var bestScore = -1;
+
+        tables.forEach(function(table){
+            var headers = Array.prototype.slice.call(table.querySelectorAll('th')).map(function(th){
+                return normalize(th.textContent);
+            });
+
+            var all = headers.join(' ');
+            var score = 0;
+
+            if (all.indexOf('venda') >= 0) score += 4;
+            if (all.indexOf('data') >= 0 || all.indexOf('hora') >= 0) score += 3;
+            if (all.indexOf('valor') >= 0 || all.indexOf('total') >= 0 || all.indexOf('receita') >= 0) score += 3;
+            if (all.indexOf('pagamento') >= 0 || all.indexOf('forma') >= 0 || all.indexOf('metodo') >= 0) score += 5;
+            if (all.indexOf('cliente') >= 0 || all.indexOf('usuario') >= 0 || all.indexOf('vendedor') >= 0) score += 2;
+
+            var rowText = normalize(table.textContent);
+            if (rowText.indexOf('pix') >= 0) score += 2;
+            if (rowText.indexOf('dinheiro') >= 0) score += 2;
+            if (rowText.indexOf('cartao') >= 0 || rowText.indexOf('credito') >= 0 || rowText.indexOf('debito') >= 0) score += 2;
+
+            if (table.querySelectorAll('tbody tr').length > 0) score += 2;
+
+            if (score > bestScore) {
+                bestScore = score;
+                best = table;
+            }
+        });
+
+        return best;
+    }
+
+    function headerMap(table){
+        var headers = Array.prototype.slice.call(table.querySelectorAll('th')).map(function(th){
+            return normalize(th.textContent);
+        });
+
+        var map = {
+            pagamento: -1,
+            status: -1,
+            detalhes: -1,
+            valor: -1
+        };
+
+        headers.forEach(function(h, i){
+            if (map.pagamento === -1 && (h.indexOf('pagamento') >= 0 || h.indexOf('forma') >= 0 || h.indexOf('metodo') >= 0 || h.indexOf('tipo') >= 0)) map.pagamento = i;
+            if (map.status === -1 && (h.indexOf('status') >= 0 || h.indexOf('situacao') >= 0 || h.indexOf('estado') >= 0)) map.status = i;
+            if (map.detalhes === -1 && (h.indexOf('detalhe') >= 0 || h.indexOf('observacao') >= 0 || h.indexOf('descricao') >= 0)) map.detalhes = i;
+            if (map.valor === -1 && (h.indexOf('valor') >= 0 || h.indexOf('total') >= 0 || h.indexOf('receita') >= 0)) map.valor = i;
+        });
+
+        return map;
+    }
+
+    function cellText(row, index){
+        if (index < 0) return '';
+        var cells = row.children || [];
+        return cells[index] ? normalize(cells[index].textContent) : '';
+    }
+
+    function classifyRow(row, map){
+        var full = normalize(row.textContent || '');
+        var pagamento = cellText(row, map.pagamento);
+        var status = cellText(row, map.status);
+        var detalhes = cellText(row, map.detalhes);
+
+        var source = [pagamento, status, detalhes, full].join(' ');
+
+        /*
+         * Canceladas precisa vir primeiro.
+         */
+        if (
+            /\bcancelad/.test(source) ||
+            /\bcancelou\b/.test(source) ||
+            /\bestorno\b/.test(source) ||
+            /\bestornad/.test(source) ||
+            /\banulad/.test(source) ||
+            /\bdevolu/.test(source) ||
+            /\bexclui/.test(source)
+        ) {
+            return 'canceladas';
+        }
+
+        /*
+         * Pagamentos.
+         */
+        if (/\bpix\b/.test(source) || source.indexOf('qr code') >= 0 || source.indexOf('qrcode') >= 0) {
+            return 'pix';
+        }
+
+        if (
+            source.indexOf('dinheiro') >= 0 ||
+            source.indexOf('especie') >= 0 ||
+            source.indexOf('espécie') >= 0 ||
+            source.indexOf('cash') >= 0
+        ) {
+            return 'dinheiro';
+        }
+
+        if (
+            source.indexOf('cartao') >= 0 ||
+            source.indexOf('cartão') >= 0 ||
+            source.indexOf('credito') >= 0 ||
+            source.indexOf('crédito') >= 0 ||
+            source.indexOf('debito') >= 0 ||
+            source.indexOf('débito') >= 0 ||
+            source.indexOf('visa') >= 0 ||
+            source.indexOf('master') >= 0 ||
+            source.indexOf('elo') >= 0 ||
+            source.indexOf('maquininha') >= 0 ||
+            source.indexOf('tef') >= 0
+        ) {
+            return 'cartao';
+        }
+
+        return 'outras';
+    }
+
+    function rows(table){
+        var bodyRows = Array.prototype.slice.call(table.querySelectorAll('tbody tr'));
+        if (bodyRows.length) return bodyRows;
+
+        return Array.prototype.slice.call(table.querySelectorAll('tr')).filter(function(tr){
+            return tr.querySelectorAll('td').length > 0;
+        });
+    }
+
+    function buildOrFixTools(table){
+        var tools = document.querySelector('.apolo-hist-tools');
+
+        if (!tools) {
+            tools = document.createElement('div');
+            tools.className = 'apolo-hist-tools apolo-filtros-corrigidos';
+            tools.innerHTML =
+                '<div class="apolo-hist-tools-title">' + iconTools() + '<span>Vendas registradas</span></div>' +
+                '<div class="apolo-hist-filter-list"></div>';
+
+            var container = table.closest('.table-wrap, .card, .box, .panel, section, div') || table.parentNode;
+            container.parentNode.insertBefore(tools, container);
+        }
+
+        tools.classList.add('apolo-filtros-corrigidos');
+
+        var list = tools.querySelector('.apolo-hist-filter-list');
+        if (!list) {
+            list = document.createElement('div');
+            list.className = 'apolo-hist-filter-list';
+            tools.appendChild(list);
+        }
+
+        var filters = [
+            ['todos', 'Todos'],
+            ['pix', 'PIX'],
+            ['dinheiro', 'Dinheiro'],
+            ['cartao', 'Cartão'],
+            ['canceladas', 'Canceladas']
+        ];
+
+        list.innerHTML = filters.map(function(item){
+            return '<button type="button" class="apolo-hist-filter" data-filter="' + item[0] + '">' + item[1] + ' <small data-count="' + item[0] + '">0</small></button>';
+        }).join('');
+
+        tools.querySelectorAll('.apolo-hist-filter').forEach(function(btn){
+            btn.classList.toggle('apolo-active', btn.getAttribute('data-filter') === filtroAtual);
+        });
+
+        return tools;
+    }
+
+    function updateCounts(table, map){
+        var counts = {
+            todos: 0,
+            pix: 0,
+            dinheiro: 0,
+            cartao: 0,
+            canceladas: 0
+        };
+
+        rows(table).forEach(function(row){
+            var type = classifyRow(row, map);
+            counts.todos++;
+            if (counts[type] !== undefined) counts[type]++;
+        });
+
+        Object.keys(counts).forEach(function(key){
+            var el = document.querySelector('[data-count="' + key + '"]');
+            if (el) el.textContent = String(counts[key]);
+        });
+    }
+
+    function applyFilter(table, filter){
+        filtroAtual = filter || filtroAtual || 'todos';
+        var map = headerMap(table);
+
+        rows(table).forEach(function(row){
+            var type = classifyRow(row, map);
+            row.dataset.apoloPayType = type;
+
+            var visible = filtroAtual === 'todos' || type === filtroAtual;
+            row.classList.toggle('apolo-hist-row-hidden', !visible);
+        });
+
+        document.querySelectorAll('.apolo-hist-filter').forEach(function(btn){
+            btn.classList.toggle('apolo-active', btn.getAttribute('data-filter') === filtroAtual);
+        });
+
+        updateCounts(table, map);
+    }
+
+    function bindEvents(table){
+        if (document.body.dataset.apoloFiltroHistoricoBind === '1') return;
+        document.body.dataset.apoloFiltroHistoricoBind = '1';
+
+        /*
+         * Captura antes dos handlers antigos, impedindo conflito com script antigo.
+         */
+        document.addEventListener('click', function(ev){
+            var btn = ev.target.closest && ev.target.closest('.apolo-hist-filter');
+            if (!btn) return;
+
+            ev.preventDefault();
+            ev.stopPropagation();
+            if (typeof ev.stopImmediatePropagation === 'function') ev.stopImmediatePropagation();
+
+            var tableNow = findSalesTable();
+            if (!tableNow) return;
+
+            applyFilter(tableNow, btn.getAttribute('data-filter') || 'todos');
+        }, true);
+    }
+
+    function observeTable(table){
+        if (observerStarted) return;
+        observerStarted = true;
+
+        var obs = new MutationObserver(function(){
+            var t = findSalesTable();
+            if (t) applyFilter(t, filtroAtual);
+        });
+
+        obs.observe(table, {
+            childList: true,
+            subtree: true,
+            characterData: true
+        });
+    }
+
+    function apply(){
+        if (!isHistoricoRoute()) return;
+
+        var table = findSalesTable();
+        if (!table) return;
+
+        buildOrFixTools(table);
+        bindEvents(table);
+        applyFilter(table, filtroAtual);
+        observeTable(table);
+    }
+
+    document.addEventListener('DOMContentLoaded', apply);
+    setTimeout(apply, 150);
+    setTimeout(apply, 600);
+    setTimeout(apply, 1200);
+})();
+</script>
+<!-- APOLO_CORRIGIR_FILTROS_HISTORICO_END -->
+
+
+<!-- APOLO_HISTORICO_PAGAMENTO_COLUNA_START -->
+<style id="apolo-historico-pagamento-coluna-style">
+/* =========================================================
+   APOLO - Histórico: coluna Pagamento + filtros funcionais
+   ========================================================= */
+
+.apolo-pay-badge{
+    display:inline-flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    min-height:24px!important;
+    padding:0 10px!important;
+    border-radius:999px!important;
+    border:1px solid rgba(255,255,255,.10)!important;
+    background:rgba(255,255,255,.035)!important;
+    color:#f4f4f5!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:10px!important;
+    font-weight:950!important;
+    text-transform:uppercase!important;
+    letter-spacing:.035em!important;
+    white-space:nowrap!important;
+}
+
+.apolo-pay-badge.pix{
+    border-color:rgba(34,197,94,.35)!important;
+    background:rgba(34,197,94,.10)!important;
+    color:#4ade80!important;
+}
+
+.apolo-pay-badge.dinheiro{
+    border-color:rgba(255,184,0,.35)!important;
+    background:rgba(255,184,0,.10)!important;
+    color:var(--primary, #ffb800)!important;
+}
+
+.apolo-pay-badge.cartao{
+    border-color:rgba(96,165,250,.35)!important;
+    background:rgba(96,165,250,.10)!important;
+    color:#60a5fa!important;
+}
+
+.apolo-pay-badge.cancelada{
+    border-color:rgba(239,68,68,.38)!important;
+    background:rgba(239,68,68,.10)!important;
+    color:#f87171!important;
+}
+
+.apolo-hist-row-hidden,
+tr.apolo-hist-row-hidden{
+    display:none!important;
+}
+
+.apolo-hist-tools.apolo-pagamento-tools{
+    width:100%;
+    margin:0 0 12px!important;
+    padding:12px 14px!important;
+    border-radius:18px!important;
+    border:1px solid rgba(255,255,255,.09)!important;
+    background:
+        linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,.014)),
+        var(--cd, #171717)!important;
+    box-shadow:0 12px 28px rgba(0,0,0,.14)!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    gap:12px!important;
+    flex-wrap:wrap!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+}
+
+body:not(.dark) .apolo-hist-tools.apolo-pagamento-tools{
+    border-color:rgba(17,24,39,.10)!important;
+    background:#fff!important;
+    box-shadow:0 10px 24px rgba(17,24,39,.05)!important;
+}
+
+.apolo-hist-tools-title{
+    display:flex!important;
+    align-items:center!important;
+    gap:8px!important;
+    color:var(--tx, #f4f4f5)!important;
+    font-size:11px!important;
+    font-weight:950!important;
+    text-transform:uppercase!important;
+    letter-spacing:.055em!important;
+}
+
+body:not(.dark) .apolo-hist-tools-title{
+    color:#202020!important;
+}
+
+.apolo-hist-tools-title svg{
+    width:15px!important;
+    height:15px!important;
+    color:var(--primary, #ffb800)!important;
+    stroke:currentColor!important;
+}
+
+.apolo-hist-filter-list{
+    display:flex!important;
+    align-items:center!important;
+    justify-content:flex-end!important;
+    gap:8px!important;
+    flex-wrap:wrap!important;
+}
+
+.apolo-hist-filter{
+    min-height:32px!important;
+    padding:0 12px!important;
+    border-radius:999px!important;
+    border:1px solid rgba(255,184,0,.24)!important;
+    background:rgba(255,184,0,.06)!important;
+    color:var(--primary, #ffb800)!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:10px!important;
+    font-weight:900!important;
+    text-transform:uppercase!important;
+    letter-spacing:.035em!important;
+    cursor:pointer!important;
+}
+
+.apolo-hist-filter:hover,
+.apolo-hist-filter.apolo-active{
+    background:rgba(255,184,0,.13)!important;
+    border-color:rgba(255,184,0,.50)!important;
+}
+
+.apolo-hist-filter small{
+    margin-left:4px!important;
+    opacity:.72!important;
+    font-size:9px!important;
+    font-weight:950!important;
+}
+
+.apolo-payment-warning{
+    width:100%;
+    margin:0 0 12px!important;
+    padding:11px 13px!important;
+    border-radius:14px!important;
+    border:1px solid rgba(255,184,0,.26)!important;
+    background:rgba(255,184,0,.08)!important;
+    color:var(--primary, #ffb800)!important;
+    font-size:11px!important;
+    font-weight:800!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+}
+
+@media(max-width:900px){
+    .apolo-hist-tools.apolo-pagamento-tools{
+        align-items:flex-start!important;
+        flex-direction:column!important;
+    }
+
+    .apolo-hist-filter-list{
+        justify-content:flex-start!important;
+    }
+}
+</style>
+
+<script id="apolo-historico-pagamento-coluna-script">
+(function(){
+    if (window.__apoloHistoricoPagamentoColuna) return;
+    window.__apoloHistoricoPagamentoColuna = true;
+
+    var pagamentos = [];
+    var pagamentoMap = {};
+    var filtroAtual = 'todos';
+
+    function normalize(s){
+        return String(s || '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/\s+/g, ' ')
+            .trim();
+    }
+
+    function isHistoricoRoute(){
+        var params = new URLSearchParams(window.location.search);
+        var r = normalize(params.get('url') || window.location.pathname || '');
+        return r.indexOf('compra') >= 0 || r.indexOf('historico') >= 0 || r.indexOf('histórico') >= 0;
+    }
+
+    function iconTools(){
+        return '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7"></path><path d="M4 10V3"></path><path d="M12 21v-9"></path><path d="M12 8V3"></path><path d="M20 21v-5"></path><path d="M20 12V3"></path><path d="M1 14h6"></path><path d="M9 8h6"></path><path d="M17 16h6"></path></svg>';
+    }
+
+    function endpointUrl(){
+        var url = new URL(window.location.href);
+        url.searchParams.set('apolo_historico_pagamentos', '1');
+        url.searchParams.set('_', String(Date.now()));
+        return url.toString();
+    }
+
+    function findSalesTable(){
+        var tables = Array.prototype.slice.call(document.querySelectorAll('table'));
+        var best = null;
+        var bestScore = -1;
+
+        tables.forEach(function(table){
+            var headers = Array.prototype.slice.call(table.querySelectorAll('th')).map(function(th){ return normalize(th.textContent); });
+            var text = headers.join(' ');
+            var rowText = normalize(table.textContent || '');
+            var score = 0;
+
+            if (text.indexOf('venda') >= 0) score += 5;
+            if (text.indexOf('data') >= 0 || text.indexOf('hora') >= 0) score += 3;
+            if (text.indexOf('valor') >= 0 || text.indexOf('total') >= 0 || text.indexOf('receita') >= 0) score += 4;
+            if (text.indexOf('cliente') >= 0 || text.indexOf('usuario') >= 0 || text.indexOf('vendedor') >= 0) score += 2;
+            if (table.querySelectorAll('tbody tr').length > 0) score += 3;
+            if (rowText.indexOf('r$') >= 0) score += 2;
+
+            if (score > bestScore) {
+                bestScore = score;
+                best = table;
+            }
+        });
+
+        return best;
+    }
+
+    function tableHeaders(table){
+        return Array.prototype.slice.call(table.querySelectorAll('th')).map(function(th){ return normalize(th.textContent); });
+    }
+
+    function columnIndex(table, names){
+        var headers = tableHeaders(table);
+
+        for (var i = 0; i < headers.length; i++) {
+            for (var j = 0; j < names.length; j++) {
+                if (headers[i].indexOf(names[j]) >= 0) return i;
+            }
+        }
+
+        return -1;
+    }
+
+    function rowCells(row){
+        return Array.prototype.slice.call(row.children || []);
+    }
+
+    function rows(table){
+        var bodyRows = Array.prototype.slice.call(table.querySelectorAll('tbody tr'));
+        if (bodyRows.length) return bodyRows;
+
+        return Array.prototype.slice.call(table.querySelectorAll('tr')).filter(function(tr){
+            return tr.querySelectorAll('td').length > 0;
+        });
+    }
+
+    function extractId(row, table){
+        var idIndex = columnIndex(table, ['id', 'codigo', 'código', 'cod', 'venda', 'nº', 'numero', 'número']);
+        var cells = rowCells(row);
+
+        if (idIndex >= 0 && cells[idIndex]) {
+            var id = (cells[idIndex].textContent || '').match(/\d+/);
+            if (id) return id[0];
+        }
+
+        var first = cells[0] ? (cells[0].textContent || '').match(/\d+/) : null;
+        if (first) return first[0];
+
+        var all = (row.textContent || '').match(/#?\b\d+\b/);
+        return all ? all[0].replace('#', '') : '';
+    }
+
+    function paymentKey(value){
+        var v = normalize(value);
+
+        if (v.indexOf('cancel') >= 0 || v.indexOf('estorno') >= 0 || v.indexOf('anulad') >= 0) return 'canceladas';
+        if (v.indexOf('pix') >= 0 || v.indexOf('qr') >= 0) return 'pix';
+        if (v.indexOf('dinheiro') >= 0 || v.indexOf('especie') >= 0 || v.indexOf('cash') >= 0) return 'dinheiro';
+        if (v.indexOf('cartao') >= 0 || v.indexOf('credito') >= 0 || v.indexOf('debito') >= 0 || v.indexOf('visa') >= 0 || v.indexOf('master') >= 0 || v.indexOf('elo') >= 0 || v.indexOf('tef') >= 0) return 'cartao';
+
+        return 'outros';
+    }
+
+    function paymentLabel(key, raw){
+        if (key === 'pix') return 'PIX';
+        if (key === 'dinheiro') return 'Dinheiro';
+        if (key === 'cartao') return 'Cartão';
+        if (key === 'canceladas') return 'Cancelada';
+        return raw || 'Não informado';
+    }
+
+    function badge(key, label){
+        var cls = key === 'cartao' ? 'cartao' : key === 'canceladas' ? 'cancelada' : key;
+        return '<span class="apolo-pay-badge ' + cls + '">' + label + '</span>';
+    }
+
+    function ensurePaymentColumn(table){
+        if (table.dataset.apoloPaymentColumn === '1') return;
+
+        var headRows = Array.prototype.slice.call(table.querySelectorAll('thead tr'));
+        if (!headRows.length && table.querySelector('tr')) {
+            headRows = [table.querySelector('tr')];
+        }
+
+        headRows.forEach(function(tr){
+            var th = document.createElement('th');
+            th.setAttribute('data-apolo-pagamento-th', '1');
+            th.textContent = 'Pagamento';
+            tr.appendChild(th);
+        });
+
+        rows(table).forEach(function(row){
+            var td = document.createElement('td');
+            td.setAttribute('data-apolo-pagamento-td', '1');
+            td.innerHTML = badge('outros', 'Carregando');
+            row.appendChild(td);
+        });
+
+        table.dataset.apoloPaymentColumn = '1';
+    }
+
+    function mapPayments(data){
+        pagamentos = Array.isArray(data.vendas) ? data.vendas : [];
+        pagamentoMap = {};
+
+        pagamentos.forEach(function(venda, index){
+            if (venda && venda.id !== undefined && venda.id !== null) {
+                pagamentoMap[String(venda.id)] = venda;
+            }
+            venda.__index = index;
+        });
+    }
+
+    function applyPaymentsToTable(table){
+        ensurePaymentColumn(table);
+
+        var tableRows = rows(table);
+
+        tableRows.forEach(function(row, index){
+            var id = extractId(row, table);
+            var venda = id && pagamentoMap[id] ? pagamentoMap[id] : pagamentos[index] || null;
+            var raw = venda ? (venda.pagamento || '') : '';
+            var status = venda ? (venda.status || '') : '';
+
+            var key = paymentKey(status === 'Cancelada' ? status : raw);
+            var label = paymentLabel(key, raw);
+
+            row.dataset.apoloPayType = key;
+            row.dataset.apoloVendaId = id || '';
+
+            var td = row.querySelector('[data-apolo-pagamento-td="1"]');
+            if (td) {
+                td.innerHTML = badge(key, label);
+            }
+        });
+    }
+
+    function buildTools(table){
+        var oldTools = document.querySelectorAll('.apolo-hist-tools');
+        oldTools.forEach(function(el){
+            if (!el.classList.contains('apolo-pagamento-tools')) {
+                el.remove();
+            }
+        });
+
+        var tools = document.querySelector('.apolo-hist-tools.apolo-pagamento-tools');
+
+        if (!tools) {
+            tools = document.createElement('div');
+            tools.className = 'apolo-hist-tools apolo-pagamento-tools';
+            tools.innerHTML =
+                '<div class="apolo-hist-tools-title">' + iconTools() + '<span>Vendas registradas</span></div>' +
+                '<div class="apolo-hist-filter-list"></div>';
+
+            var container = table.closest('.table-wrap, .card, .box, .panel, section, div') || table.parentNode;
+            container.parentNode.insertBefore(tools, container);
+        }
+
+        var list = tools.querySelector('.apolo-hist-filter-list');
+        var filters = [
+            ['todos', 'Todos'],
+            ['pix', 'PIX'],
+            ['dinheiro', 'Dinheiro'],
+            ['cartao', 'Cartão'],
+            ['canceladas', 'Canceladas']
+        ];
+
+        list.innerHTML = filters.map(function(item){
+            return '<button type="button" class="apolo-hist-filter" data-filter="' + item[0] + '">' + item[1] + ' <small data-count="' + item[0] + '">0</small></button>';
+        }).join('');
+
+        tools.querySelectorAll('.apolo-hist-filter').forEach(function(btn){
+            btn.addEventListener('click', function(ev){
+                ev.preventDefault();
+                ev.stopPropagation();
+                filtroAtual = btn.getAttribute('data-filter') || 'todos';
+                applyFilter(table);
+            }, true);
+        });
+    }
+
+    function updateCounts(table){
+        var counts = {todos:0, pix:0, dinheiro:0, cartao:0, canceladas:0};
+        rows(table).forEach(function(row){
+            var key = row.dataset.apoloPayType || 'outros';
+            counts.todos++;
+            if (counts[key] !== undefined) counts[key]++;
+        });
+
+        Object.keys(counts).forEach(function(key){
+            var el = document.querySelector('[data-count="' + key + '"]');
+            if (el) el.textContent = String(counts[key]);
+        });
+    }
+
+    function applyFilter(table){
+        rows(table).forEach(function(row){
+            var key = row.dataset.apoloPayType || 'outros';
+            var visible = filtroAtual === 'todos' || key === filtroAtual;
+            row.classList.toggle('apolo-hist-row-hidden', !visible);
+        });
+
+        document.querySelectorAll('.apolo-hist-filter').forEach(function(btn){
+            btn.classList.toggle('apolo-active', btn.getAttribute('data-filter') === filtroAtual);
+        });
+
+        updateCounts(table);
+    }
+
+    function showWarning(message){
+        if (document.querySelector('.apolo-payment-warning')) return;
+
+        var table = findSalesTable();
+        if (!table) return;
+
+        var warning = document.createElement('div');
+        warning.className = 'apolo-payment-warning';
+        warning.textContent = message;
+
+        var container = table.closest('.table-wrap, .card, .box, .panel, section, div') || table.parentNode;
+        container.parentNode.insertBefore(warning, container);
+    }
+
+    function load(){
+        if (!isHistoricoRoute()) return;
+
+        var table = findSalesTable();
+        if (!table) return;
+
+        buildTools(table);
+        ensurePaymentColumn(table);
+
+        fetch(endpointUrl(), {
+            method:'GET',
+            credentials:'same-origin',
+            cache:'no-store',
+            headers:{'Accept':'application/json'}
+        })
+        .then(function(r){ return r.json(); })
+        .then(function(data){
+            if (!data || !data.ok) {
+                showWarning('Não foi possível carregar a forma de pagamento das vendas. Verifique se a tabela vendas possui uma coluna de pagamento.');
+                applyFilter(table);
+                return;
+            }
+
+            if (!data.payment_column_found) {
+                showWarning('A coluna de forma de pagamento não foi encontrada na tabela vendas. A coluna Pagamento foi adicionada, mas os valores podem aparecer como “Não informado”.');
+            }
+
+            mapPayments(data);
+            applyPaymentsToTable(table);
+            applyFilter(table);
+        })
+        .catch(function(){
+            showWarning('Falha ao consultar os pagamentos das vendas.');
+            applyFilter(table);
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', load);
+    setTimeout(load, 250);
+    setTimeout(load, 900);
+})();
+</script>
+<!-- APOLO_HISTORICO_PAGAMENTO_COLUNA_END -->
+
+
+<!-- APOLO_BOTOES_BUSCAR_SALVAR_START -->
+<style id="apolo-botoes-buscar-salvar-style">
+/* =========================================================
+   APOLO - Botões Buscar/Salvar
+   Estado inteligente + animação sutil.
+   ========================================================= */
+
+.apolo-btn-buscar,
+.apolo-btn-salvar{
+    position:relative!important;
+    overflow:hidden!important;
+    transition:
+        transform .16s ease,
+        box-shadow .16s ease,
+        opacity .16s ease,
+        filter .16s ease,
+        border-color .16s ease!important;
+    will-change:transform, opacity!important;
+}
+
+.apolo-btn-buscar::after,
+.apolo-btn-salvar::after{
+    content:""!important;
+    position:absolute!important;
+    top:-60%!important;
+    left:-80%!important;
+    width:55%!important;
+    height:220%!important;
+    transform:rotate(18deg)!important;
+    background:linear-gradient(90deg, transparent, rgba(255,255,255,.16), transparent)!important;
+    opacity:0!important;
+    pointer-events:none!important;
+    transition:left .55s ease, opacity .22s ease!important;
+}
+
+.apolo-btn-buscar:hover:not(.apolo-btn-buscar-inativo),
+.apolo-btn-salvar:hover{
+    transform:translateY(-1px)!important;
+    filter:brightness(1.04)!important;
+}
+
+.apolo-btn-buscar:hover:not(.apolo-btn-buscar-inativo)::after,
+.apolo-btn-salvar:hover::after{
+    left:125%!important;
+    opacity:1!important;
+}
+
+.apolo-btn-buscar:active:not(.apolo-btn-buscar-inativo),
+.apolo-btn-salvar:active{
+    transform:translateY(0) scale(.985)!important;
+}
+
+.apolo-btn-salvar{
+    animation:apoloSalvarRespira 2.8s ease-in-out infinite!important;
+}
+
+@keyframes apoloSalvarRespira{
+    0%,100%{
+        box-shadow:inherit;
+    }
+    50%{
+        box-shadow:
+            0 0 0 1px rgba(255,184,0,.16),
+            0 10px 26px rgba(255,184,0,.10)!important;
+    }
+}
+
+/* Buscar sem campo preenchido */
+.apolo-btn-buscar-inativo{
+    opacity:.42!important;
+    filter:grayscale(.35)!important;
+    cursor:not-allowed!important;
+    pointer-events:auto!important;
+    transform:none!important;
+    box-shadow:none!important;
+}
+
+.apolo-btn-buscar-inativo::after{
+    display:none!important;
+}
+
+.apolo-btn-buscar-inativo *{
+    pointer-events:none!important;
+}
+
+.apolo-busca-toast{
+    position:fixed!important;
+    right:22px!important;
+    bottom:22px!important;
+    z-index:999999!important;
+    max-width:min(360px, calc(100vw - 36px))!important;
+    padding:12px 14px!important;
+    border-radius:14px!important;
+    border:1px solid rgba(255,184,0,.32)!important;
+    background:rgba(22,18,8,.96)!important;
+    color:#ffe8a6!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:12px!important;
+    font-weight:800!important;
+    line-height:1.35!important;
+    box-shadow:0 18px 44px rgba(0,0,0,.34)!important;
+    opacity:0!important;
+    transform:translateY(8px)!important;
+    transition:opacity .18s ease, transform .18s ease!important;
+}
+
+.apolo-busca-toast.show{
+    opacity:1!important;
+    transform:translateY(0)!important;
+}
+
+@media(max-width:640px){
+    .apolo-busca-toast{
+        left:16px!important;
+        right:16px!important;
+        bottom:18px!important;
+    }
+}
+</style>
+
+<script id="apolo-botoes-buscar-salvar-script">
+(function(){
+    if (window.__apoloBotoesBuscarSalvar) return;
+    window.__apoloBotoesBuscarSalvar = true;
+
+    function norm(s){
+        return String(s || '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/\s+/g, ' ')
+            .trim();
+    }
+
+    function btnText(el){
+        if (!el) return '';
+
+        return norm(
+            el.textContent ||
+            el.value ||
+            el.getAttribute('aria-label') ||
+            el.getAttribute('title') ||
+            ''
+        );
+    }
+
+    function isBuscarButton(el){
+        var t = btnText(el);
+        if (!t) return false;
+
+        return (
+            t === 'buscar' ||
+            t.indexOf('buscar') >= 0 ||
+            t.indexOf('pesquisar') >= 0 ||
+            t.indexOf('procurar') >= 0 ||
+            t.indexOf('filtrar') >= 0 ||
+            t === 'search'
+        );
+    }
+
+    function isSalvarButton(el){
+        var t = btnText(el);
+        if (!t) return false;
+
+        return (
+            t === 'salvar' ||
+            t.indexOf('salvar') >= 0 ||
+            t.indexOf('cadastrar') >= 0 ||
+            t.indexOf('atualizar') >= 0 ||
+            t.indexOf('gravar') >= 0 ||
+            t.indexOf('confirmar') >= 0
+        );
+    }
+
+    function candidates(){
+        return Array.prototype.slice.call(document.querySelectorAll(
+            'button, input[type="submit"], input[type="button"], a.btn, a.button, a[class*="btn"], [role="button"]'
+        ));
+    }
+
+    function fieldCandidates(scope){
+        if (!scope) return [];
+
+        return Array.prototype.slice.call(scope.querySelectorAll('input, select, textarea')).filter(function(field){
+            var type = norm(field.getAttribute('type') || field.tagName);
+            var name = norm(field.getAttribute('name') || '');
+            var id = norm(field.getAttribute('id') || '');
+
+            if (field.disabled) return false;
+            if (type === 'hidden') return false;
+            if (type === 'submit') return false;
+            if (type === 'button') return false;
+            if (type === 'reset') return false;
+            if (type === 'file') return false;
+            if (name.indexOf('csrf') >= 0 || id.indexOf('csrf') >= 0) return false;
+            if (name.indexOf('token') >= 0 || id.indexOf('token') >= 0) return false;
+
+            /*
+             * Evita considerar campos de formulário de cadastro quando o botão é claramente de busca.
+             */
+            return true;
+        });
+    }
+
+    function fieldHasValue(field){
+        var tag = norm(field.tagName);
+        var type = norm(field.getAttribute('type') || '');
+
+        if (type === 'checkbox' || type === 'radio') {
+            return !!field.checked;
+        }
+
+        if (tag === 'select') {
+            var value = String(field.value || '').trim();
+            if (value === '') return false;
+            if (value === '0' && (field.selectedIndex === 0 || field.options[field.selectedIndex]?.textContent?.match(/todos|selecione|escolha/i))) {
+                return false;
+            }
+
+            var text = norm(field.options[field.selectedIndex] ? field.options[field.selectedIndex].textContent : '');
+            if (text === 'todos' || text.indexOf('selecione') >= 0 || text.indexOf('escolha') >= 0) {
+                return false;
+            }
+
+            return true;
+        }
+
+        return String(field.value || '').trim() !== '';
+    }
+
+    function nearestSearchScope(btn){
+        var form = btn.closest && btn.closest('form');
+        if (form) return form;
+
+        var selectors = [
+            '.filters',
+            '.filtros',
+            '.filter',
+            '.search',
+            '.busca',
+            '.toolbar',
+            '.actions',
+            '.card',
+            '.box',
+            '.panel',
+            'section',
+            'main'
+        ];
+
+        for (var i = 0; i < selectors.length; i++) {
+            var scope = btn.closest && btn.closest(selectors[i]);
+            if (scope && fieldCandidates(scope).length > 0) {
+                return scope;
+            }
+        }
+
+        return document;
+    }
+
+    function searchHasSomething(btn){
+        var scope = nearestSearchScope(btn);
+        var fields = fieldCandidates(scope);
+
+        if (!fields.length) {
+            /*
+             * Se não existe campo de busca próximo, não bloqueia.
+             */
+            return true;
+        }
+
+        return fields.some(fieldHasValue);
+    }
+
+    function setBuscarState(btn){
+        if (!isBuscarButton(btn)) return;
+
+        btn.classList.add('apolo-btn-buscar');
+
+        var enabled = searchHasSomething(btn);
+
+        btn.classList.toggle('apolo-btn-buscar-inativo', !enabled);
+        btn.setAttribute('aria-disabled', enabled ? 'false' : 'true');
+        btn.dataset.apoloBuscarEnabled = enabled ? '1' : '0';
+
+        /*
+         * Não usa disabled real para não quebrar layouts. O clique é interceptado.
+         */
+    }
+
+    function setSalvarState(btn){
+        if (!isSalvarButton(btn)) return;
+        btn.classList.add('apolo-btn-salvar');
+    }
+
+    function updateAll(){
+        candidates().forEach(function(btn){
+            setBuscarState(btn);
+            setSalvarState(btn);
+        });
+    }
+
+    function showToast(message){
+        var el = document.querySelector('.apolo-busca-toast');
+        if (!el) {
+            el = document.createElement('div');
+            el.className = 'apolo-busca-toast';
+            document.body.appendChild(el);
+        }
+
+        el.textContent = message;
+        el.classList.add('show');
+
+        clearTimeout(el.__timer);
+        el.__timer = setTimeout(function(){
+            el.classList.remove('show');
+        }, 2200);
+    }
+
+    function bindEvents(){
+        document.addEventListener('input', function(){
+            setTimeout(updateAll, 20);
+        }, true);
+
+        document.addEventListener('change', function(){
+            setTimeout(updateAll, 20);
+        }, true);
+
+        document.addEventListener('click', function(ev){
+            var btn = ev.target.closest && ev.target.closest('button, input[type="submit"], input[type="button"], a.btn, a.button, a[class*="btn"], [role="button"]');
+            if (!btn || !isBuscarButton(btn)) return;
+
+            setBuscarState(btn);
+
+            if (btn.dataset.apoloBuscarEnabled !== '1') {
+                ev.preventDefault();
+                ev.stopPropagation();
+                if (typeof ev.stopImmediatePropagation === 'function') ev.stopImmediatePropagation();
+
+                showToast('Preencha algum campo antes de buscar.');
+                return false;
+            }
+        }, true);
+
+        document.addEventListener('submit', function(ev){
+            var form = ev.target;
+            if (!form || !form.querySelectorAll) return;
+
+            var btn = Array.prototype.slice.call(form.querySelectorAll('button, input[type="submit"]')).find(isBuscarButton);
+            if (!btn) return;
+
+            setBuscarState(btn);
+
+            if (btn.dataset.apoloBuscarEnabled !== '1') {
+                ev.preventDefault();
+                ev.stopPropagation();
+                if (typeof ev.stopImmediatePropagation === 'function') ev.stopImmediatePropagation();
+
+                showToast('Preencha algum campo antes de buscar.');
+                return false;
+            }
+        }, true);
+    }
+
+    function observe(){
+        var obs = new MutationObserver(function(){
+            updateAll();
+        });
+
+        obs.observe(document.body, {
+            childList: true,
+            subtree: true
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', function(){
+        updateAll();
+        bindEvents();
+        observe();
+    });
+
+    setTimeout(updateAll, 200);
+    setTimeout(updateAll, 700);
+})();
+</script>
+<!-- APOLO_BOTOES_BUSCAR_SALVAR_END -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- APOLO_CAIXA_PAGAMENTO_QUANTIDADE_V10_START -->
+<style id="apolo-caixa-pagamento-quantidade-v10-style">
+/* =========================================================
+   APOLO - Caixa/PDV: pagamento V10 + quantidade rápida
+   ========================================================= */
+
+.apolo-pay-grid-v10{
+    width:100%!important;
+    max-width:100%!important;
+    box-sizing:border-box!important;
+    display:grid!important;
+    grid-template-columns:repeat(auto-fit, minmax(150px, 1fr))!important;
+    gap:10px!important;
+    align-items:stretch!important;
+    overflow:visible!important;
+}
+
+#modalFinalizar .apolo-pay-grid-v10{
+    grid-template-columns:repeat(2, minmax(0, 1fr))!important;
+}
+
+.apolo-pay-v10{
+    position:relative!important;
+    overflow:hidden!important;
+    min-width:0!important;
+    max-width:100%!important;
+    box-sizing:border-box!important;
+    min-height:62px!important;
+    border-radius:16px!important;
+    padding:10px 12px!important;
+    display:inline-flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    text-align:left!important;
+    line-height:1.05!important;
+    cursor:pointer!important;
+    border:1px solid rgba(255,255,255,.10)!important;
+    background:
+        linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.018)),
+        rgba(255,255,255,.025)!important;
+    color:var(--tx, #f4f4f5)!important;
+    transition:
+        transform .16s ease,
+        box-shadow .16s ease,
+        border-color .16s ease,
+        background .16s ease,
+        filter .16s ease,
+        opacity .16s ease!important;
+    width:100%!important;
+    opacity:.90!important;
+    filter:none!important;
+}
+
+.apolo-pay-v10.apolo-pay-disabled-v10{
+    opacity:.25!important;
+    filter:grayscale(.70) saturate(.45)!important;
+    cursor:not-allowed!important;
+    box-shadow:none!important;
+}
+
+.apolo-pay-v10.apolo-pay-selected-v10,
+input:checked + .apolo-pay-v10,
+input:checked + label.apolo-pay-v10{
+    opacity:1!important;
+    filter:none!important;
+    border-color:rgba(255,184,0,.80)!important;
+    background:
+        linear-gradient(180deg, rgba(255,184,0,.98), rgba(230,155,0,.95))!important;
+    color:#141414!important;
+    box-shadow:
+        0 12px 30px rgba(255,184,0,.26),
+        inset 0 1px 0 rgba(255,255,255,.30)!important;
+}
+
+.apolo-pay-v10::after{
+    content:""!important;
+    position:absolute!important;
+    top:-70%!important;
+    left:-85%!important;
+    width:55%!important;
+    height:240%!important;
+    transform:rotate(18deg)!important;
+    background:linear-gradient(90deg, transparent, rgba(255,255,255,.16), transparent)!important;
+    opacity:0!important;
+    pointer-events:none!important;
+    transition:left .55s ease, opacity .22s ease!important;
+}
+
+.apolo-pay-v10:not(.apolo-pay-disabled-v10):hover{
+    opacity:1!important;
+    transform:translateY(-1px)!important;
+    filter:brightness(1.04)!important;
+}
+
+.apolo-pay-v10:not(.apolo-pay-disabled-v10):hover::after{
+    left:130%!important;
+    opacity:1!important;
+}
+
+.apolo-pay-v10:active{
+    transform:translateY(0) scale(.985)!important;
+}
+
+.apolo-pay-inner-v10{
+    position:relative!important;
+    z-index:1!important;
+    display:grid!important;
+    grid-template-columns:34px minmax(0, 1fr)!important;
+    align-items:center!important;
+    gap:9px!important;
+    width:100%!important;
+    min-width:0!important;
+}
+
+.apolo-pay-icon-v10{
+    width:34px!important;
+    height:34px!important;
+    min-width:34px!important;
+    border-radius:12px!important;
+    display:inline-flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    justify-self:center!important;
+    align-self:center!important;
+    color:var(--primary, #ffb800)!important;
+    background:rgba(255,184,0,.09)!important;
+    border:1px solid rgba(255,184,0,.28)!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.06)!important;
+}
+
+.apolo-pay-icon-v10 svg{
+    width:18px!important;
+    height:18px!important;
+    display:block!important;
+    stroke:currentColor!important;
+    flex:none!important;
+}
+
+.apolo-pay-text-v10{
+    min-width:0!important;
+    max-width:100%!important;
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:flex-start!important;
+    justify-content:center!important;
+    gap:3px!important;
+    text-align:left!important;
+    overflow:visible!important;
+}
+
+.apolo-pay-label-v10{
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:11.5px!important;
+    line-height:1.12!important;
+    font-weight:950!important;
+    letter-spacing:.02em!important;
+    text-transform:uppercase!important;
+    white-space:normal!important;
+    overflow:visible!important;
+    text-overflow:clip!important;
+    word-break:normal!important;
+}
+
+.apolo-pay-hint-v10{
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:9px!important;
+    line-height:1.15!important;
+    font-weight:750!important;
+    opacity:.68!important;
+    white-space:normal!important;
+    overflow:visible!important;
+    text-overflow:clip!important;
+    word-break:normal!important;
+}
+
+.apolo-pay-v10.apolo-pay-selected-v10 .apolo-pay-icon-v10{
+    color:#171717!important;
+    background:rgba(0,0,0,.08)!important;
+    border-color:rgba(0,0,0,.16)!important;
+}
+
+.apolo-pay-v10.apolo-pay-selected-v10 .apolo-pay-hint-v10{
+    opacity:.76!important;
+}
+
+.apolo-pay-v10.apolo-pay-dinheiro .apolo-pay-icon-v10{
+    color:#4ade80!important;
+    border-color:rgba(74,222,128,.30)!important;
+    background:rgba(74,222,128,.08)!important;
+}
+
+.apolo-pay-v10.apolo-pay-pix .apolo-pay-icon-v10{
+    color:#22c55e!important;
+    border-color:rgba(34,197,94,.30)!important;
+    background:rgba(34,197,94,.08)!important;
+}
+
+.apolo-pay-v10.apolo-pay-debito .apolo-pay-icon-v10,
+.apolo-pay-v10.apolo-pay-credito .apolo-pay-icon-v10{
+    color:#60a5fa!important;
+    border-color:rgba(96,165,250,.30)!important;
+    background:rgba(96,165,250,.08)!important;
+}
+
+.apolo-pay-v10.apolo-pay-selected-v10 .apolo-pay-icon-v10{
+    color:#171717!important;
+}
+
+.apolo-pay-v10 input[type="radio"],
+.apolo-pay-v10 input[type="checkbox"]{
+    position:absolute!important;
+    opacity:0!important;
+    pointer-events:none!important;
+    width:1px!important;
+    height:1px!important;
+}
+
+/* Remove setinhas do input number no Caixa/PDV */
+body input[type="number"].apolo-qtd-clean,
+body .apolo-qtd-clean input[type="number"],
+body input[type="number"][name*="qtd"],
+body input[type="number"][name*="quantidade"],
+body input[type="number"][id*="qtd"],
+body input[type="number"][id*="quantidade"]{
+    appearance:textfield!important;
+    -moz-appearance:textfield!important;
+    padding-right:8px!important;
+    text-align:center!important;
+    font-variant-numeric:tabular-nums!important;
+}
+
+body input[type="number"].apolo-qtd-clean::-webkit-outer-spin-button,
+body input[type="number"].apolo-qtd-clean::-webkit-inner-spin-button,
+body .apolo-qtd-clean input[type="number"]::-webkit-outer-spin-button,
+body .apolo-qtd-clean input[type="number"]::-webkit-inner-spin-button,
+body input[type="number"][name*="qtd"]::-webkit-outer-spin-button,
+body input[type="number"][name*="qtd"]::-webkit-inner-spin-button,
+body input[type="number"][name*="quantidade"]::-webkit-outer-spin-button,
+body input[type="number"][name*="quantidade"]::-webkit-inner-spin-button,
+body input[type="number"][id*="qtd"]::-webkit-outer-spin-button,
+body input[type="number"][id*="qtd"]::-webkit-inner-spin-button,
+body input[type="number"][id*="quantidade"]::-webkit-outer-spin-button,
+body input[type="number"][id*="quantidade"]::-webkit-inner-spin-button{
+    -webkit-appearance:none!important;
+    margin:0!important;
+}
+
+.apolo-qty-fast{
+    transition:transform .08s ease, filter .12s ease!important;
+    user-select:none!important;
+    touch-action:manipulation!important;
+}
+
+.apolo-qty-fast:active,
+.apolo-qty-fast.apolo-qty-holding{
+    transform:scale(.94)!important;
+    filter:brightness(1.08)!important;
+}
+
+@media(max-width:760px){
+    .apolo-pay-grid-v10,
+    #modalFinalizar .apolo-pay-grid-v10{
+        grid-template-columns:repeat(2, minmax(0, 1fr))!important;
+    }
+}
+
+@media(max-width:420px){
+    .apolo-pay-grid-v10,
+    #modalFinalizar .apolo-pay-grid-v10{
+        grid-template-columns:1fr!important;
+    }
+}
+</style>
+
+<script id="apolo-caixa-pagamento-quantidade-v10-script">
+(function(){
+    if (window.__apoloCaixaPagamentoQuantidadeV10) return;
+    window.__apoloCaixaPagamentoQuantidadeV10 = true;
+
+    var holdTimer = null;
+    var holdStartTimer = null;
+    var holdButton = null;
+    var lastHasProduct = false;
+
+    function normalize(s){
+        return String(s || '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/\s+/g, ' ')
+            .trim();
+    }
+
+    function isPdvRoute(){
+        var params = new URLSearchParams(window.location.search);
+        var r = normalize(params.get('url') || window.location.pathname || '');
+        return r.indexOf('pdv') >= 0 || r.indexOf('caixa') >= 0 || r.indexOf('venda') >= 0;
+    }
+
+    function methodFromText(text){
+        var t = normalize(text);
+        if (t.indexOf('dinheiro') >= 0 || t.indexOf('especie') >= 0) return 'dinheiro';
+        if (t.indexOf('pix') >= 0) return 'pix';
+        if (t.indexOf('debito') >= 0) return 'debito';
+        if (t.indexOf('credito') >= 0) return 'credito';
+        return null;
+    }
+
+    function labelFor(method){
+        return {
+            dinheiro: 'Dinheiro',
+            pix: 'PIX',
+            debito: 'Débito',
+            credito: 'Crédito'
+        }[method] || 'Pagamento';
+    }
+
+    function hintFor(method){
+        return {
+            dinheiro: 'Recebimento à vista',
+            pix: 'Transferência instantânea',
+            debito: 'Cartão de débito',
+            credito: 'Cartão de crédito'
+        }[method] || 'Forma de pagamento';
+    }
+
+    function valueFor(method){
+        return {
+            dinheiro: 'dinheiro',
+            pix: 'pix',
+            debito: 'debito',
+            credito: 'credito'
+        }[method] || method;
+    }
+
+    function svg(method){
+        var icons = {
+            dinheiro: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><path d="M6 9h.01"></path><path d="M18 15h.01"></path></svg>',
+            pix: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 12l9 9 9-9-9-9z"></path><path d="M8 12h8"></path><path d="M12 8v8"></path></svg>',
+            debito: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 10h18"></path><path d="M7 15h4"></path></svg>',
+            credito: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 10h18"></path><path d="M7 15h2"></path><path d="M12 15h5"></path></svg>'
+        };
+        return icons[method] || icons.dinheiro;
+    }
+
+    function associatedInput(el){
+        var inputInside = el.querySelector && el.querySelector('input[type="radio"], input[type="checkbox"]');
+        if (inputInside) return inputInside;
+
+        if (el.tagName && el.tagName.toLowerCase() === 'label') {
+            var forId = el.getAttribute('for');
+            if (forId) {
+                var byId = document.getElementById(forId);
+                if (byId && byId.matches('input[type="radio"], input[type="checkbox"]')) return byId;
+            }
+        }
+
+        var prev = el.previousElementSibling;
+        if (prev && prev.matches && prev.matches('input[type="radio"], input[type="checkbox"]')) return prev;
+
+        return null;
+    }
+
+    function candidateRoots(){
+        var roots = [];
+
+        document.querySelectorAll('#modalFinalizar, .pdv-pay-grid').forEach(function(el){
+            roots.push(el);
+        });
+
+        if (isPdvRoute()) {
+            document.querySelectorAll('main, .ct, .container, .content, .card, .box, .panel, section, div').forEach(function(el){
+                var t = normalize(el.textContent || '');
+                var score = 0;
+                if (t.indexOf('dinheiro') >= 0) score++;
+                if (t.indexOf('pix') >= 0) score++;
+                if (t.indexOf('debito') >= 0) score++;
+                if (t.indexOf('credito') >= 0) score++;
+
+                if (score >= 2 && roots.indexOf(el) === -1) {
+                    roots.push(el);
+                }
+            });
+        }
+
+        roots = roots.filter(function(el){
+            var t = normalize(el.textContent || '');
+            return t.length < 2600 || el.matches('#modalFinalizar, .pdv-pay-grid');
+        });
+
+        return roots;
+    }
+
+    function candidateButtons(){
+        var list = [];
+        candidateRoots().forEach(function(root){
+            root.querySelectorAll('label, button, .btn, [role="button"], .pay-option, .payment-option, .forma-pagamento, .forma-pagto').forEach(function(el){
+                if (list.indexOf(el) === -1) list.push(el);
+            });
+        });
+
+        return list;
+    }
+
+    function originalText(el){
+        if (el.dataset.apoloPayOriginalV10) return el.dataset.apoloPayOriginalV10;
+
+        var input = associatedInput(el);
+        var text = [
+            el.textContent || '',
+            el.value || '',
+            input ? input.value || '' : '',
+            input ? input.name || '' : '',
+            input ? input.id || '' : '',
+            el.getAttribute('for') || '',
+            el.getAttribute('data-value') || '',
+            el.getAttribute('data-pagamento') || ''
+        ].join(' ');
+
+        el.dataset.apoloPayOriginalV10 = text;
+        return text;
+    }
+
+    function render(el, method){
+        if (el.dataset.apoloPayV10Ready === '1') return;
+
+        var input = associatedInput(el);
+        var inputInside = input && input.parentNode === el;
+
+        el.dataset.apoloPayMethod = method;
+        el.dataset.apoloPayV10Ready = '1';
+
+        el.classList.remove('apolo-pay-option', 'apolo-pay-v3', 'apolo-pay-v4', 'apolo-pay-v5', 'apolo-pay-v6', 'apolo-pay-v7', 'apolo-pay-v8', 'apolo-pay-v9');
+        el.classList.add('apolo-pay-v10', 'apolo-pay-' + method);
+        el.setAttribute('title', labelFor(method) + ' — ' + hintFor(method));
+        el.setAttribute('aria-disabled', 'false');
+        if (!el.getAttribute('role')) el.setAttribute('role', 'button');
+
+        if (inputInside) {
+            el.innerHTML = '';
+            el.appendChild(input);
+        } else {
+            el.innerHTML = '';
+        }
+
+        var inner = document.createElement('span');
+        inner.className = 'apolo-pay-inner-v10';
+        inner.innerHTML =
+            '<span class="apolo-pay-icon-v10" aria-hidden="true">' + svg(method) + '</span>' +
+            '<span class="apolo-pay-text-v10">' +
+                '<span class="apolo-pay-label-v10">' + labelFor(method) + '</span>' +
+                '<span class="apolo-pay-hint-v10">' + hintFor(method) + '</span>' +
+            '</span>';
+
+        el.appendChild(inner);
+    }
+
+    function closestPaymentGroup(el){
+        var group = el.closest('.pdv-pay-grid, .payment-grid, .pagamento-grid, .formas-pagamento, .forma-pagamento-list, .pay-grid');
+        if (group) return group;
+
+        var parent = el.parentElement;
+        if (!parent) return null;
+
+        var options = Array.prototype.slice.call(parent.children || []).filter(function(child){
+            return child.classList && child.classList.contains('apolo-pay-v10');
+        });
+
+        if (options.length >= 2) return parent;
+
+        return null;
+    }
+
+    function enhancePayments(){
+        if (!isPdvRoute() && !document.querySelector('#modalFinalizar, .pdv-pay-grid')) return;
+
+        candidateButtons().forEach(function(el){
+            var method = methodFromText(originalText(el));
+            if (!method) return;
+
+            render(el, method);
+
+            var grid = el.closest('.pdv-pay-grid');
+            if (grid) grid.classList.add('apolo-pay-grid-v10');
+
+            var container = closestPaymentGroup(el);
+            if (container) container.classList.add('apolo-pay-grid-v10');
+        });
+
+        updateProductState();
+    }
+
+    function group(el){
+        return el.closest('.apolo-pay-grid-v10, .pdv-pay-grid, #modalFinalizar, form, .pdv-modal-card, .modal, .card, .box, .panel, section') || document;
+    }
+
+    function optionsInGroup(g){
+        return Array.prototype.slice.call(g.querySelectorAll('.apolo-pay-v10'));
+    }
+
+    function clearGroup(g){
+        optionsInGroup(g).forEach(function(opt){
+            opt.classList.remove('apolo-pay-selected-v10', 'apolo-pay-selected-v9', 'apolo-pay-selected-v8', 'apolo-pay-selected-v7', 'apolo-pay-selected-v6', 'apolo-pay-selected-v5', 'apolo-pay-selected-v4', 'apolo-pay-selected-v3', 'apolo-pay-selected');
+            opt.setAttribute('aria-pressed', 'false');
+        });
+    }
+
+    function syncField(el, method){
+        var g = group(el);
+        var value = valueFor(method);
+        var fields = Array.prototype.slice.call(g.querySelectorAll('input[type="hidden"][name*="pagamento"], input[type="hidden"][name*="forma"], select[name*="pagamento"], select[name*="forma"]'));
+
+        fields.forEach(function(field){
+            field.value = value;
+            field.dispatchEvent(new Event('input', {bubbles:true}));
+            field.dispatchEvent(new Event('change', {bubbles:true}));
+        });
+    }
+
+    function selectVisual(el, sync){
+        if (el.classList.contains('apolo-pay-disabled-v10')) return;
+
+        var method = el.dataset.apoloPayMethod;
+        var g = group(el);
+
+        g.dataset.apoloPayUserSelected = '1';
+        clearGroup(g);
+
+        el.classList.add('apolo-pay-selected-v10');
+        el.setAttribute('aria-pressed', 'true');
+
+        var input = associatedInput(el);
+        if (input) {
+            input.checked = true;
+            input.dispatchEvent(new Event('input', {bubbles:true}));
+            input.dispatchEvent(new Event('change', {bubbles:true}));
+        }
+
+        if (sync && method) syncField(el, method);
+    }
+
+    function parseMoney(text){
+        var raw = String(text || '').replace(/[^0-9,.-]/g, '').replace(/\./g, '').replace(',', '.');
+        var n = parseFloat(raw);
+        return isNaN(n) ? 0 : n;
+    }
+
+    function hasProductSelected(){
+        /*
+         * Detecção por totais comuns.
+         */
+        var totalSelectors = [
+            '#totalVenda', '#valorTotal', '#total', '#subtotal',
+            '.total-venda', '.valor-total', '.pdv-total', '.cart-total',
+            '[data-total-venda]', '[data-total]', '[data-cart-total]'
+        ];
+
+        for (var i = 0; i < totalSelectors.length; i++) {
+            var el = document.querySelector(totalSelectors[i]);
+            if (el && parseMoney(el.textContent || el.value || '') > 0) return true;
+        }
+
+        /*
+         * Detecção por linhas de carrinho.
+         */
+        var rowSelectors = [
+            '#itensVenda tbody tr',
+            '#listaItens tbody tr',
+            '#listaProdutosVenda tbody tr',
+            '#carrinho tbody tr',
+            '#cart tbody tr',
+            '.carrinho tbody tr',
+            '.pdv-cart tbody tr',
+            '.cart tbody tr',
+            '.venda-itens tbody tr',
+            '.itens-venda tbody tr',
+            '[data-cart] tbody tr'
+        ];
+
+        for (var r = 0; r < rowSelectors.length; r++) {
+            var rows = Array.prototype.slice.call(document.querySelectorAll(rowSelectors[r]));
+            var valid = rows.some(function(row){
+                var txt = normalize(row.textContent || '');
+                if (!txt) return false;
+                if (txt.indexOf('nenhum') >= 0 || txt.indexOf('vazio') >= 0 || txt.indexOf('sem produto') >= 0) return false;
+                return txt.length > 3;
+            });
+
+            if (valid) return true;
+        }
+
+        /*
+         * Detecção por input de quantidade com valor positivo no bloco de venda.
+         */
+        var qtyInputs = Array.prototype.slice.call(document.querySelectorAll('input[type="number"]'));
+        var qtyValid = qtyInputs.some(function(input){
+            var nameId = normalize((input.name || '') + ' ' + (input.id || '') + ' ' + (input.className || ''));
+            var near = normalize(input.closest('tr, .item, .produto, .cart-item, .linha, .pdv-item, .venda-item')?.textContent || '');
+
+            var looksQty = (
+                nameId.indexOf('qtd') >= 0 ||
+                nameId.indexOf('quantidade') >= 0 ||
+                near.indexOf('produto') >= 0 ||
+                near.indexOf('subtotal') >= 0 ||
+                near.indexOf('r$') >= 0
+            );
+
+            if (!looksQty) return false;
+
+            var value = parseFloat(String(input.value || '0').replace(',', '.'));
+            return !isNaN(value) && value > 0;
+        });
+
+        if (qtyValid) return true;
+
+        /*
+         * Fallback por botão finalizar habilitado.
+         */
+        var finalizar = Array.prototype.slice.call(document.querySelectorAll('button, a.btn, [role="button"]')).some(function(btn){
+            var t = normalize(btn.textContent || btn.value || '');
+            if (t.indexOf('finalizar') < 0 || t.indexOf('venda') < 0) return false;
+            return !btn.disabled && !btn.classList.contains('disabled') && btn.getAttribute('aria-disabled') !== 'true';
+        });
+
+        return finalizar;
+    }
+
+    function updateProductState(){
+        var hasProduct = hasProductSelected();
+        lastHasProduct = hasProduct;
+
+        document.querySelectorAll('.apolo-pay-v10').forEach(function(opt){
+            opt.classList.toggle('apolo-pay-disabled-v10', !hasProduct);
+            opt.setAttribute('aria-disabled', hasProduct ? 'false' : 'true');
+        });
+
+        if (!hasProduct) {
+            document.querySelectorAll('.apolo-pay-grid-v10, .pdv-pay-grid, #modalFinalizar').forEach(function(g){
+                delete g.dataset.apoloPayUserSelected;
+                clearGroup(g);
+            });
+        }
+    }
+
+    function isMinusButton(el){
+        if (!el || el.nodeType !== 1) return false;
+        var txt = normalize(el.textContent || el.value || el.getAttribute('aria-label') || '');
+        if (txt === '-' || txt === '−' || txt === '–') return true;
+        if (txt.indexOf('remover') >= 0 || txt.indexOf('diminuir') >= 0 || txt.indexOf('menos') >= 0) return true;
+        return false;
+    }
+
+    function isPlusButton(el){
+        if (!el || el.nodeType !== 1) return false;
+        var txt = normalize(el.textContent || el.value || el.getAttribute('aria-label') || '');
+        if (txt === '+' || txt.indexOf('+') >= 0) return true;
+        if (txt.indexOf('adicionar') >= 0 || txt.indexOf('aumentar') >= 0 || txt.indexOf('mais') >= 0) return true;
+        return false;
+    }
+
+    function enhanceQuantityControls(){
+        if (!isPdvRoute()) return;
+
+        document.querySelectorAll('input[type="number"]').forEach(function(input){
+            var nameId = normalize((input.name || '') + ' ' + (input.id || '') + ' ' + (input.className || ''));
+            var near = normalize(input.closest('tr, .item, .produto, .cart-item, .linha')?.textContent || '');
+
+            if (
+                nameId.indexOf('qtd') >= 0 ||
+                nameId.indexOf('quantidade') >= 0 ||
+                near.indexOf('produto') >= 0 ||
+                near.indexOf('subtotal') >= 0 ||
+                near.indexOf('r$') >= 0
+            ) {
+                input.classList.add('apolo-qtd-clean');
+            }
+        });
+
+        document.querySelectorAll('button, .btn, [role="button"]').forEach(function(btn){
+            if (isMinusButton(btn) || isPlusButton(btn)) {
+                btn.classList.add('apolo-qty-fast');
+            }
+        });
+    }
+
+    function stopHold(){
+        if (holdTimer) clearInterval(holdTimer);
+        if (holdStartTimer) clearTimeout(holdStartTimer);
+        if (holdButton) holdButton.classList.remove('apolo-qty-holding');
+
+        holdTimer = null;
+        holdStartTimer = null;
+        holdButton = null;
+    }
+
+    function syntheticClick(btn){
+        if (!btn || btn.disabled) return;
+
+        btn.dataset.apoloSyntheticQty = '1';
+        btn.click();
+
+        setTimeout(function(){
+            delete btn.dataset.apoloSyntheticQty;
+        }, 0);
+    }
+
+    function bind(){
+        /*
+         * Captura: impede usuário de selecionar pagamento enquanto não há produto.
+         */
+        document.addEventListener('click', function(ev){
+            var opt = ev.target.closest && ev.target.closest('.apolo-pay-v10');
+            if (!opt) return;
+
+            updateProductState();
+
+            if (opt.classList.contains('apolo-pay-disabled-v10') || !lastHasProduct) {
+                ev.preventDefault();
+                ev.stopPropagation();
+                if (typeof ev.stopImmediatePropagation === 'function') ev.stopImmediatePropagation();
+                return false;
+            }
+        }, true);
+
+        document.addEventListener('click', function(ev){
+            var opt = ev.target.closest && ev.target.closest('.apolo-pay-v10');
+            if (!opt) return;
+
+            selectVisual(opt, true);
+        }, false);
+
+        document.addEventListener('change', function(){
+            setTimeout(updateProductState, 80);
+            setTimeout(enhanceQuantityControls, 80);
+        }, false);
+
+        document.addEventListener('input', function(){
+            setTimeout(updateProductState, 80);
+        }, false);
+
+        /*
+         * Segurar botão + ou - para repetir rápido.
+         * Funciona com mouse e toque.
+         */
+        document.addEventListener('pointerdown', function(ev){
+            var btn = ev.target.closest && ev.target.closest('.apolo-qty-fast');
+            if (!btn || btn.dataset.apoloSyntheticQty === '1') return;
+
+            stopHold();
+
+            holdButton = btn;
+            btn.classList.add('apolo-qty-holding');
+
+            holdStartTimer = setTimeout(function(){
+                holdTimer = setInterval(function(){
+                    syntheticClick(btn);
+                    setTimeout(updateProductState, 60);
+                }, 85);
+            }, 250);
+        }, false);
+
+        ['pointerup', 'pointercancel', 'mouseleave', 'blur', 'touchend'].forEach(function(evt){
+            document.addEventListener(evt, stopHold, true);
+        });
+    }
+
+    function enhanceAll(){
+        enhancePayments();
+        enhanceQuantityControls();
+        updateProductState();
+    }
+
+    document.addEventListener('DOMContentLoaded', function(){
+        enhanceAll();
+        bind();
+    });
+
+    /*
+     * Verificação leve para liberar/bloquear pagamento conforme carrinho muda.
+     * Não usa MutationObserver e não reescreve DOM; só alterna classe.
+     */
+    setInterval(function(){
+        if (isPdvRoute()) {
+            updateProductState();
+        }
+    }, 600);
+
+    [250, 700, 1200, 2000, 3500, 5000].forEach(function(ms){
+        setTimeout(enhanceAll, ms);
+    });
+
+    document.addEventListener('click', function(ev){
+        var t = normalize(ev.target && ev.target.textContent || '');
+        if (
+            t.indexOf('produto') >= 0 ||
+            t.indexOf('adicionar') >= 0 ||
+            t.indexOf('remover') >= 0 ||
+            t.indexOf('excluir') >= 0 ||
+            t.indexOf('finalizar') >= 0 ||
+            t.indexOf('pagamento') >= 0 ||
+            t === '+' ||
+            t === '-' ||
+            t === '−'
+        ) {
+            setTimeout(enhanceAll, 120);
+            setTimeout(updateProductState, 350);
+            setTimeout(updateProductState, 900);
+        }
+    }, false);
+
+    window.apoloAtualizarCaixaPagamentoQuantidadeV10 = enhanceAll;
+})();
+</script>
+<!-- APOLO_CAIXA_PAGAMENTO_QUANTIDADE_V10_END -->
+
+
+<!-- APOLO_QUANTIDADE_INSTANTANEA_V11_START -->
+<style id="apolo-quantidade-instantanea-v11-style">
+/* =========================================================
+   APOLO - Quantidade instantânea V11
+   ========================================================= */
+
+.apolo-qty-fast-v11,
+.apolo-qty-fast{
+    user-select:none!important;
+    touch-action:none!important;
+    -webkit-tap-highlight-color:transparent!important;
+    transition:transform .07s ease, filter .1s ease!important;
+}
+
+.apolo-qty-fast-v11:active,
+.apolo-qty-fast-v11.apolo-qty-holding-v11,
+.apolo-qty-fast.apolo-qty-holding-v11{
+    transform:scale(.92)!important;
+    filter:brightness(1.10)!important;
+}
+
+/* Remove setas do input number de quantidade */
+body input[type="number"].apolo-qtd-clean,
+body .apolo-qtd-clean input[type="number"],
+body input[type="number"][name*="qtd"],
+body input[type="number"][name*="quantidade"],
+body input[type="number"][id*="qtd"],
+body input[type="number"][id*="quantidade"]{
+    appearance:textfield!important;
+    -moz-appearance:textfield!important;
+    padding-right:8px!important;
+    text-align:center!important;
+    font-variant-numeric:tabular-nums!important;
+}
+
+body input[type="number"].apolo-qtd-clean::-webkit-outer-spin-button,
+body input[type="number"].apolo-qtd-clean::-webkit-inner-spin-button,
+body .apolo-qtd-clean input[type="number"]::-webkit-outer-spin-button,
+body .apolo-qtd-clean input[type="number"]::-webkit-inner-spin-button,
+body input[type="number"][name*="qtd"]::-webkit-outer-spin-button,
+body input[type="number"][name*="qtd"]::-webkit-inner-spin-button,
+body input[type="number"][name*="quantidade"]::-webkit-outer-spin-button,
+body input[type="number"][name*="quantidade"]::-webkit-inner-spin-button,
+body input[type="number"][id*="qtd"]::-webkit-outer-spin-button,
+body input[type="number"][id*="qtd"]::-webkit-inner-spin-button,
+body input[type="number"][id*="quantidade"]::-webkit-outer-spin-button,
+body input[type="number"][id*="quantidade"]::-webkit-inner-spin-button{
+    -webkit-appearance:none!important;
+    margin:0!important;
+}
+</style>
+
+<script id="apolo-quantidade-instantanea-v11-script">
+(function(){
+    if (window.__apoloQuantidadeInstantaneaV11) return;
+    window.__apoloQuantidadeInstantaneaV11 = true;
+
+    var holdTimer = null;
+    var holdButton = null;
+    var holdStarted = false;
+    var holdDelayTimer = null;
+
+    function normalize(s){
+        return String(s || '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/\s+/g, ' ')
+            .trim();
+    }
+
+    function isPdvRoute(){
+        var params = new URLSearchParams(window.location.search);
+        var r = normalize(params.get('url') || window.location.pathname || '');
+        return r.indexOf('pdv') >= 0 || r.indexOf('caixa') >= 0 || r.indexOf('venda') >= 0;
+    }
+
+    function isPlusButton(el){
+        if (!el || el.nodeType !== 1) return false;
+
+        var txt = normalize(el.textContent || el.value || el.getAttribute('aria-label') || el.getAttribute('title') || '');
+        var cls = normalize(el.className || '');
+        var id = normalize(el.id || '');
+
+        if (txt === '+' || txt.indexOf('+') >= 0) return true;
+        if (txt.indexOf('adicionar') >= 0) return true;
+        if (txt.indexOf('aumentar') >= 0) return true;
+        if (txt.indexOf('mais') >= 0) return true;
+        if (cls.indexOf('plus') >= 0 || cls.indexOf('mais') >= 0 || cls.indexOf('add') >= 0) return true;
+        if (id.indexOf('plus') >= 0 || id.indexOf('mais') >= 0 || id.indexOf('add') >= 0) return true;
+
+        return false;
+    }
+
+    function isMinusButton(el){
+        if (!el || el.nodeType !== 1) return false;
+
+        var txt = normalize(el.textContent || el.value || el.getAttribute('aria-label') || el.getAttribute('title') || '');
+        var cls = normalize(el.className || '');
+        var id = normalize(el.id || '');
+
+        if (txt === '-' || txt === '−' || txt === '–') return true;
+        if (txt.indexOf('remover') >= 0) return true;
+        if (txt.indexOf('diminuir') >= 0) return true;
+        if (txt.indexOf('menos') >= 0) return true;
+        if (cls.indexOf('minus') >= 0 || cls.indexOf('menos') >= 0 || cls.indexOf('remove') >= 0 || cls.indexOf('remover') >= 0) return true;
+        if (id.indexOf('minus') >= 0 || id.indexOf('menos') >= 0 || id.indexOf('remove') >= 0 || id.indexOf('remover') >= 0) return true;
+
+        return false;
+    }
+
+    function isQtyButton(el){
+        if (!el || !el.matches) return false;
+
+        if (!el.matches('button, .btn, [role="button"], a')) return false;
+
+        if (!isPlusButton(el) && !isMinusButton(el)) return false;
+
+        /*
+         * Evita pegar botão de adicionar produto ao carrinho que não seja controle de quantidade.
+         * Aceita se estiver perto de input number, produto, quantidade, subtotal ou linha de item.
+         */
+        var near = normalize(el.closest('tr, .item, .produto, .cart-item, .linha, .pdv-item, .venda-item, .quantity, .quantidade, .qtd')?.textContent || '');
+        var parent = el.parentElement;
+        var hasNumberNear = false;
+
+        if (parent && parent.querySelector('input[type="number"], input[name*="qtd"], input[name*="quantidade"], input[id*="qtd"], input[id*="quantidade"]')) {
+            hasNumberNear = true;
+        }
+
+        var container = el.closest('tr, .item, .produto, .cart-item, .linha, .pdv-item, .venda-item, .quantity, .quantidade, .qtd');
+        if (container && container.querySelector('input[type="number"], input[name*="qtd"], input[name*="quantidade"], input[id*="qtd"], input[id*="quantidade"]')) {
+            hasNumberNear = true;
+        }
+
+        if (hasNumberNear) return true;
+
+        if (
+            near.indexOf('qtd') >= 0 ||
+            near.indexOf('quantidade') >= 0 ||
+            near.indexOf('subtotal') >= 0 ||
+            near.indexOf('produto') >= 0 ||
+            near.indexOf('r$') >= 0
+        ) {
+            return true;
+        }
+
+        /*
+         * Último fallback: botões + e - muito curtos dentro do PDV.
+         */
+        var txt = normalize(el.textContent || el.value || '');
+        if ((txt === '+' || txt === '-' || txt === '−') && isPdvRoute()) return true;
+
+        return false;
+    }
+
+    function markButtons(){
+        if (!isPdvRoute()) return;
+
+        document.querySelectorAll('button, .btn, [role="button"], a').forEach(function(btn){
+            if (isQtyButton(btn)) {
+                btn.classList.add('apolo-qty-fast-v11');
+                btn.classList.add('apolo-qty-fast');
+            }
+        });
+
+        document.querySelectorAll('input[type="number"]').forEach(function(input){
+            var nameId = normalize((input.name || '') + ' ' + (input.id || '') + ' ' + (input.className || ''));
+            var near = normalize(input.closest('tr, .item, .produto, .cart-item, .linha, .pdv-item, .venda-item, .quantity, .quantidade, .qtd')?.textContent || '');
+
+            if (
+                nameId.indexOf('qtd') >= 0 ||
+                nameId.indexOf('quantidade') >= 0 ||
+                near.indexOf('produto') >= 0 ||
+                near.indexOf('subtotal') >= 0 ||
+                near.indexOf('r$') >= 0
+            ) {
+                input.classList.add('apolo-qtd-clean');
+            }
+        });
+    }
+
+    function stopHold(){
+        if (holdTimer) clearInterval(holdTimer);
+        if (holdDelayTimer) clearTimeout(holdDelayTimer);
+
+        if (holdButton) {
+            holdButton.classList.remove('apolo-qty-holding-v11');
+            holdButton.classList.remove('apolo-qty-holding');
+        }
+
+        holdTimer = null;
+        holdDelayTimer = null;
+        holdButton = null;
+        holdStarted = false;
+    }
+
+    function triggerButton(btn){
+        if (!btn || btn.disabled) return;
+        if (btn.dataset.apoloSyntheticQtyV11 === '1') return;
+
+        btn.dataset.apoloSyntheticQtyV11 = '1';
+
+        /*
+         * Usa click nativo para preservar a lógica original do sistema.
+         */
+        btn.click();
+
+        setTimeout(function(){
+            delete btn.dataset.apoloSyntheticQtyV11;
+        }, 0);
+    }
+
+    function startHold(btn){
+        stopHold();
+
+        holdButton = btn;
+        holdStarted = false;
+
+        btn.classList.add('apolo-qty-holding-v11');
+        btn.classList.add('apolo-qty-holding');
+
+        /*
+         * Não dispara imediatamente para não duplicar o click normal do primeiro toque.
+         * Começa rápido após 120ms e repete a cada 45ms.
+         */
+        holdDelayTimer = setTimeout(function(){
+            holdStarted = true;
+
+            triggerButton(btn);
+
+            holdTimer = setInterval(function(){
+                triggerButton(btn);
+            }, 45);
+        }, 120);
+    }
+
+    function bind(){
+        /*
+         * Captura antes do script antigo V10 para evitar a repetição lenta antiga.
+         */
+        document.addEventListener('pointerdown', function(ev){
+            var btn = ev.target.closest && ev.target.closest('.apolo-qty-fast-v11, .apolo-qty-fast');
+            if (!btn || !isQtyButton(btn)) return;
+            if (btn.dataset.apoloSyntheticQtyV11 === '1') return;
+
+            ev.stopPropagation();
+            if (typeof ev.stopImmediatePropagation === 'function') ev.stopImmediatePropagation();
+
+            startHold(btn);
+        }, true);
+
+        document.addEventListener('click', function(ev){
+            var btn = ev.target.closest && ev.target.closest('.apolo-qty-fast-v11, .apolo-qty-fast');
+            if (!btn || !isQtyButton(btn)) return;
+
+            /*
+             * Se já iniciou repetição por segurar, evita o click extra ao soltar.
+             */
+            if (holdStarted && btn === holdButton) {
+                ev.preventDefault();
+                ev.stopPropagation();
+                if (typeof ev.stopImmediatePropagation === 'function') ev.stopImmediatePropagation();
+                return false;
+            }
+        }, true);
+
+        ['pointerup', 'pointercancel', 'mouseleave', 'blur', 'touchend', 'mouseup'].forEach(function(evt){
+            document.addEventListener(evt, stopHold, true);
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', function(){
+        markButtons();
+        bind();
+    });
+
+    /*
+     * Rodadas leves para botões renderizados depois.
+     */
+    [200, 600, 1000, 1600, 2500, 4000].forEach(function(ms){
+        setTimeout(markButtons, ms);
+    });
+
+    /*
+     * Atualiza marcação quando usuário mexe no caixa.
+     */
+    document.addEventListener('click', function(ev){
+        var t = normalize(ev.target && ev.target.textContent || '');
+        if (
+            t.indexOf('produto') >= 0 ||
+            t.indexOf('adicionar') >= 0 ||
+            t.indexOf('remover') >= 0 ||
+            t.indexOf('excluir') >= 0 ||
+            t === '+' ||
+            t === '-' ||
+            t === '−'
+        ) {
+            setTimeout(markButtons, 80);
+            setTimeout(markButtons, 350);
+        }
+    }, false);
+
+    window.apoloAtualizarQuantidadeInstantaneaV11 = markButtons;
+})();
+</script>
+<!-- APOLO_QUANTIDADE_INSTANTANEA_V11_END -->
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+/* ========================================================= JF Bebidas - Status dos produtos + hover global interativo ========================================================= */ /* --------------------------------------------------------- 1. Status do produto sem encostar no botão Adicionar
+--------------------------------------------------------- */.pdv-product-card.jf-prod-status-badges,.produto-card.jf-prod-status-badges,.produto-item.jf-prod-status-badges,.card-produto.jf-prod-status-badges,.estoque-card.jf-prod-status-badges { display: flex !important; align-items: center !important; flex-wrap: wrap !important; gap: 7px !important; margin-top: 8px !important; margin-bottom: 14px !important; min-height: 26px !important; line-height: 1 !important;
+} /* Dá respiro quando o status fica logo antes do botão */.pdv-product-card.jf-prod-status-badges +.pdv-add-btn,.pdv-product-card.jf-prod-status-badges + a,.produto-card.jf-prod-status-badges + a,.card-produto.jf-prod-status-badges + a,.estoque-card.jf-prod-status-badges + a { margin-top: 8px !important;
+} /* Se o botão vier depois, garante separação */.pdv-product-card.pdv-add-btn,.produto-card.pdv-add-btn,.card-produto.pdv-add-btn,.estoque-card.pdv-add-btn { margin-top: 10px !important;
+} /* Estoque mais compacto e com separação clara antes do status */.pdv-product-card.pdv-product-stock,.produto-card.pdv-product-stock,.card-produto.pdv-product-stock,.estoque-card.pdv-product-stock { margin-bottom: 4px !important;
+} /* Selos em formato compacto e visualmente confortável */.jf-prod-badge { min-height: 24px !important; height: 24px !important; padding: 0 9px !important; border-radius: 999px !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; font-size: 10px !important; line-height: 1 !important; font-weight: 950 !important; letter-spacing:.035em !important; text-transform: uppercase !important; white-space: nowrap !important; flex: 0 0 auto !important;
+} /* Evita que o status invada a área do botão em cards muito estreitos */.pdv-product-body,.produto-body,.card-produto-body { display: flex !important; flex-direction: column !important;
+}.pdv-product-body.pdv-add-btn,.produto-body.pdv-add-btn,.card-produto-body.pdv-add-btn { width: 100% !important;
+} /* --------------------------------------------------------- 2. Interatividade global profissional
+--------------------------------------------------------- */ /* Transições base */.bx,.cd,.card,.form-card,.pdv-hero-direct,.pdv-left,.pdv-right,.pdv-status-card,.pdv-product-card,.pdv-order-item,.pdv-modal-card,.produto-card,.produto-item,.card-produto,.categoria-card,.usuario-card,.equipe-card,.log-card,.historico-card,.compra-card,.venda-card,.profile-card,.account-card,.minha-conta-card,.senha-card,.jf-type-box,.jf-metric-card,.metric-card,.stat-card,.dashboard-card,.info-card,
+table,
+button,.bs,.btn,.btn-primary,.btn-secondary,.pdv-add-btn,.pdv-secondary-btn,.pdv-final-btn,.nv-links a,.nv-links button,
+input,
+select,
+textarea { transition: transform.16s ease, border-color.16s ease, background-color.16s ease, color.16s ease, box-shadow.16s ease, filter.16s ease, opacity.16s ease !important;
+} /* Cards e blocos sobem levemente */.bx:hover,.cd:hover,.card:hover,.form-card:hover,.pdv-hero-direct:hover,.pdv-left:hover,.pdv-right:hover,.pdv-status-card:hover,.pdv-product-card:hover,.pdv-order-item:hover,.produto-card:hover,.produto-item:hover,.card-produto:hover,.categoria-card:hover,.usuario-card:hover,.equipe-card:hover,.log-card:hover,.historico-card:hover,.compra-card:hover,.venda-card:hover,.profile-card:hover,.account-card:hover,.minha-conta-card:hover,.senha-card:hover,.jf-type-box:hover,.jf-metric-card:hover,.metric-card:hover,.stat-card:hover,.dashboard-card:hover,.info-card:hover { transform: translateY(-2px) !important; border-color: rgba(255,184,0,.45) !important; box-shadow: 0 16px 34px rgba(0,0,0,.10), 0 0 0 3px rgba(255,184,0,.045) !important;
+} /* Botões mais vivos ao passar o mouse */
+button:hover,.bs:hover,.btn:hover,.btn-primary:hover,.btn-secondary:hover,.pdv-add-btn:hover,.pdv-secondary-btn:hover,.pdv-final-btn:hover,.nv-links a:hover,.nv-links button:hover { transform: translateY(-1px) !important; filter: brightness(1.025) saturate(1.04) !important;
+} /* Inputs com interação leve */
+input:hover,
+select:hover,
+textarea:hover { border-color: rgba(255,184,0,.42) !important;
+} input:focus,
+select:focus,
+textarea:focus { transform: none !important; border-color: rgba(255,184,0,.72) !important; box-shadow: 0 0 0 3px rgba(255,184,0,.12), inset 0 1px 0 rgba(255,255,255,.06) !important;
+} /* Tabela: apenas linhas, não a tabela inteira */
+table:hover { transform: none !important;
+} tbody tr { transition: background-color.16s ease, box-shadow.16s ease !important;
+} tbody tr:hover { background: rgba(255,184,0,.045) !important;
+} /* Produto específico: reforça destaque sem exagero */.pdv-product-card:hover.jf-prod-badge,.produto-card:hover.jf-prod-badge,.card-produto:hover.jf-prod-badge { box-shadow: 0 6px 14px rgba(0,0,0,.10) !important;
+} /* Botão adicionar com mais leitura visual */.pdv-add-btn:hover { border-color: rgba(255,184,0,.50) !important; background: rgba(255,184,0,.08) !important;
+} /* Dark: hover um pouco mais evidente */
+body.dark.bx:hover,
+body.dark.cd:hover,
+body.dark.card:hover,
+body.dark.form-card:hover,
+body.dark.pdv-hero-direct:hover,
+body.dark.pdv-left:hover,
+body.dark.pdv-right:hover,
+body.dark.pdv-status-card:hover,
+body.dark.pdv-product-card:hover,
+body.dark.pdv-order-item:hover,
+body.dark.produto-card:hover,
+body.dark.produto-item:hover,
+body.dark.card-produto:hover,
+body.dark.categoria-card:hover,
+body.dark.usuario-card:hover,
+body.dark.equipe-card:hover,
+body.dark.log-card:hover,
+body.dark.historico-card:hover,
+body.dark.compra-card:hover,
+body.dark.venda-card:hover,
+body.dark.profile-card:hover,
+body.dark.account-card:hover,
+body.dark.minha-conta-card:hover,
+body.dark.senha-card:hover,
+body.dark.jf-type-box:hover,
+body.dark.jf-metric-card:hover,
+body.dark.metric-card:hover,
+body.dark.stat-card:hover,
+body.dark.dashboard-card:hover,
+body.dark.info-card:hover { box-shadow: 0 18px 38px rgba(0,0,0,.34), 0 0 0 3px rgba(255,184,0,.055) !important;
+} /* Tema claro: hover mais perceptível */
+body:not(.dark).bx:hover,
+body:not(.dark).cd:hover,
+body:not(.dark).card:hover,
+body:not(.dark).form-card:hover,
+body:not(.dark).pdv-hero-direct:hover,
+body:not(.dark).pdv-left:hover,
+body:not(.dark).pdv-right:hover,
+body:not(.dark).pdv-status-card:hover,
+body:not(.dark).pdv-product-card:hover,
+body:not(.dark).pdv-order-item:hover,
+body:not(.dark).produto-card:hover,
+body:not(.dark).produto-item:hover,
+body:not(.dark).card-produto:hover,
+body:not(.dark).categoria-card:hover,
+body:not(.dark).usuario-card:hover,
+body:not(.dark).equipe-card:hover,
+body:not(.dark).log-card:hover,
+body:not(.dark).historico-card:hover,
+body:not(.dark).compra-card:hover,
+body:not(.dark).venda-card:hover,
+body:not(.dark).profile-card:hover,
+body:not(.dark).account-card:hover,
+body:not(.dark).minha-conta-card:hover,
+body:not(.dark).senha-card:hover,
+body:not(.dark).jf-type-box:hover,
+body:not(.dark).jf-metric-card:hover,
+body:not(.dark).metric-card:hover,
+body:not(.dark).stat-card:hover,
+body:not(.dark).dashboard-card:hover,
+body:not(.dark).info-card:hover { box-shadow: 0 16px 34px rgba(0,0,0,.095), 0 0 0 3px rgba(255,184,0,.055) !important;
+} /* Acessibilidade: reduz animação se o usuário preferir */
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; }.bx:hover,.cd:hover,.card:hover,.form-card:hover,.pdv-hero-direct:hover,.pdv-left:hover,.pdv-right:hover,.pdv-status-card:hover,.pdv-product-card:hover,.pdv-order-item:hover,.produto-card:hover,.produto-item:hover,.card-produto:hover { transform: none !important; }
+}

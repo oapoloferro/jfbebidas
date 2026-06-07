@@ -1,0 +1,18 @@
+{
+    "token": "remover_bloco_auditoria_logs_20260606_225411_4405a96c",
+    "files": {
+        "rodape": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.rodape.remover_bloco_auditoria_logs_20260606_225411_4405a96c.bak"
+        },
+        "view_1": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\auth\\logs.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\logs.php.view_1.remover_bloco_auditoria_logs_20260606_225411_4405a96c.bak"
+        }
+    },
+    "applied_at": "2026-06-06T22:54:11+02:00",
+    "messages": [
+        "Limpeza física em: C:\\xampp\\htdocs\\app\\views\\auth\\logs.php",
+        "Limpeza visual instalada no rodape.php."
+    ]
+}

@@ -1,0 +1,98 @@
+{
+    "script": "apolo_limpar_rodape_pagamento_antigo_v1",
+    "batch": "limpar_rodape_pagamento_antigo_v1_20260607_081413_e2de8033",
+    "created_at": "2026-06-07T08:14:14+02:00",
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\limpar_rodape_pagamento_antigo_v1_20260607_081413_e2de8033\\rodape.php.antes_limpar_pagamento_antigo.bak",
+    "before": {
+        "bytes": 300533,
+        "kb": 293.49,
+        "lines": 8653,
+        "style_blocks": 27,
+        "script_blocks": 30,
+        "link_tags": 1,
+        "apolo_markers": 56,
+        "sha1": "535e4483d63973a0ff3885e41801c27c7b881b3f"
+    },
+    "after": {
+        "bytes": 276231,
+        "kb": 269.76,
+        "lines": 7927,
+        "style_blocks": 21,
+        "script_blocks": 27,
+        "link_tags": 1,
+        "apolo_markers": 44,
+        "sha1": "72089aeb583258b47ba319fa621a6a64b2444c63"
+    },
+    "removed": [
+        {
+            "marker": "APOLO_MODAL_PAGAMENTO_TEXTO_CENTRALIZADO",
+            "line_start_before": 4448,
+            "line_end_before": 4529,
+            "kb_removed": 2.56,
+            "bytes_removed": 2619
+        },
+        {
+            "marker": "APOLO_FORMA_PAGAMENTO_TOPO_ALINHADO_V2",
+            "line_start_before": 5077,
+            "line_end_before": 5325,
+            "kb_removed": 7.92,
+            "bytes_removed": 8112
+        },
+        {
+            "marker": "APOLO_FORMA_PAGAMENTO_ICONE_DISTANCIA_V4",
+            "line_start_before": 5085,
+            "line_end_before": 5269,
+            "kb_removed": 5.6,
+            "bytes_removed": 5733
+        },
+        {
+            "marker": "APOLO_FORMA_PAGAMENTO_DISTANCIA_V5",
+            "line_start_before": 5353,
+            "line_end_before": 5384,
+            "kb_removed": 1.28,
+            "bytes_removed": 1311
+        },
+        {
+            "marker": "APOLO_PAGAMENTO_HOVER_V1",
+            "line_start_before": 5355,
+            "line_end_before": 5431,
+            "kb_removed": 3.09,
+            "bytes_removed": 3162
+        },
+        {
+            "marker": "APOLO_PAGAMENTO_SUBTITULO_SEM_CAIXA_ALTA",
+            "line_start_before": 5357,
+            "line_end_before": 5463,
+            "kb_removed": 3.29,
+            "bytes_removed": 3365
+        }
+    ],
+    "not_found": [],
+    "protected_markers_checked": [
+        "APOLO_CAIXA_FINALIZAR_VENDA_V1",
+        "APOLO_FORMA_PAGAMENTO_ESTILO_NOVO_V4",
+        "APOLO_MODAL_PAGAMENTO_ALINHAMENTO",
+        "APOLO_MODAL_TITULO_ESCURO_BORDAS_PAGAMENTO",
+        "APOLO_MODAL_SEM_ICONE_BORDAS_PAGAMENTO",
+        "APOLO_MODAL_TOTAL_TROCO_BORDAS",
+        "APOLO_MODAL_CLARO_BORDAS_EFEITOS",
+        "APOLO_MODAL_FINALIZAR_MODO_CLARO",
+        "APOLO_PRODUTOS_LAYOUT_ZERO_V4",
+        "APOLO_NOTIFICACOES_SINO_V2",
+        "APOLO_HISTORICO_INSIGHTS_UI",
+        "APOLO_HISTORICO_PAGAMENTO_COLUNA"
+    ],
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "binary": "C:\\xampp\\php\\php.exe",
+        "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apoA2B6.tmp.php"
+    },
+    "changes": [
+        "Removidos microajustes antigos de pagamento/modal.",
+        "Preservados blocos principais de Caixa/PDV, pagamento novo, modal novo, produtos, notificações e histórico.",
+        "Backup completo criado antes da escrita.",
+        "Validação PHP executada após a limpeza."
+    ]
+}

@@ -1,0 +1,10 @@
+[2026-06-06 22:38:42] ERRO headers estoque V4 | Erro durante aplicação. Backups restaurados. Detalhe: Validação falhou em C:\xampp\htdocs\app\views\compra\index.php
+PHP Parse error:  syntax error, unexpected token "<", expecting end of file in C:\xampp\htdocs\app\views\compra\index.php on line 57
+
+Parse error: syntax error, unexpected token "<", expecting end of file in C:\xampp\htdocs\app\views\compra\index.php on line 57
+Errors parsing C:\xampp\htdocs\app\views\compra\index.php
+[2026-06-06 22:38:43] ERRO headers estoque V4 | Erro durante aplicação. Backups restaurados. Detalhe: Validação falhou em C:\xampp\htdocs\app\views\compra\index.php
+PHP Parse error:  syntax error, unexpected token "<", expecting end of file in C:\xampp\htdocs\app\views\compra\index.php on line 57
+
+Parse error: syntax error, unexpected token "<", expecting end of file in C:\xampp\htdocs\app\views\compra\index.php on line 57
+Errors parsing C:\xampp\htdocs\app\views\compra\index.php

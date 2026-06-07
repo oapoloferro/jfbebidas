@@ -1,0 +1,52 @@
+{
+    "script": "apolo_restaurar_headers_paginas_v2",
+    "batch": "headers_paginas_restaurado_v2_20260607_085348_dbddd65c",
+    "created_at": "2026-06-07T08:53:50+02:00",
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\headers_paginas_restaurado_v2_20260607_085348_dbddd65c\\rodape.php.antes_headers_paginas_restaurado_v2.bak",
+    "before": {
+        "bytes": 226725,
+        "kb": 221.41,
+        "lines": 6458,
+        "style_blocks": 17,
+        "script_blocks": 23,
+        "apolo_markers": 36,
+        "has_header_v2": false,
+        "sha1": "e2318dc59615f05bcf10c1bb9da45ddd296978c9"
+    },
+    "after": {
+        "bytes": 237579,
+        "kb": 232.01,
+        "lines": 6769,
+        "style_blocks": 18,
+        "script_blocks": 24,
+        "apolo_markers": 38,
+        "has_header_v2": true,
+        "sha1": "43f8bfdac49579e1a12dc1844bae0b5b798a1919"
+    },
+    "removed_existing_header_v2_blocks": 0,
+    "protected_markers_checked": [
+        "APOLO_PRODUTOS_LAYOUT_ZERO_V4",
+        "APOLO_CAIXA_FINALIZAR_VENDA_V1",
+        "APOLO_FORMA_PAGAMENTO_ESTILO_NOVO_V4",
+        "APOLO_PAGAMENTO_V4_BLOQUEIO_SEM_PRODUTO",
+        "APOLO_NOTIFICACOES_SINO_V2",
+        "APOLO_HISTORICO_INSIGHTS_UI",
+        "APOLO_HISTORICO_PAGAMENTO_COLUNA",
+        "APOLO_MANTER_SESSAO_JS"
+    ],
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "binary": "C:\\xampp\\php\\php.exe",
+        "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apoDFBD.tmp.php"
+    },
+    "changes": [
+        "Restaurado header padronizado para Caixa, Estoque, Histórico, Categorias, Equipe, Logs e Conta.",
+        "Não restaurou o bloco antigo APOLO_HEADERS_ESTOQUE_V7.",
+        "Não alterou controllers, models, banco, topo.php ou views.",
+        "Bloco foi inserido no rodape.php antes de </body>.",
+        "Backup completo criado antes da escrita.",
+        "Validação PHP executada após alteração."
+    ]
+}

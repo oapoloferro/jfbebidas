@@ -1,0 +1,5 @@
+/* ========================================================= JF Bebidas - Histórico: Código sem status ========================================================= */.jf-hist-codigo-cell { vertical-align: middle !important;
+}.jf-hist-codigo-limpo { display: inline-flex !important; align-items: center !important; justify-content: center !important; min-height: 22px !important; padding: 0 8px !important; border-radius: 8px !important; border: 1px solid rgba(255,184,0,.28) !important; background: rgba(255,184,0,.055) !important; color: var(--primary) !important; font-size: 11px !important; font-weight: 900 !important; line-height: 1 !important; letter-spacing:.025em !important; white-space: nowrap !important; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace !important;
+} body:not(.dark).jf-hist-codigo-limpo { background: rgba(255,184,0,.075) !important; border-color: rgba(255,184,0,.34) !important; color: #9a6800 !important;
+}.jf-hist-status-codigo-removido { display: none !important;
+}

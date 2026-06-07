@@ -1,0 +1,81 @@
+{
+    "script": "jf_minha_logo_inline_svg_v4",
+    "batch": "20260607_040956_0b2601cf",
+    "created_at": "2026-06-07T04:09:56+02:00",
+    "files": {
+        "topo": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_jf_logo_inline_v4\\20260607_040956_0b2601cf\\topo.php.topo.bak"
+        },
+        "rodape": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_jf_logo_inline_v4\\20260607_040956_0b2601cf\\rodape.php.rodape.bak"
+        },
+        "login": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\auth\\login.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_jf_logo_inline_v4\\20260607_040956_0b2601cf\\login.php.login.bak"
+        }
+    },
+    "assets": {
+        "logo_jf_bebidas": {
+            "target": "C:\\xampp\\htdocs\\assets\\img\\logo-jf-bebidas.svg",
+            "existed": true,
+            "backup": "C:\\xampp\\htdocs\\_backups_jf_logo_inline_v4\\20260607_040956_0b2601cf\\logo-jf-bebidas.svg.logo_jf_bebidas.bak",
+            "created_or_updated": true
+        },
+        "logo_horizontal": {
+            "target": "C:\\xampp\\htdocs\\assets\\img\\logo-horizontal.svg",
+            "existed": true,
+            "backup": "C:\\xampp\\htdocs\\_backups_jf_logo_inline_v4\\20260607_040956_0b2601cf\\logo-horizontal.svg.logo_horizontal.bak",
+            "created_or_updated": true
+        }
+    },
+    "stats": {
+        "topo": {
+            "marked_blocks_removed_0": 0,
+            "marked_blocks_removed_1": 0,
+            "marked_blocks_removed_2": 1,
+            "marked_blocks_removed_3": 1,
+            "marked_blocks_removed_4": 0,
+            "marked_blocks_removed_5": 0,
+            "marked_blocks_removed_6": 0,
+            "marked_blocks_removed_7": 0,
+            "topbar_logo_blocks_removed_0": 0,
+            "topbar_logo_blocks_removed_1": 0,
+            "css_inserted": 1,
+            "logo_inserted_after_header": 1
+        },
+        "rodape": {
+            "marked_blocks_removed_0": 0,
+            "marked_blocks_removed_1": 0,
+            "marked_blocks_removed_2": 0,
+            "marked_blocks_removed_3": 0,
+            "marked_blocks_removed_4": 1,
+            "marked_blocks_removed_5": 0,
+            "marked_blocks_removed_6": 0,
+            "marked_blocks_removed_7": 0,
+            "js_guard_inserted": 1
+        },
+        "login": {
+            "login_logo_cache_buster": 0
+        }
+    },
+    "validations": {
+        "topo": {
+            "ok": true,
+            "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\jf_F9CC.tmp.php"
+        },
+        "rodape": {
+            "ok": true,
+            "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\jf_FB34.tmp.php"
+        },
+        "login": {
+            "ok": true,
+            "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\jf_FD97.tmp.php"
+        }
+    },
+    "messages": [
+        "logo-jf-bebidas.svg: gravado com o SVG enviado por você.",
+        "logo-horizontal.svg: gravado com o SVG enviado por você."
+    ]
+}

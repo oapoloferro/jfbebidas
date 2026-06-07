@@ -1,0 +1,1122 @@
+</main>
+
+<style id="apolo-rodape-corrigir-efeitos-style">
+/* =========================================================
+   APOLO - Rodapé correção de efeitos
+   Mantém hover das caixas e remove fundo amarelo decorativo.
+   ========================================================= */
+
+.apolo-admin-footer{
+    --apolo-footer-card-bg:
+        linear-gradient(180deg, rgba(255,255,255,.040), rgba(255,255,255,.014));
+    --apolo-footer-card-border: rgba(255,255,255,.09);
+    --apolo-footer-card-shadow:
+        inset 0 1px 0 rgba(255,255,255,.045),
+        0 14px 32px rgba(0,0,0,.10);
+
+    position:relative;
+    margin-top:64px;
+    padding:72px 22px 44px;
+    border-top:1px solid rgba(255,255,255,.12);
+    background:
+        linear-gradient(180deg, rgba(255,255,255,.026), rgba(255,255,255,.010)),
+        #111;
+    color:#f5f5f5;
+    font-family:'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    overflow:hidden;
+}
+
+body:not(.dark) .apolo-admin-footer{
+    --apolo-footer-card-bg:
+        rgba(255,255,255,.84);
+    --apolo-footer-card-border: rgba(17,24,39,.10);
+    --apolo-footer-card-shadow:
+        inset 0 1px 0 rgba(255,255,255,.86),
+        0 12px 28px rgba(17,24,39,.045);
+
+    border-top-color:rgba(17,24,39,.12);
+    background:linear-gradient(180deg, #fff, #f7f7f7);
+    color:#202020;
+}
+
+.apolo-admin-footer::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+    height:1px;
+    background:linear-gradient(90deg, transparent, rgba(255,255,255,.18), transparent);
+    pointer-events:none;
+}
+
+body:not(.dark) .apolo-admin-footer::before{
+    background:linear-gradient(90deg, transparent, rgba(17,24,39,.15), transparent);
+}
+
+/* Remove o amarelado de fundo decorativo */
+.apolo-admin-footer::after{
+    content:none!important;
+    display:none!important;
+}
+
+.apolo-footer-shell{
+    position:relative;
+    z-index:2;
+    max-width:1180px;
+    margin:0 auto;
+}
+
+.apolo-footer-grid{
+    display:grid;
+    grid-template-columns:1fr 1.12fr 1fr;
+    gap:18px;
+    align-items:stretch;
+}
+
+.apolo-footer-card,
+.apolo-footer-bottom-panel{
+    border-radius:22px;
+    border:1px solid var(--apolo-footer-card-border);
+    background:var(--apolo-footer-card-bg);
+    box-shadow:var(--apolo-footer-card-shadow);
+    position:relative;
+    overflow:hidden;
+}
+
+/* Efeito de hover das caixas restaurado */
+.apolo-footer-card::before,
+.apolo-footer-bottom-panel::before{
+    content:"";
+    position:absolute;
+    top:-45%;
+    left:-70%;
+    width:52%;
+    height:190%;
+    transform:rotate(18deg);
+    background:linear-gradient(90deg, transparent, rgba(255,255,255,.070), transparent);
+    opacity:0;
+    transition:left .55s ease, opacity .25s ease;
+    pointer-events:none;
+}
+
+.apolo-footer-card:hover::before,
+.apolo-footer-bottom-panel:hover::before{
+    left:125%;
+    opacity:1;
+}
+
+.apolo-footer-card:hover,
+.apolo-footer-bottom-panel:hover{
+    transform:translateY(-2px)!important;
+    border-color:rgba(255,184,0,.28)!important;
+    box-shadow:
+        0 18px 38px rgba(0,0,0,.15),
+        inset 0 1px 0 rgba(255,255,255,.05)!important;
+}
+
+body:not(.dark) .apolo-footer-card:hover,
+body:not(.dark) .apolo-footer-bottom-panel:hover{
+    border-color:rgba(255,184,0,.34)!important;
+    box-shadow:
+        0 18px 38px rgba(17,24,39,.07),
+        inset 0 1px 0 rgba(255,255,255,.86)!important;
+}
+
+.apolo-footer-card{
+    min-height:142px;
+    padding:28px 24px 24px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    text-align:center;
+    transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+
+.apolo-footer-title{
+    margin:0;
+    color:var(--primary, #FFB800);
+    font-size:16px;
+    line-height:1.12;
+    font-weight:900;
+    letter-spacing:-.015em;
+    text-align:center;
+}
+
+.apolo-footer-text{
+    margin:0;
+    max-width:390px;
+    color:rgba(255,255,255,.68);
+    font-size:12px;
+    line-height:1.46;
+    font-weight:600;
+    text-align:center;
+}
+
+body:not(.dark) .apolo-footer-text{
+    color:rgba(32,32,32,.68);
+}
+
+.apolo-footer-kicker{
+    margin:0 0 1px;
+    color:rgba(255,255,255,.46);
+    font-size:9.5px;
+    line-height:1;
+    font-weight:900;
+    text-transform:uppercase;
+    letter-spacing:.09em;
+    text-align:center;
+}
+
+body:not(.dark) .apolo-footer-kicker{
+    color:rgba(32,32,32,.48);
+}
+
+.apolo-footer-cnpj{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+    margin:3px 0 0;
+    padding:6px 11px;
+    border-radius:999px;
+    border:1px solid rgba(255,255,255,.08);
+    background:rgba(255,255,255,.025);
+    color:rgba(255,255,255,.58);
+    font-size:10.8px;
+    line-height:1.2;
+    font-weight:700;
+    text-align:center;
+}
+
+body:not(.dark) .apolo-footer-cnpj{
+    color:rgba(32,32,32,.58);
+    border-color:rgba(17,24,39,.10);
+    background:rgba(255,255,255,.58);
+}
+
+.apolo-footer-cnpj svg{
+    width:12px;
+    height:12px;
+    min-width:12px;
+    display:block;
+    stroke:currentColor;
+}
+
+.apolo-footer-instagram{
+    position:relative;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+    font-size:17px;
+    line-height:1.12;
+    font-weight:950;
+    letter-spacing:-.018em;
+    text-decoration:none;
+    background:linear-gradient(90deg, #FFB800 0%, #FFE08A 24%, #FFFFFF 42%, #FFB800 62%, #D89200 82%, #FFB800 100%);
+    background-size:260% 100%;
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    color:transparent;
+    animation:apoloFooterGradientMove 4.2s ease-in-out infinite;
+    filter:drop-shadow(0 0 12px rgba(255,184,0,.12));
+}
+
+.apolo-footer-instagram::after{
+    content:"↗";
+    font-size:11px;
+    line-height:1;
+    font-weight:950;
+    opacity:.88;
+    background:linear-gradient(90deg, #FFB800, #FFFFFF, #FFB800);
+    background-size:220% 100%;
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    color:transparent;
+    animation:apoloFooterGradientMove 4.2s ease-in-out infinite;
+    transform:translateY(-1px);
+}
+
+.apolo-footer-bottom-panel{
+    margin:18px 0 0;
+    padding:18px 20px 16px;
+    transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+
+.apolo-footer-badges{
+    position:relative;
+    z-index:2;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:9px;
+    margin:0 auto;
+}
+
+.apolo-footer-badge{
+    min-height:30px;
+    padding:0 12px;
+    border-radius:999px;
+    border:1px solid rgba(255,184,0,.30);
+    background:rgba(255,184,0,.08);
+    color:var(--primary, #FFB800);
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:7px;
+    font-size:9.8px;
+    line-height:1;
+    font-weight:900;
+    text-transform:uppercase;
+    letter-spacing:.025em;
+}
+
+body:not(.dark) .apolo-footer-badge{
+    background:rgba(255,184,0,.11);
+    border-color:rgba(255,184,0,.38);
+    color:#c28700;
+}
+
+.apolo-footer-badge svg{
+    width:13px;
+    height:13px;
+    min-width:13px;
+    display:block;
+    stroke:currentColor;
+}
+
+.apolo-footer-line{
+    position:relative;
+    z-index:2;
+    width:min(100%, 820px);
+    height:1px;
+    margin:16px auto 0;
+    background:linear-gradient(90deg, transparent, rgba(255,255,255,.12), transparent);
+}
+
+body:not(.dark) .apolo-footer-line{
+    background:linear-gradient(90deg, transparent, rgba(17,24,39,.12), transparent);
+}
+
+.apolo-footer-signature,
+.apolo-footer-bottom-copy{
+    position:relative;
+    z-index:2;
+    margin:12px 0 0;
+    text-align:center;
+    color:rgba(255,255,255,.34);
+    font-size:9.8px;
+    line-height:1.35;
+    font-weight:600;
+    letter-spacing:.03em;
+}
+
+.apolo-footer-bottom-copy{
+    margin-top:10px;
+    color:rgba(255,255,255,.42);
+}
+
+body:not(.dark) .apolo-footer-signature,
+body:not(.dark) .apolo-footer-bottom-copy{
+    color:rgba(17,24,39,.38);
+}
+
+body:not(.dark) .apolo-footer-bottom-copy{
+    color:rgba(17,24,39,.46);
+}
+
+@keyframes apoloFooterGradientMove{
+    0%{ background-position:0% 50%; }
+    50%{ background-position:100% 50%; }
+    100%{ background-position:0% 50%; }
+}
+
+@media(max-width:950px){
+    .apolo-admin-footer{
+        padding-top:46px;
+    }
+
+    .apolo-footer-grid{
+        grid-template-columns:1fr;
+        gap:14px;
+    }
+
+    .apolo-footer-card{
+        min-height:auto;
+        padding:22px 18px;
+    }
+}
+
+@media(max-width:560px){
+    .apolo-admin-footer{
+        margin-top:42px;
+        padding:40px 16px 40px;
+    }
+
+    .apolo-footer-instagram{
+        font-size:16px;
+    }
+
+    .apolo-footer-badge{
+        width:100%;
+        max-width:270px;
+    }
+}
+</style>
+
+<footer class="apolo-admin-footer">
+    <div class="apolo-footer-shell">
+        <div class="apolo-footer-grid">
+            <section class="apolo-footer-card">
+                <h3 class="apolo-footer-title">JF Bebidas</h3>
+                <p class="apolo-footer-cnpj">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M7 9h10"></path><path d="M7 13h6"></path><path d="M16 17h1"></path></svg>
+                    CNPJ: 66.948.798/0001-06
+                </p>
+            </section>
+
+            <section class="apolo-footer-card">
+                <h3 class="apolo-footer-title">Painel Administrativo</h3>
+                <p class="apolo-footer-text">Controle de estoque, vendas, equipe e operação de caixa.</p>
+            </section>
+
+            <section class="apolo-footer-card">
+                <span class="apolo-footer-kicker">Desenvolvimento</span>
+                <h3 class="apolo-footer-title">
+                    <a href="https://www.instagram.com/sf_apolo/" target="_blank" rel="noopener noreferrer" class="apolo-footer-instagram">Apolo Ferro</a>
+                </h3>
+                <p class="apolo-footer-text">Interface, estrutura e experiência do sistema.</p>
+            </section>
+        </div>
+
+        <div class="apolo-footer-bottom-panel">
+            <div class="apolo-footer-badges">
+                <span class="apolo-footer-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5l-8-3z"></path><path d="m9 12 2 2 4-5"></path></svg>
+                    Ambiente seguro
+                </span>
+                <span class="apolo-footer-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"></path><path d="M7 15l4-4 3 3 5-6"></path></svg>
+                    Gestão inteligente
+                </span>
+                <span class="apolo-footer-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+                    Controle em tempo real
+                </span>
+            </div>
+
+            <div class="apolo-footer-line"></div>
+            <p class="apolo-footer-bottom-copy">© 2026 • Todos os direitos reservados</p>
+            <p class="apolo-footer-signature">JF Bebidas • Painel Administrativo • Desenvolvimento Apolo Ferro</p>
+        </div>
+    </div>
+</footer>
+
+<script src="<?php echo rtrim((string)BASE_URL, '/'); ?>/assets/js/jf-admin-correcao-sem-duplicacoes.js?v=<?php echo @filemtime(APP_PATH . '/assets/js/jf-admin-correcao-sem-duplicacoes.js') ?: time(); ?>"></script>
+
+<?php /* JF refino Caixa/PDV + bordas tema claro */ ?>
+<link rel="stylesheet" href="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/css/jf-caixa-refino-leve-global.css?v=<?php echo @filemtime(APP_PATH . "/assets/css/jf-caixa-refino-leve-global.css") ?: time(); ?>">
+<script src="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/js/jf-caixa-refino-leve-global.js?v=<?php echo @filemtime(APP_PATH . "/assets/js/jf-caixa-refino-leve-global.js") ?: time(); ?>"></script>
+
+
+<?php /* JF sessão robusta + Histórico/MEI final */ ?>
+<script src="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/js/jf-sessao-final.js?v=<?php echo @filemtime(APP_PATH . "/assets/js/jf-sessao-final.js") ?: time(); ?>"></script>
+<script src="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/js/jf-historico-mei-final.js?v=<?php echo @filemtime(APP_PATH . "/assets/js/jf-historico-mei-final.js") ?: time(); ?>"></script>
+
+
+<!-- JF_SESSAO_FUNCIONAL_START -->
+<?php if (class_exists("Auth") && method_exists("Auth", "logado") && Auth::logado()): ?>
+<script>
+window.JF_SESSION = {
+    expiraEm: <?php echo method_exists("Auth", "timestampExpiracao") ? (int)Auth::timestampExpiracao() : 0; ?>,
+    restante: <?php echo method_exists("Auth", "segundosRestantes") ? (int)Auth::segundosRestantes() : 0; ?>,
+    logoutUrl: "<?php echo htmlspecialchars(function_exists("linkRota") ? linkRota("auth", "logout", ["motivo" => "sessao_expirada"]) : (rtrim((string)BASE_URL, "/") . "/index.php?url=auth/logout&motivo=sessao_expirada"), ENT_QUOTES, "UTF-8"); ?>",
+    avisarEm: 300
+};
+</script>
+<script src="<?php echo rtrim((string)BASE_URL, "/"); ?>/assets/js/jf-sessao.js?v=<?php echo @filemtime(APP_PATH . "/assets/js/jf-sessao.js") ?: time(); ?>"></script>
+<?php endif; ?>
+<!-- JF_SESSAO_FUNCIONAL_END -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- APOLO_MANTER_SESSAO_JS_START -->
+<script id="apolo-manter-sessao-fix">
+(function(){
+    if (window.__apoloManterSessaoFix) return;
+    window.__apoloManterSessaoFix = true;
+
+    function normalizarTexto(s) {
+        return String(s || '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/\s+/g, ' ')
+            .trim();
+    }
+
+    function isBotaoManterSessao(elemento) {
+        if (!elemento || !elemento.closest) return false;
+
+        var botao = elemento.closest('button, a, [role="button"], input[type="button"], input[type="submit"]');
+        if (!botao) return false;
+
+        var texto = normalizarTexto(botao.textContent || botao.value || botao.getAttribute('aria-label') || '');
+
+        return (
+            texto.indexOf('manter sessao') >= 0 ||
+            texto.indexOf('renovar sessao') >= 0 ||
+            texto.indexOf('continuar sessao') >= 0
+        );
+    }
+
+    function urlRenovarSessao() {
+        var url = new URL(window.location.href);
+        url.searchParams.set('_apolo_renovar_sessao', '1');
+        url.searchParams.set('_apolo_ts', String(Date.now()));
+        return url.toString();
+    }
+
+    function renovarSessaoAgora(evento) {
+        if (evento) {
+            evento.preventDefault();
+            evento.stopPropagation();
+
+            if (typeof evento.stopImmediatePropagation === 'function') {
+                evento.stopImmediatePropagation();
+            }
+        }
+
+        window.location.href = urlRenovarSessao();
+    }
+
+    document.addEventListener('click', function(evento){
+        if (isBotaoManterSessao(evento.target)) {
+            renovarSessaoAgora(evento);
+        }
+    }, true);
+
+    document.addEventListener('keydown', function(evento){
+        if ((evento.key === 'Enter' || evento.key === ' ') && isBotaoManterSessao(evento.target)) {
+            renovarSessaoAgora(evento);
+        }
+    }, true);
+
+    window.apoloRenovarSessaoAgora = renovarSessaoAgora;
+})();
+</script>
+<!-- APOLO_MANTER_SESSAO_JS_END -->
+
+
+
+
+
+<!-- APOLO_NOTIFICACOES_UI_START -->
+<style id="apolo-notificacoes-ui-style">
+.apolo-notif-wrap{
+    position:fixed;
+    right:22px;
+    top:22px;
+    z-index:999999;
+    display:grid;
+    gap:12px;
+    width:min(390px, calc(100vw - 32px));
+    pointer-events:none;
+}
+.apolo-notif-card{
+    pointer-events:auto;
+    border-radius:24px;
+    border:1px solid rgba(255,255,255,.10);
+    background:
+        radial-gradient(circle at top left, rgba(34,197,94,.16), transparent 36%),
+        linear-gradient(180deg, rgba(24,24,24,.98), rgba(12,12,12,.97));
+    box-shadow:0 30px 90px rgba(0,0,0,.42);
+    color:#fff;
+    padding:18px 18px;
+    display:grid;
+    grid-template-columns:54px minmax(0,1fr);
+    gap:14px;
+    align-items:center;
+    transform:translateX(18px);
+    opacity:0;
+    animation:apoloNotifIn .34s ease forwards;
+    overflow:hidden;
+    position:relative;
+}
+.apolo-notif-card::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+    background:linear-gradient(135deg, rgba(255,255,255,.05), transparent 42%);
+}
+.apolo-notif-icon{
+    position:relative;
+    z-index:1;
+    width:54px;
+    height:54px;
+    border-radius:999px;
+    display:grid;
+    place-items:center;
+    background:linear-gradient(180deg, #28d76b, #16a34a);
+    box-shadow:0 14px 32px rgba(34,197,94,.30), inset 0 1px 0 rgba(255,255,255,.22);
+}
+.apolo-notif-icon svg{
+    width:27px;
+    height:27px;
+    fill:none;
+    stroke:#fff;
+    stroke-width:2.7;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+}
+.apolo-notif-body{
+    position:relative;
+    z-index:1;
+    min-width:0;
+}
+.apolo-notif-title{
+    margin:0 0 4px;
+    font-family:'Inter', system-ui, sans-serif;
+    font-size:15px;
+    line-height:1.15;
+    font-weight:950;
+    letter-spacing:-.015em;
+}
+.apolo-notif-message{
+    margin:0;
+    color:rgba(255,255,255,.78);
+    font-family:'Inter', system-ui, sans-serif;
+    font-size:12px;
+    line-height:1.42;
+    font-weight:650;
+}
+.apolo-notif-card.apolo-notif-login_failed,
+.apolo-notif-card.apolo-notif-estoque_zero,
+.apolo-notif-card.apolo-notif-produto_sem_preco{
+    background:
+        radial-gradient(circle at top left, rgba(239,68,68,.17), transparent 36%),
+        linear-gradient(180deg, rgba(24,24,24,.98), rgba(12,12,12,.97));
+}
+.apolo-notif-card.apolo-notif-login_failed .apolo-notif-icon,
+.apolo-notif-card.apolo-notif-estoque_zero .apolo-notif-icon,
+.apolo-notif-card.apolo-notif-produto_sem_preco .apolo-notif-icon{
+    background:linear-gradient(180deg, #f87171, #dc2626);
+    box-shadow:0 14px 32px rgba(239,68,68,.28), inset 0 1px 0 rgba(255,255,255,.22);
+}
+.apolo-notif-card.apolo-notif-produto .apolo-notif-icon,
+.apolo-notif-card.apolo-notif-categoria .apolo-notif-icon,
+.apolo-notif-card.apolo-notif-estoque_baixo .apolo-notif-icon,
+.apolo-notif-card.apolo-notif-meta_vendas .apolo-notif-icon,
+.apolo-notif-card.apolo-notif-desconto .apolo-notif-icon{
+    background:linear-gradient(180deg, #ffca2c, #e0a000);
+    box-shadow:0 14px 32px rgba(255,184,0,.26), inset 0 1px 0 rgba(255,255,255,.22);
+}
+.apolo-notif-card.apolo-notif-usuario_online .apolo-notif-icon,
+.apolo-notif-card.apolo-notif-usuario_offline .apolo-notif-icon,
+.apolo-notif-card.apolo-notif-resumo_dia .apolo-notif-icon{
+    background:linear-gradient(180deg, #60a5fa, #2563eb);
+    box-shadow:0 14px 32px rgba(37,99,235,.25), inset 0 1px 0 rgba(255,255,255,.22);
+}
+.apolo-notif-close{
+    position:absolute;
+    top:8px;
+    right:10px;
+    z-index:2;
+    border:0;
+    background:transparent;
+    color:rgba(255,255,255,.58);
+    font-size:18px;
+    line-height:1;
+    cursor:pointer;
+}
+@keyframes apoloNotifIn{
+    to{transform:translateX(0);opacity:1;}
+}
+@keyframes apoloNotifOut{
+    to{transform:translateX(18px);opacity:0;}
+}
+@media(max-width:600px){
+    .apolo-notif-wrap{
+        right:16px;
+        left:16px;
+        width:auto;
+    }
+}
+</style>
+
+<script id="apolo-notificacoes-ui-script">
+(function(){
+    if (window.__apoloNotificacoesPainel) return;
+    window.__apoloNotificacoesPainel = true;
+
+    var pollingAtivo = false;
+
+    function svg(type){
+        if (type === 'login_failed' || type === 'estoque_zero' || type === 'produto_sem_preco') {
+            return '<svg viewBox="0 0 24 24"><path d="M12 9v4"></path><path d="M12 17h.01"></path><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path></svg>';
+        }
+
+        if (type === 'produto' || type === 'categoria' || type === 'estoque_baixo' || type === 'meta_vendas' || type === 'desconto') {
+            return '<svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg>';
+        }
+
+        if (type === 'usuario_online' || type === 'usuario_offline') {
+            return '<svg viewBox="0 0 24 24"><path d="M20 21a8 8 0 0 0-16 0"></path><circle cx="12" cy="7" r="4"></circle></svg>';
+        }
+
+        if (type === 'resumo_dia') {
+            return '<svg viewBox="0 0 24 24"><path d="M3 3v18h18"></path><path d="M7 15l4-4 3 3 5-6"></path></svg>';
+        }
+
+        return '<svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg>';
+    }
+
+    function wrap(){
+        var el = document.getElementById('apoloNotifWrap');
+        if (el) return el;
+
+        el = document.createElement('div');
+        el.id = 'apoloNotifWrap';
+        el.className = 'apolo-notif-wrap';
+        document.body.appendChild(el);
+        return el;
+    }
+
+    function mostrar(n){
+        if (!n || !n.title) return;
+
+        var card = document.createElement('div');
+        var type = String(n.type || 'info');
+
+        card.className = 'apolo-notif-card apolo-notif-' + type;
+        card.innerHTML =
+            '<button type="button" class="apolo-notif-close" aria-label="Fechar">×</button>' +
+            '<div class="apolo-notif-icon">' + svg(type) + '</div>' +
+            '<div class="apolo-notif-body">' +
+                '<h3 class="apolo-notif-title"></h3>' +
+                '<p class="apolo-notif-message"></p>' +
+            '</div>';
+
+        card.querySelector('.apolo-notif-title').textContent = n.title || '';
+        card.querySelector('.apolo-notif-message').textContent = n.message || '';
+
+        card.querySelector('.apolo-notif-close').addEventListener('click', function(){
+            remover(card);
+        });
+
+        wrap().prepend(card);
+
+        setTimeout(function(){
+            remover(card);
+        }, type === 'login_failed' ? 8000 : 5600);
+    }
+
+    function remover(card){
+        if (!card || card.dataset.saindo === '1') return;
+        card.dataset.saindo = '1';
+        card.style.animation = 'apoloNotifOut .24s ease forwards';
+        setTimeout(function(){
+            if (card.parentNode) card.parentNode.removeChild(card);
+        }, 260);
+    }
+
+    function endpointUrl(){
+        var url = new URL(window.location.href);
+        url.searchParams.set('apolo_notificacoes', '1');
+        url.searchParams.set('_', String(Date.now()));
+        return url.toString();
+    }
+
+    function poll(){
+        if (pollingAtivo) return;
+        pollingAtivo = true;
+
+        fetch(endpointUrl(), {
+            method:'GET',
+            credentials:'same-origin',
+            cache:'no-store',
+            headers:{'Accept':'application/json'}
+        })
+        .then(function(r){ return r.json(); })
+        .then(function(data){
+            if (!data || !data.ok || !Array.isArray(data.notifications)) return;
+            data.notifications.forEach(mostrar);
+        })
+        .catch(function(){})
+        .finally(function(){
+            pollingAtivo = false;
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', function(){
+        poll();
+        setInterval(poll, 7000);
+    });
+})();
+</script>
+<!-- APOLO_NOTIFICACOES_UI_END -->
+
+
+<!-- APOLO_HEADERS_ESTOQUE_V5_START -->
+<style id="apolo-headers-estoque-v5-style">
+/* =========================================================
+   APOLO - Headers modelo Estoque V5
+   Aplicação via rodapé, sem mexer nas views internas.
+   ========================================================= */
+
+.apolo-estoque-model-hero{
+    width:100%!important;
+    min-height:126px!important;
+    margin:0 0 22px!important;
+    padding:24px 26px!important;
+    border-radius:22px!important;
+    border:1px solid rgba(255,255,255,.09)!important;
+    background:var(--cd, #171717)!important;
+    color:var(--tx, #f4f4f5)!important;
+    box-shadow:0 14px 34px rgba(0,0,0,.16)!important;
+    display:flex!important;
+    align-items:center!important;
+    gap:18px!important;
+    overflow:hidden!important;
+    font-family:'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif!important;
+}
+
+body:not(.dark) .apolo-estoque-model-hero{
+    border-color:rgba(17,24,39,.10)!important;
+    background:#ffffff!important;
+    color:#202020!important;
+    box-shadow:0 12px 28px rgba(17,24,39,.055)!important;
+}
+
+.apolo-estoque-model-icon{
+    width:58px!important;
+    height:58px!important;
+    min-width:58px!important;
+    border-radius:18px!important;
+    display:inline-flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    color:var(--primary, #ffb800)!important;
+    background:rgba(255,184,0,.085)!important;
+    border:1px solid rgba(255,184,0,.30)!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.045)!important;
+}
+
+body:not(.dark) .apolo-estoque-model-icon{
+    background:rgba(255,184,0,.10)!important;
+    border-color:rgba(255,184,0,.36)!important;
+    color:#c28700!important;
+}
+
+.apolo-estoque-model-icon svg{
+    width:28px!important;
+    height:28px!important;
+    display:block!important;
+    stroke:currentColor!important;
+}
+
+.apolo-estoque-model-content{
+    min-width:0!important;
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:flex-start!important;
+    justify-content:center!important;
+    gap:6px!important;
+}
+
+.apolo-estoque-model-content h1{
+    margin:0!important;
+    padding:0!important;
+    color:var(--tx, #f4f4f5)!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:26px!important;
+    line-height:1.06!important;
+    font-weight:950!important;
+    letter-spacing:-.035em!important;
+}
+
+body:not(.dark) .apolo-estoque-model-content h1{
+    color:#202020!important;
+}
+
+.apolo-estoque-model-content p{
+    margin:0!important;
+    max-width:760px!important;
+    color:var(--tx-soft, rgba(255,255,255,.68))!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:13px!important;
+    line-height:1.42!important;
+    font-weight:650!important;
+}
+
+body:not(.dark) .apolo-estoque-model-content p{
+    color:rgba(32,32,32,.66)!important;
+}
+
+.apolo-estoque-model-content span{
+    min-height:25px!important;
+    padding:0 11px!important;
+    border-radius:999px!important;
+    border:1px solid rgba(255,184,0,.28)!important;
+    background:rgba(255,184,0,.08)!important;
+    color:var(--primary, #ffb800)!important;
+    display:inline-flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    font-family:'Inter', system-ui, sans-serif!important;
+    font-size:10px!important;
+    line-height:1!important;
+    font-weight:900!important;
+    text-transform:uppercase!important;
+    letter-spacing:.045em!important;
+}
+
+body:not(.dark) .apolo-estoque-model-content span{
+    background:rgba(255,184,0,.10)!important;
+    color:#b98200!important;
+}
+
+.apolo-header-antigo-oculto{
+    display:none!important;
+}
+
+@media(max-width:720px){
+    .apolo-estoque-model-hero{
+        min-height:auto!important;
+        padding:20px 18px!important;
+        border-radius:18px!important;
+        align-items:flex-start!important;
+        gap:14px!important;
+    }
+
+    .apolo-estoque-model-icon{
+        width:48px!important;
+        height:48px!important;
+        min-width:48px!important;
+        border-radius:16px!important;
+    }
+
+    .apolo-estoque-model-icon svg{
+        width:24px!important;
+        height:24px!important;
+    }
+
+    .apolo-estoque-model-content h1{
+        font-size:22px!important;
+    }
+
+    .apolo-estoque-model-content p{
+        font-size:12px!important;
+    }
+}
+</style>
+
+<script id="apolo-headers-estoque-v5-script">
+(function(){
+    if (window.__apoloHeadersEstoqueV5) return;
+    window.__apoloHeadersEstoqueV5 = true;
+
+    var pages = {
+        historico: {
+            title: 'Histórico',
+            description: 'Consulta de vendas, relatórios, movimentações e registros operacionais.',
+            label: 'Painel administrativo',
+            icon: 'history'
+        },
+        categorias: {
+            title: 'Categorias',
+            description: 'Gestão de grupos, classificações e organização dos produtos.',
+            label: 'Painel administrativo',
+            icon: 'category'
+        },
+        equipe: {
+            title: 'Equipe',
+            description: 'Gestão de usuários, níveis de acesso e membros cadastrados.',
+            label: 'Painel administrativo',
+            icon: 'team'
+        },
+        logs: {
+            title: 'Logs',
+            description: 'Acompanhamento de acessos, ações do sistema e eventos administrativos.',
+            label: 'Painel administrativo',
+            icon: 'logs'
+        },
+        conta: {
+            title: 'Minha Conta',
+            description: 'Dados do usuário conectado, sessão atual e informações de acesso.',
+            label: 'Painel administrativo',
+            icon: 'account'
+        }
+    };
+
+    function normalize(s){
+        return String(s || '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/\s+/g, ' ')
+            .trim();
+    }
+
+    function currentUrl(){
+        var params = new URLSearchParams(window.location.search);
+        return normalize(params.get('url') || window.location.pathname || '');
+    }
+
+    function detectPage(){
+        var url = currentUrl();
+        var bodyText = normalize(document.body ? document.body.textContent : '');
+
+        if (url.indexOf('compra') >= 0 || url.indexOf('historico') >= 0 || bodyText.indexOf('relatorios mei') >= 0) return 'historico';
+        if (url.indexOf('categoria') >= 0) return 'categorias';
+        if (url.indexOf('usuario') >= 0 && bodyText.indexOf('tempo conectado') >= 0) return 'conta';
+        if (url.indexOf('minhaconta') >= 0 || url.indexOf('minha-conta') >= 0 || url.indexOf('conta') >= 0) return 'conta';
+        if (url.indexOf('usuario') >= 0 || url.indexOf('equipe') >= 0) return 'equipe';
+        if (url.indexOf('log') >= 0 || url.indexOf('auditoria') >= 0 || bodyText.indexOf('logs') >= 0 || bodyText.indexOf('auditoria') >= 0) return 'logs';
+
+        return null;
+    }
+
+    function svg(name){
+        var icons = {
+            history: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"></path><path d="M3 3v6h6"></path><path d="M12 7v5l3 2"></path></svg>',
+            category: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h7v7H4z"></path><path d="M13 4h7v7h-7z"></path><path d="M4 13h7v7H4z"></path><path d="M13 13h7v7h-7z"></path></svg>',
+            team: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>',
+            logs: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"></path><path d="M8 8h8"></path><path d="M8 12h8"></path><path d="M8 16h5"></path></svg>',
+            account: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 0 0-16 0"></path><circle cx="12" cy="7" r="4"></circle></svg>'
+        };
+        return icons[name] || icons.history;
+    }
+
+    function makeHero(config, key){
+        var section = document.createElement('section');
+        section.className = 'apolo-estoque-model-hero apolo-estoque-model-' + key;
+        section.setAttribute('data-apolo-header-v5', '1');
+
+        section.innerHTML =
+            '<div class="apolo-estoque-model-icon" aria-hidden="true">' + svg(config.icon) + '</div>' +
+            '<div class="apolo-estoque-model-content">' +
+                '<h1></h1>' +
+                '<p></p>' +
+                '<span></span>' +
+            '</div>';
+
+        section.querySelector('h1').textContent = config.title;
+        section.querySelector('p').textContent = config.description;
+        section.querySelector('span').textContent = config.label;
+
+        return section;
+    }
+
+    function contentRoot(){
+        var selectors = [
+            '.ct',
+            'main',
+            '.container',
+            '.content',
+            '.page-content',
+            '.wrap',
+            'body'
+        ];
+
+        for (var i = 0; i < selectors.length; i++) {
+            var el = document.querySelector(selectors[i]);
+            if (el) return el;
+        }
+
+        return document.body;
+    }
+
+    function pareceHeader(el){
+        if (!el || el.nodeType !== 1) return false;
+        if (el.hasAttribute('data-apolo-header-v5')) return false;
+
+        var tag = el.tagName.toLowerCase();
+        var cls = String(el.className || '').toLowerCase();
+        var txt = normalize(el.textContent);
+
+        if (tag === 'h1' || tag === 'h2') return true;
+        if (/(hero|header|cabecalho|page-title|hist-hero|conta-hero|jf-page-header|topo|title)/.test(cls)) return true;
+        if ((tag === 'section' || tag === 'div') && el.querySelector('h1,h2') && txt.length < 500) return true;
+
+        return false;
+    }
+
+    function hideOldHeaders(hero){
+        var sib = hero.nextElementSibling;
+        var count = 0;
+
+        while (sib && count < 10) {
+            if (pareceHeader(sib)) {
+                sib.classList.add('apolo-header-antigo-oculto');
+                return;
+            }
+
+            if (sib.matches && sib.matches('style, script')) {
+                sib = sib.nextElementSibling;
+                count++;
+                continue;
+            }
+
+            count++;
+            sib = sib.nextElementSibling;
+        }
+    }
+
+    function apply(){
+        var key = detectPage();
+        if (!key || !pages[key]) return;
+
+        if (document.querySelector('[data-apolo-header-v5="1"]')) {
+            return;
+        }
+
+        var root = contentRoot();
+        if (!root) return;
+
+        var hero = makeHero(pages[key], key);
+
+        var firstUseful = null;
+        var children = Array.prototype.slice.call(root.children || []);
+
+        for (var i = 0; i < children.length; i++) {
+            if (children[i].matches && children[i].matches('script, style, footer')) continue;
+            firstUseful = children[i];
+            break;
+        }
+
+        if (firstUseful) {
+            root.insertBefore(hero, firstUseful);
+        } else {
+            root.prepend(hero);
+        }
+
+        hideOldHeaders(hero);
+    }
+
+    document.addEventListener('DOMContentLoaded', apply);
+    setTimeout(apply, 100);
+    setTimeout(apply, 500);
+})();
+</script>
+<!-- APOLO_HEADERS_ESTOQUE_V5_END -->
+
+</body>
+</html>

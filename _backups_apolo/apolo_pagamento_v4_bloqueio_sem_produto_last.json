@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.pagamento_v4_bloqueio_sem_produto_20260607_005437_36162547.bak",
+    "token": "pagamento_v4_bloqueio_sem_produto_20260607_005437_36162547",
+    "applied_at": "2026-06-07T00:54:37+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

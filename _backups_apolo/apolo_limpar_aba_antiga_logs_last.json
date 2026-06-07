@@ -1,0 +1,17 @@
+{
+    "token": "limpar_aba_antiga_logs_20260606_225124_cac6c885",
+    "files": {
+        "rodape": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.rodape.limpar_aba_antiga_logs_20260606_225124_cac6c885.bak"
+        },
+        "view_1": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.view_1.limpar_aba_antiga_logs_20260606_225124_cac6c885.bak"
+        }
+    },
+    "applied_at": "2026-06-06T22:51:24+02:00",
+    "messages": [
+        "Limpeza visual instalada no rodape.php."
+    ]
+}

@@ -1,0 +1,49 @@
+/*
+|--------------------------------------------------------------------------
+| JF Bebidas - Ícones alinhados e destacados
+|--------------------------------------------------------------------------
+| Usa a paleta original do sistema e respeita o tema claro/escuro.
+|--------------------------------------------------------------------------
+*/.route-icon { display: none !important;
+}.jf-icon { display: inline-flex; align-items: center; justify-content: center; color: var(--primary-dark); line-height: 1; vertical-align: middle; flex: 0 0 auto;
+} body.dark.jf-icon { color: var(--primary);
+}.jf-icon svg { display: block; width: 1em; height: 1em; stroke: currentColor;
+}.jf-icon-label,.jf-label-icon,
+label.jf-icon-label,.cd-l.jf-icon-label,.bx h2,.jf-section-title { display: inline-flex !important; align-items: center !important; justify-content: flex-start !important; gap: 8px !important; text-align: left !important;
+}.bx h2.jf-icon,.jf-section-title.jf-icon { font-size: 18px;
+}.nv-links a,.nv-links button { justify-content: flex-start !important; text-align: left !important;
+}.nv-links a svg,.nv-links button svg { color: var(--primary-dark) !important; stroke: currentColor !important;
+} body.dark.nv-links a svg,
+body.dark.nv-links button svg { color: var(--primary) !important;
+} /* Cards de resumo */.jf-metric-grid,.cds.jf-metric-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 22px;
+}.jf-metric-card { display: flex !important; align-items: center !important; gap: 16px !important; padding: 22px !important; min-height: 104px;
+}.jf-card-icon { width: 44px; height: 44px; border-radius: 14px; background: rgba(255, 184, 0,.13); border: 1px solid rgba(255, 184, 0,.24); color: var(--primary-dark); display: inline-flex; align-items: center; justify-content: center; box-shadow: 0 6px 18px rgba(255, 184, 0,.10); flex: 0 0 44px;
+} body.dark.jf-card-icon { background: rgba(255, 184, 0,.15); color: var(--primary); border-color: rgba(255, 184, 0,.30);
+}.jf-card-icon svg { width: 23px; height: 23px;
+}.jf-card-icon.success { background: rgba(39, 174, 96,.13); border-color: rgba(39, 174, 96,.24); color: var(--success);
+}.jf-card-icon.danger { background: rgba(192, 57, 43,.12); border-color: rgba(192, 57, 43,.24); color: var(--danger);
+}.jf-card-icon.neutral { background: var(--bg2); border-color: var(--cb); color: var(--tx-soft);
+}.jf-card-icon.admin { width: 58px; height: 58px; border-radius: 18px; color: var(--primary-dark);
+}.jf-card-icon.gerente { width: 58px; height: 58px; border-radius: 18px; color: #4b8bbe;
+}.jf-card-icon.vendedor { width: 58px; height: 58px; border-radius: 18px; color: var(--success);
+}.jf-card-icon.admin svg,.jf-card-icon.gerente svg,.jf-card-icon.vendedor svg { width: 34px; height: 34px;
+} /* Formulários */.jf-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px;
+}.jf-form-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr));
+}.jf-form-grid.full { grid-column: 1 / -1;
+}.jf-help { display: block; margin-top: 6px; font-size: 12px; color: var(--tx-soft);
+}.jf-actions { display: flex; justify-content: flex-end; gap: 12px; flex-wrap: wrap; margin-top: 22px;
+}.jf-actions a,.jf-actions button { width: auto !important; min-width: 140px; margin-top: 0 !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important; text-decoration: none; padding: 12px 18px;
+}.jf-key-small svg { width: 14px !important; height: 14px !important;
+} /* Blocos de tipo de usuário */.jf-type-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 10px;
+}.jf-type-radio { position: relative;
+}.jf-type-radio input { position: absolute; opacity: 0; pointer-events: none;
+}.jf-type-box { cursor: pointer; border: 1px solid var(--cb); border-radius: 14px; background: var(--bg2); min-height: 132px; padding: 16px 12px; display: flex; align-items: center; justify-content: center; flex-direction: column; text-align: center; gap: 8px; transition: all.2s ease;
+}.jf-type-radio input:checked +.jf-type-box { border-color: var(--primary); background: rgba(255, 184, 0,.08); box-shadow: 0 8px 22px rgba(255, 184, 0,.13);
+} body.dark.jf-type-radio input:checked +.jf-type-box { background: rgba(255, 184, 0,.12);
+}.jf-type-box strong { font-size: 12px; text-transform: uppercase; letter-spacing:.5px; color: var(--tx);
+}.jf-type-box span { font-size: 11px; color: var(--tx-soft); line-height: 1.35;
+} /* Tabelas */.jf-table-title { display: inline-flex; align-items: center; gap: 8px; justify-content: flex-start;
+} th.jf-icon-label { justify-content: flex-start !important;
+} /* Upload */.jf-upload-box { border: 1px dashed var(--ir); border-radius: 12px; padding: 18px; background: var(--bg2);
+} @media (max-width: 850px) {.jf-form-grid,.jf-form-grid.three,.jf-type-grid { grid-template-columns: 1fr; }.jf-actions { justify-content: stretch; }.jf-actions a,.jf-actions button { width: 100% !important; }
+}

@@ -1,0 +1,27 @@
+{
+    "token": "sessao_fixa_v3_20260606_211139_c3b0c5ae",
+    "files": {
+        "auth": {
+            "original": "C:\\xampp\\htdocs\\app\\core\\helpers\\auth.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\auth.php.sessao_fixa_v3_20260606_211139_c3b0c5ae.bak"
+        },
+        "topo": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\topo.php.sessao_fixa_v3_20260606_211139_c3b0c5ae.bak"
+        }
+    },
+    "applied_at": "2026-06-06T21:11:40+02:00",
+    "type": "applied_fix_v3",
+    "validations": {
+        "auth": {
+            "ok": true,
+            "mode": "php_lint",
+            "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\core\\helpers\\auth.php"
+        },
+        "topo": {
+            "ok": true,
+            "mode": "php_lint",
+            "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\topo.php"
+        }
+    }
+}

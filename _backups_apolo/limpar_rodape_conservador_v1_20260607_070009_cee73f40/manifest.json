@@ -1,0 +1,83 @@
+{
+    "script": "apolo_limpar_rodape_conservador_v1",
+    "batch": "limpar_rodape_conservador_v1_20260607_070009_cee73f40",
+    "created_at": "2026-06-07T07:00:10+02:00",
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\limpar_rodape_conservador_v1_20260607_070009_cee73f40\\rodape.php.antes_limpeza_conservadora.bak",
+    "before": {
+        "bytes": 334852,
+        "kb": 327,
+        "lines": 9545,
+        "style_blocks": 34,
+        "script_blocks": 33,
+        "markers": 74,
+        "sha1": "44f1c629ab47ad8cec234881beec52ed2ce65fa8"
+    },
+    "after": {
+        "bytes": 322093,
+        "kb": 314.54,
+        "lines": 9152,
+        "style_blocks": 31,
+        "script_blocks": 31,
+        "markers": 64,
+        "sha1": "1869e97aafec1d50a9a9addcefe2bc47d68a3664"
+    },
+    "removed": [
+        {
+            "marker": "APOLO_DEV_SHARED_STYLE",
+            "line_start_before": 2,
+            "line_end_before": 75,
+            "kb_removed": 2.28,
+            "bytes_removed": 2330
+        },
+        {
+            "marker": "APOLO_ADMIN_DEV_STYLE",
+            "line_start_before": 3,
+            "line_end_before": 44,
+            "kb_removed": 1.15,
+            "bytes_removed": 1177
+        },
+        {
+            "marker": "APOLO_CREDITO_DEV_STYLE",
+            "line_start_before": 4,
+            "line_end_before": 65,
+            "kb_removed": 1.95,
+            "bytes_removed": 2001
+        },
+        {
+            "marker": "APOLO_LIMPAR_ABA_ANTIGA_LOGS",
+            "line_start_before": 870,
+            "line_end_before": 997,
+            "kb_removed": 3.9,
+            "bytes_removed": 3995
+        },
+        {
+            "marker": "APOLO_REMOVER_BLOCO_AUDITORIA_LOGS",
+            "line_start_before": 872,
+            "line_end_before": 962,
+            "kb_removed": 3.18,
+            "bytes_removed": 3255
+        }
+    ],
+    "not_found": [],
+    "protected_markers_checked": [
+        "APOLO_PRODUTOS_LAYOUT_ZERO_V4",
+        "APOLO_CAIXA_FINALIZAR_VENDA_V1",
+        "APOLO_NOTIFICACOES_SINO_V2",
+        "APOLO_FORMA_PAGAMENTO_ESTILO_NOVO_V4",
+        "APOLO_HISTORICO_INSIGHTS_UI",
+        "APOLO_HISTORICO_PAGAMENTO_COLUNA"
+    ],
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "binary": "C:\\xampp\\php\\php.exe",
+        "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apoD1BC.tmp.php"
+    },
+    "changes": [
+        "Removidos apenas blocos conservadores de baixo risco.",
+        "Não removeu blocos de Caixa/PDV, produtos, modal principal, notificações ou histórico.",
+        "Backup completo criado antes da escrita.",
+        "Validação PHP executada após a limpeza."
+    ]
+}

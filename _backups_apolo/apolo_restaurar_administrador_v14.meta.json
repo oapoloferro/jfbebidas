@@ -1,0 +1,18 @@
+{
+    "files": {
+        "topo": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\topo.php.antes_restaurar_administrador_v14_topo.20260607_032322.bak"
+        },
+        "rodape": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.antes_restaurar_administrador_v14_rodape.20260607_032322.bak"
+        }
+    },
+    "topo_stats": {
+        "userbar_removidas_para_evitar_duplicacao": 1,
+        "userbar_inserida": 1
+    },
+    "rodape_blocks_removed": 1,
+    "applied_at": "2026-06-07T03:23:24+02:00"
+}

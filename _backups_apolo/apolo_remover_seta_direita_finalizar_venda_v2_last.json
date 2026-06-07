@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.remover_seta_direita_finalizar_venda_v2_20260607_010542_c8a27086.bak",
+    "token": "remover_seta_direita_finalizar_venda_v2_20260607_010542_c8a27086",
+    "applied_at": "2026-06-07T01:05:42+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

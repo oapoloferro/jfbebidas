@@ -1,0 +1,2 @@
+data_hora,arquivo,status,mensagem
+"2026-06-07 05:13:00","C:\xampp\htdocs\app\core\app.php | C:\xampp\htdocs\app\core\helpers\auth.php | C:\xampp\htdocs\app\models\compra.php | C:\xampp\htdocs\app\core\controllers\compracontroller.php | C:\xampp\htdocs\app\views\venda\comprovante.php | C:\xampp\htdocs\app\views\compra\index.php",SUCESSO,"Hardening essencial aplicado. Batch: 20260607_051258_7c5d6afe"

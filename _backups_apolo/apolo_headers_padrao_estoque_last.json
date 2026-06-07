@@ -1,0 +1,51 @@
+{
+    "token": "headers_padrao_estoque_20260606_222808_30cacd11",
+    "files": {
+        "historico": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\compra\\index.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\index.php.historico.headers_padrao_estoque_20260606_222808_30cacd11.bak"
+        },
+        "categorias": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\categoria\\index.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\index.php.categorias.headers_padrao_estoque_20260606_222808_30cacd11.bak"
+        },
+        "equipe": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\usuario\\index.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\index.php.equipe.headers_padrao_estoque_20260606_222808_30cacd11.bak"
+        },
+        "conta": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\minha_conta.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\minha_conta.php.conta.headers_padrao_estoque_20260606_222808_30cacd11.bak"
+        }
+    },
+    "applied_at": "2026-06-06T22:28:09+02:00",
+    "messages": [
+        "Header padronizado em C:\\xampp\\htdocs\\app\\views\\compra\\index.php",
+        "Header padronizado em C:\\xampp\\htdocs\\app\\views\\categoria\\index.php",
+        "Header padronizado em C:\\xampp\\htdocs\\app\\views\\usuario\\index.php",
+        "Aviso: arquivo não encontrado para Logs.",
+        "Header padronizado em C:\\xampp\\htdocs\\app\\views\\minha_conta.php"
+    ],
+    "validations": {
+        "historico": {
+            "ok": true,
+            "mode": "php_lint",
+            "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\compra\\index.php"
+        },
+        "categorias": {
+            "ok": true,
+            "mode": "php_lint",
+            "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\categoria\\index.php"
+        },
+        "equipe": {
+            "ok": true,
+            "mode": "php_lint",
+            "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\usuario\\index.php"
+        },
+        "conta": {
+            "ok": true,
+            "mode": "php_lint",
+            "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\minha_conta.php"
+        }
+    }
+}

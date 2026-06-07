@@ -1,0 +1,15 @@
+{
+    "files": {
+        "topo": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\topo.php.antes_remover_logo_apolo_manter_sua_v16_topo.20260607_033353.bak"
+        },
+        "rodape": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.antes_remover_logo_apolo_manter_sua_v16_rodape.20260607_033353.bak"
+        }
+    },
+    "removed_top_blocks": 1,
+    "removed_rodape_blocks": 1,
+    "applied_at": "2026-06-07T03:33:54+02:00"
+}

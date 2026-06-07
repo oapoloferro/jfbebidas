@@ -1,0 +1,2 @@
+[2026-06-06 20:50:50] ERRO V3 | Nenhuma alteração V3 encontrada para reverter.
+[2026-06-06 20:50:51] APLICADO V3 | target=C:\xampp\htdocs\app\views\venda\pdv.php | backup=C:\xampp\htdocs\_backups_apolo\pdv.php.pdv_popup_v3_20260606_205051_d5e9240f.bak | validation=php_lint

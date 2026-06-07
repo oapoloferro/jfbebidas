@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.rodape_final_limpo_v2_20260606_220903_05e99780.bak",
+    "token": "rodape_final_limpo_v2_20260606_220903_05e99780",
+    "applied_at": "2026-06-06T22:09:03+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

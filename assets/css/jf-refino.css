@@ -1,0 +1,62 @@
+/*
+|--------------------------------------------------------------------------
+| JF Bebidas - Refinamento visual limpo
+|--------------------------------------------------------------------------
+| Este CSS NÃO troca a paleta do sistema.
+| Ele usa as variáveis já existentes em topo.php:
+| --bg, --bg2, --tx, --tx-soft, --hd, --cd, --cb,
+| --ib, --it, --ir, --primary, --primary-dark, --gold-grad.
+|--------------------------------------------------------------------------
+*/ /* Mata ícones duplicados criados pelo patch anterior. */.route-icon { display: none !important;
+} html { background: var(--bg);
+} body { background: var(--bg) !important; color: var(--tx) !important;
+} /* Header volta para a paleta original, sem degradê azul/amarelo forçado. */
+header { background: var(--hd) !important; color: var(--tx) !important; border-bottom: 1px solid var(--cb) !important; box-shadow: 0 8px 30px var(--sh) !important;
+}.hb { padding-top: 14px !important; padding-bottom: 10px !important;
+}.hb img { max-height: 58px; filter: drop-shadow(0 5px 12px rgba(0, 0, 0,.08));
+} /* Menu limpo: um ícone por item, sem duplicação. */.nv-links { gap: 10px !important; padding: 7px 20px 8px !important;
+}.nv-links a,.nv-links button { background: var(--bg2) !important; color: var(--tx) !important; border: 1px solid var(--cb) !important; border-radius: 10px !important; min-height: 40px !important; box-shadow: none !important;
+}.nv-links a svg,.nv-links button svg { width: 16px !important; height: 16px !important; flex: 0 0 16px !important;
+}.nv-links a:hover,.nv-links button:hover { background: var(--cd) !important; color: var(--primary-dark) !important; border-color: var(--primary) !important; box-shadow: 0 8px 18px rgba(255, 184, 0,.16) !important; transform: translateY(-1px) !important;
+} body.dark.nv-links a:hover,
+body.dark.nv-links button:hover { color: var(--primary) !important;
+}.nv-links.sair { color: var(--danger) !important; background: transparent !important; border-color: rgba(192, 57, 43,.35) !important;
+}.nv-links.sair:hover { background: var(--danger) !important; color: #fff !important; border-color: var(--danger) !important;
+}.user-bar { background: transparent !important; border-top: 1px dashed var(--cb) !important;
+}.user-greeting,.user-greeting span { color: var(--tx-soft) !important;
+}.user-greeting b { color: var(--tx) !important;
+} /* Estrutura geral. */.ct { max-width: 1240px !important; margin-top: 25px !important;
+} /* Cards respeitam claro/escuro. */.bx,.card-pro,.form-card,.produto-card,.stat-card,.equipe-card,.categoria-card,.log-bx,.img-box,.upload-box { background: var(--cd) !important; color: var(--tx) !important; border: 1px solid var(--cb) !important; border-radius: 14px !important; box-shadow: 0 4px 16px var(--sh) !important;
+}.bx h2,.card-pro h2,.form-card h2 { color: var(--tx) !important; border-bottom-color: var(--cb) !important;
+}.cd,.cds.cd { background: var(--cd) !important; color: var(--tx) !important; border-color: var(--cb) !important; box-shadow: 0 4px 16px var(--sh) !important; border-radius: 14px !important;
+}.cd-v,.stat-info h3,.equipe-card-valor,.categoria-card-valor { color: var(--tx) !important;
+}.cd-l,.stat-info p,.equipe-card-label,.categoria-card-label { color: var(--tx-soft) !important;
+} /* Formulários. */
+input,
+select,
+textarea { background: var(--ib) !important; color: var(--it) !important; border: 1px solid var(--ir) !important; border-radius: 9px !important;
+} input:focus,
+select:focus,
+textarea:focus { border-color: var(--primary) !important; box-shadow: 0 0 0 3px rgba(255, 184, 0,.14) !important;
+} label { color: var(--tx-soft) !important; font-weight: 700 !important;
+} /* Botões principais continuam na paleta dourada original. */
+button,.bs,.btn-primary,.btn-salvar { background: var(--gold-grad) !important; color: #1A1A1A !important; border: none !important; border-radius: 9px !important;
+} button:hover,.bs:hover,.btn-primary:hover,.btn-salvar:hover { box-shadow: 0 8px 22px rgba(255, 184, 0,.25) !important; transform: translateY(-1px) !important;
+}.btn-secundario,.btn-voltar,.bv { background: transparent !important; color: var(--tx-soft) !important; border: 1px solid var(--cb) !important; border-radius: 9px !important;
+}.btn-secundario:hover,.btn-voltar:hover,.bv:hover { background: var(--bg2) !important; color: var(--tx) !important;
+} /* Tabelas. */
+table { background: var(--cd) !important; border-color: var(--cb) !important;
+} th { background: var(--th) !important; color: var(--tt) !important;
+} td { background: var(--td) !important; color: var(--tv) !important; border-bottom-color: var(--tb) !important;
+} tbody tr:hover td { background: var(--ho) !important;
+} /* Tela editar usuário corrigida. */.jf-page-title { margin-bottom: 22px;
+}.jf-page-title small { display: block; margin-top: 5px; color: var(--tx-soft); font-size: 13px; font-weight: 500; text-transform: none; letter-spacing: 0;
+}.jf-form-card { max-width: 760px; margin: 0 auto 26px;
+}.jf-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px;
+}.jf-form-grid.full { grid-column: 1 / -1;
+}.jf-field-icon { display: inline-flex; align-items: center; gap: 7px;
+}.jf-help { display: block; margin-top: 6px; color: var(--tx-soft); font-size: 12px;
+}.jf-actions { display: flex; justify-content: flex-end; gap: 12px; flex-wrap: wrap; margin-top: 22px;
+}.jf-actions a,.jf-actions button { width: auto !important; min-width: 150px; margin-top: 0 !important; display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; padding: 12px 18px; font-size: 13px; font-weight: 800; text-transform: uppercase;
+} @media (max-width: 760px) {.jf-form-grid { grid-template-columns: 1fr; }.jf-actions { justify-content: stretch; }.jf-actions a,.jf-actions button { width: 100% !important; }
+}

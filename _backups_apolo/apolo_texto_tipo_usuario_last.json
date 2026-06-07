@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\usuario\\editar.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\usuario_editar_texto_tipo.php.texto_tipo_usuario_20260606_212506_3b82ba9e.bak",
+    "token": "texto_tipo_usuario_20260606_212506_3b82ba9e",
+    "applied_at": "2026-06-06T21:25:07+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\usuario\\editar.php"
+    }
+}

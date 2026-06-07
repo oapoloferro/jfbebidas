@@ -1,0 +1,5 @@
+data_hora,arquivo,status,mensagem
+"2026-06-07 04:53:56",runtime,ERRO,"Nenhum manifesto de reversão encontrado."
+"2026-06-07 04:53:58","C:\xampp\htdocs\app\views\partials\rodape.php | C:\xampp\htdocs\app\views\auth\login.php",SUCESSO,"Crédito Apolo Ferro aplicado. Batch: 20260607_045357_2dec6674"
+"2026-06-07 04:54:24","C:\xampp\htdocs\app\views\partials\rodape.php | C:\xampp\htdocs\app\views\auth\login.php",SUCESSO,"Crédito Apolo Ferro aplicado. Batch: 20260607_045423_0f541cb0"
+"2026-06-07 04:54:25","C:\xampp\htdocs\app\views\partials\rodape.php | C:\xampp\htdocs\app\views\auth\login.php",SUCESSO,"Crédito Apolo Ferro aplicado. Batch: 20260607_045424_e027897a"

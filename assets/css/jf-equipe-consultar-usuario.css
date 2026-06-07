@@ -1,0 +1,132 @@
+/* ========================================================= JF Bebidas - Equipe consultar usuário v2 ========================================================= */.jf-equipe-cadastrar-icon{ display:inline-flex !important; align-items:center !important; gap:9px !important;
+}.jf-equipe-cadastrar-icon svg{ width:18px !important; height:18px !important; color:var(--primary) !important; flex:0 0 auto !important;
+}.jf-user-consultar-btn{ min-height:32px !important; padding:0 10px !important; border-radius:10px !important; border:1px solid rgba(255,184,0,.30) !important; background:rgba(255,184,0,.075) !important; color:var(--tx) !important; display:inline-flex !important; align-items:center !important; justify-content:center !important; gap:6px !important; font-size:10.5px !important; font-weight:950 !important; text-transform:uppercase !important; letter-spacing:.025em !important; cursor:pointer !important; margin-left:6px !important; margin-top:4px !important; transition:transform.15s ease,border-color.15s ease,box-shadow.15s ease,background.15s ease !important;
+}.jf-user-consultar-btn:hover{ transform:translateY(-1px) !important; border-color:rgba(255,184,0,.55) !important; box-shadow:0 8px 18px rgba(0,0,0,.09) !important;
+}.jf-user-consultar-btn svg{ width:13px !important; height:13px !important;
+}.jf-user-consultar-card-actions{ margin-top:12px !important; display:flex !important; justify-content:flex-start !important;
+}.jf-user-modal-backdrop{ position:fixed !important; inset:0 !important; z-index:99998 !important; background:rgba(0,0,0,.58) !important; display:flex !important; align-items:center !important; justify-content:center !important; padding:22px !important; backdrop-filter:blur(6px) !important;
+}.jf-user-modal{ width:min(1120px,96vw) !important; max-height:92vh !important; overflow:auto !important; border-radius:24px !important; border:1px solid rgba(255,255,255,.10) !important; background:radial-gradient(circle at top right, rgba(255,184,0,.12), transparent 34%), var(--bg-card,#171717) !important; box-shadow:0 24px 80px rgba(0,0,0,.42) !important; color:var(--tx) !important;
+}
+body:not(.dark).jf-user-modal{ background:radial-gradient(circle at top right, rgba(255,184,0,.16), transparent 34%), #fff !important; border-color:rgba(20,20,20,.13) !important; box-shadow:0 24px 80px rgba(0,0,0,.18) !important;
+}.jf-user-modal-head{ position:sticky !important; top:0 !important; z-index:3 !important; display:flex !important; align-items:flex-start !important; justify-content:space-between !important; gap:16px !important; padding:20px 22px !important; border-bottom:1px solid rgba(255,255,255,.08) !important; background:rgba(20,20,20,.72) !important; backdrop-filter:blur(10px) !important;
+}
+body:not(.dark).jf-user-modal-head{ background:rgba(255,255,255,.86) !important; border-bottom-color:rgba(20,20,20,.09) !important;
+}.jf-user-modal-title{ display:flex !important; align-items:center !important; gap:12px !important;
+}.jf-user-modal-avatar{ width:52px !important; height:52px !important; border-radius:18px !important; display:inline-flex !important; align-items:center !important; justify-content:center !important; background:linear-gradient(180deg,#ffc514,#efac00) !important; color:#111 !important; font-weight:950 !important; font-size:19px !important; box-shadow:0 12px 26px rgba(255,184,0,.18) !important;
+}.jf-user-modal-title h2{ margin:0 !important; color:var(--tx) !important; font-size:21px !important; line-height:1.05 !important; font-weight:950 !important; letter-spacing:-.025em !important;
+}.jf-user-modal-title p{ margin:6px 0 0 !important; color:var(--tx-soft) !important; font-size:12.5px !important; font-weight:760 !important;
+}.jf-user-modal-close{ width:38px !important; height:38px !important; border-radius:12px !important; border:1px solid rgba(255,255,255,.12) !important; background:rgba(255,255,255,.035) !important; color:var(--tx) !important; font-size:22px !important; line-height:1 !important; cursor:pointer !important;
+}
+body:not(.dark).jf-user-modal-close{ border-color:rgba(20,20,20,.12) !important; background:rgba(255,255,255,.92) !important;
+}.jf-user-modal-body{ padding:20px 22px 24px !important; display:grid !important; gap:18px !important;
+}.jf-user-kpis{ display:grid !important; grid-template-columns:repeat(4,minmax(0,1fr)) !important; gap:12px !important;
+}.jf-user-kpi{ border-radius:18px !important; border:1px solid rgba(255,255,255,.08) !important; background:rgba(255,255,255,.025) !important; padding:15px !important; min-height:84px !important; display:grid !important; gap:7px !important; align-content:center !important;
+}
+body:not(.dark).jf-user-kpi{ border-color:rgba(20,20,20,.10) !important; background:rgba(255,255,255,.76) !important;
+}.jf-user-kpi small{ color:var(--tx-soft) !important; font-size:10.5px !important; font-weight:950 !important; text-transform:uppercase !important; letter-spacing:.035em !important;
+}.jf-user-kpi strong{ color:var(--tx) !important; font-size:18px !important; font-weight:950 !important;
+}.jf-user-grid{ display:grid !important; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr) !important; gap:18px !important;
+}.jf-user-card{ border-radius:20px !important; border:1px solid rgba(255,255,255,.08) !important; background:rgba(255,255,255,.022) !important; padding:16px !important; overflow:hidden !important;
+}
+body:not(.dark).jf-user-card{ border-color:rgba(20,20,20,.10) !important; background:rgba(255,255,255,.78) !important;
+}.jf-user-card h3{ margin:0 0 13px !important; color:var(--tx) !important; font-size:14px !important; font-weight:950 !important; text-transform:uppercase !important; letter-spacing:.025em !important;
+}.jf-user-info-list{display:grid !important; gap:9px !important;}.jf-user-info-row{ display:grid !important; grid-template-columns:130px minmax(0,1fr) !important; gap:10px !important; padding:9px 0 !important; border-bottom:1px solid rgba(255,255,255,.055) !important;
+}
+body:not(.dark).jf-user-info-row{border-bottom-color:rgba(20,20,20,.07) !important;}.jf-user-info-row span:first-child{ color:var(--tx-soft) !important; font-size:11px !important; font-weight:900 !important; text-transform:uppercase !important;
+}.jf-user-info-row span:last-child{ color:var(--tx) !important; font-size:12.5px !important; font-weight:780 !important; overflow-wrap:anywhere !important;
+}.jf-user-table-wrap{ max-height:300px !important; overflow:auto !important; border-radius:14px !important; border:1px solid rgba(255,255,255,.06) !important;
+}
+body:not(.dark).jf-user-table-wrap{border-color:rgba(20,20,20,.08) !important;}.jf-user-table{ width:100% !important; border-collapse:collapse !important; font-size:12px !important;
+}.jf-user-table th,.jf-user-table td{ padding:9px 10px !important; text-align:left !important; border-bottom:1px solid rgba(255,255,255,.055) !important; vertical-align:top !important;
+}
+body:not(.dark).jf-user-table th,
+body:not(.dark).jf-user-table td{border-bottom-color:rgba(20,20,20,.07) !important;}.jf-user-table th{ color:var(--primary) !important; font-size:10.5px !important; font-weight:950 !important; text-transform:uppercase !important; position:sticky !important; top:0 !important; background:rgba(20,20,20,.88) !important;
+}
+body:not(.dark).jf-user-table th{background:rgba(255,255,255,.96) !important;}.jf-user-empty{ border-radius:14px !important; border:1px dashed rgba(255,184,0,.32) !important; background:rgba(255,184,0,.045) !important; color:var(--tx-soft) !important; padding:16px !important; font-size:12.5px !important; text-align:center !important;
+}
+@media(max-width:920px){.jf-user-kpis,.jf-user-grid{grid-template-columns:1fr !important;}.jf-user-info-row{grid-template-columns:1fr !important;}
+} /* JF_EQUIPE_VISUAL_PRO */ /* ---------- Lista da equipe / coluna ações ---------- */
+body:not(.dark).jf-user-consultar-btn,
+body:not(.dark).jf-eq-action-stack a,
+body:not(.dark).jf-eq-action-stack button{ box-shadow:none !important;
+}.jf-eq-action-stack{ display:flex !important; align-items:center !important; flex-wrap:wrap !important; gap:8px !important;
+}.jf-eq-action-stack > *{ margin:0 !important;
+}.jf-eq-action-stack a,.jf-eq-action-stack button,.jf-user-consultar-btn{ min-height:36px !important; padding:0 14px !important; border-radius:12px !important; display:inline-flex !important; align-items:center !important; justify-content:center !important; gap:7px !important; font-size:12px !important; font-weight:900 !important; line-height:1 !important; letter-spacing:.015em !important; text-transform:uppercase !important; transition:all.18s ease !important;
+}.jf-user-consultar-btn{ border:1px solid rgba(255,184,0,.35) !important; background:linear-gradient(180deg, rgba(255,184,0,.11), rgba(255,184,0,.06)) !important; color:var(--tx) !important;
+}.jf-user-consultar-btn:hover{ transform:translateY(-1px) !important; background:linear-gradient(180deg, rgba(255,184,0,.16), rgba(255,184,0,.09)) !important; border-color:rgba(255,184,0,.55) !important; box-shadow:0 10px 18px rgba(0,0,0,.09) !important;
+} body:not(.dark).jf-eq-action-stack a,
+body:not(.dark).jf-eq-action-stack button,
+body:not(.dark).jf-user-consultar-btn{ border-color:rgba(20,20,20,.12) !important;
+} body:not(.dark).jf-eq-action-stack a[href*="editar"],
+body:not(.dark).jf-eq-action-stack button[data-jf-role="edit"]{ background:#fff !important; color:#2f2f2f !important; border:1px solid rgba(20,20,20,.15) !important;
+}
+body:not(.dark).jf-eq-action-stack a[href*="editar"]:hover,
+body:not(.dark).jf-eq-action-stack button[data-jf-role="edit"]:hover{ border-color:rgba(255,184,0,.45) !important; background:#fffdf7 !important;
+} body:not(.dark).jf-eq-action-stack a[href*="excluir"],
+body:not(.dark).jf-eq-action-stack button[data-jf-role="delete"]{ background:#fff !important; color:#c23d32 !important; border:1px solid rgba(194,61,50,.24) !important;
+}
+body:not(.dark).jf-eq-action-stack a[href*="excluir"]:hover,
+body:not(.dark).jf-eq-action-stack button[data-jf-role="delete"]:hover{ background:#fff7f7 !important; border-color:rgba(194,61,50,.42) !important;
+} body.dark.jf-eq-action-stack a[href*="editar"],
+body.dark.jf-eq-action-stack button[data-jf-role="edit"],
+body.dark.jf-eq-action-stack a[href*="excluir"],
+body.dark.jf-eq-action-stack button[data-jf-role="delete"]{ background:rgba(255,255,255,.03) !important; border:1px solid rgba(255,255,255,.10) !important;
+} body.dark.jf-eq-action-stack a[href*="excluir"],
+body.dark.jf-eq-action-stack button[data-jf-role="delete"]{ color:#ff7a70 !important; }
+body.dark.jf-eq-action-stack a[href*="editar"],
+body.dark.jf-eq-action-stack button[data-jf-role="edit"]{ color:#f5f5f5 !important; } /* ---------- Modal profissional ---------- */.jf-user-modal{ width:min(1180px, 96vw) !important; border-radius:26px !important; overflow:hidden !important; }.jf-user-modal-head{ padding:18px 22px !important; border-bottom:1px solid rgba(255,255,255,.07) !important;
+}
+body:not(.dark).jf-user-modal-head{ border-bottom-color:rgba(20,20,20,.08) !important; }.jf-user-modal-title{ gap:14px !important; }.jf-user-modal-avatar{ width:56px !important; height:56px !important; border-radius:18px !important; font-size:22px !important; font-weight:950 !important; box-shadow:0 12px 24px rgba(255,184,0,.18) !important;
+}.jf-user-modal-title h2{ margin:0 !important; font-size:18px !important; font-weight:950 !important; letter-spacing:-.025em !important;
+}.jf-user-modal-title p{ margin:6px 0 0 !important; font-size:13px !important; font-weight:720 !important; color:var(--tx-soft) !important;
+}.jf-user-modal-close{ width:40px !important; height:40px !important; border-radius:14px !important; font-size:28px !important; display:inline-flex !important; align-items:center !important; justify-content:center !important;
+}.jf-user-modal-body{ padding:18px 20px 22px !important; gap:18px !important;
+}.jf-user-kpis{ grid-template-columns:repeat(4,minmax(0,1fr)) !important; gap:12px !important;
+}.jf-user-kpi{ min-height:86px !important; border-radius:18px !important; padding:14px 15px !important; background:rgba(255,255,255,.03) !important; border:1px solid rgba(255,255,255,.08) !important;
+}
+body:not(.dark).jf-user-kpi{ background:linear-gradient(180deg, #ffffff, #fbfbfb) !important; border-color:rgba(20,20,20,.08) !important;
+}.jf-user-kpi small{ font-size:10px !important; letter-spacing:.055em !important; font-weight:950 !important;
+}.jf-user-kpi strong{ font-size:18px !important; font-weight:950 !important; line-height:1.15 !important;
+}.jf-user-grid{ grid-template-columns:minmax(320px,.88fr) minmax(0,1.12fr) !important; gap:18px !important;
+}.jf-user-card{ border-radius:20px !important; padding:16px !important; background:rgba(255,255,255,.028) !important; border:1px solid rgba(255,255,255,.08) !important;
+}
+body:not(.dark).jf-user-card{ background:linear-gradient(180deg, #ffffff, #fcfcfc) !important; border-color:rgba(20,20,20,.08) !important;
+}.jf-user-card h3{ margin:0 0 14px !important; font-size:13px !important; font-weight:950 !important; letter-spacing:.02em !important; color:var(--tx) !important;
+}.jf-user-info-list{ gap:0 !important; }.jf-user-info-row{ grid-template-columns:130px minmax(0,1fr) !important; gap:10px !important; padding:11px 0 !important; border-bottom:1px solid rgba(255,255,255,.055) !important;
+}
+body:not(.dark).jf-user-info-row{ border-bottom-color:rgba(20,20,20,.075) !important; }.jf-user-info-row span:first-child{ font-size:10.5px !important; font-weight:950 !important; letter-spacing:.035em !important; text-transform:uppercase !important; color:var(--tx-soft) !important;
+}.jf-user-info-row span:last-child{ font-size:13px !important; font-weight:820 !important; color:var(--tx) !important;
+}.jf-user-table-wrap{ max-height:330px !important; border-radius:16px !important; border:1px solid rgba(255,255,255,.07) !important; overflow:auto !important; background:rgba(255,255,255,.015) !important;
+}
+body:not(.dark).jf-user-table-wrap{ border-color:rgba(20,20,20,.08) !important; background:#fff !important;
+}.jf-user-table{ width:100% !important; border-collapse:separate !important; border-spacing:0 !important; font-size:12px !important;
+}.jf-user-table th,.jf-user-table td{ padding:10px 12px !important; border-bottom:1px solid rgba(255,255,255,.055) !important; vertical-align:top !important;
+}
+body:not(.dark).jf-user-table th,
+body:not(.dark).jf-user-table td{ border-bottom-color:rgba(20,20,20,.07) !important; }.jf-user-table th{ position:sticky !important; top:0 !important; z-index:1 !important; font-size:10.5px !important; font-weight:950 !important; text-transform:uppercase !important; color:var(--primary) !important; background:rgba(20,20,20,.92) !important;
+}
+body:not(.dark).jf-user-table th{ background:#fcfcfc !important; }.jf-user-table tbody tr:hover td{ background:rgba(255,184,0,.04) !important;
+}
+body:not(.dark).jf-user-table tbody tr:hover td{ background:#fffdf7 !important;
+}.jf-user-empty{ border-radius:16px !important; padding:20px !important; font-size:12.5px !important;
+} @media(max-width:980px){.jf-user-kpis{ grid-template-columns:repeat(2,minmax(0,1fr)) !important; }.jf-user-grid{ grid-template-columns:1fr !important; }
+}
+@media(max-width:640px){.jf-user-kpis{ grid-template-columns:1fr !important; }.jf-eq-action-stack{ gap:6px !important; }.jf-eq-action-stack a,.jf-eq-action-stack button,.jf-user-consultar-btn{ width:100% !important; }
+} /* JF_EQUIPE_CONSULTAR_INLINE_FIX */ /* Coluna de ações mais profissional */
+td.jf-equipe-acoes-final { min-width: 260px !important; width: 300px !important; vertical-align: middle !important;
+} td.jf-equipe-acoes-final.jf-eq-action-stack { display: flex !important; flex-direction: row !important; align-items: center !important; justify-content: flex-start !important; flex-wrap: wrap !important; gap: 8px !important; width: auto !important; max-width: 100% !important;
+} td.jf-equipe-acoes-final.jf-eq-action-stack > * { margin: 0 !important;
+} /* Todos os botões da coluna de ações ficam proporcionais */
+td.jf-equipe-acoes-final.jf-eq-action-stack a,
+td.jf-equipe-acoes-final.jf-eq-action-stack button,
+td.jf-equipe-acoes-final.jf-eq-action-stack.jf-user-consultar-btn { width: auto !important; min-width: 86px !important; max-width: none !important; height: 38px !important; min-height: 38px !important; padding: 0 14px !important; border-radius: 12px !important; font-size: 12px !important; font-weight: 900 !important; line-height: 1 !important; white-space: nowrap !important; flex: 0 0 auto !important;
+} /* Consultar no mesmo padrão de tamanho de Editar/Excluir */
+td.jf-equipe-acoes-final.jf-user-consultar-btn { background: rgba(255,184,0,.075) !important; border: 1px solid rgba(255,184,0,.34) !important; color: var(--tx) !important;
+} td.jf-equipe-acoes-final.jf-user-consultar-btn:hover { background: rgba(255,184,0,.12) !important; border-color: rgba(255,184,0,.52) !important; transform: translateY(-1px) !important; box-shadow: 0 8px 16px rgba(0,0,0,.09) !important;
+} /* Remove consultar da área de cadastro/tipo de usuário */.jf-type-box.jf-user-consultar-btn,.jf-type-box.jf-user-consultar-card-actions,.jf-tipo-usuario-area.jf-user-consultar-btn,.jf-tipo-usuario-area.jf-user-consultar-card-actions { display: none !important;
+} /* Evita botão consultar largo fora da tabela */.jf-user-consultar-card-actions { display: none !important;
+} /* Se algum botão consultar foi parar nos cards de Admin/Gerente/Vendedor, some */
+div:has(>.jf-card-icon).jf-user-consultar-btn,
+div:has(> strong).jf-user-consultar-card-actions { display: none !important;
+} @media (max-width: 860px) { td.jf-equipe-acoes-final { width: auto !important; min-width: 220px !important; } td.jf-equipe-acoes-final.jf-eq-action-stack { gap: 6px !important; } td.jf-equipe-acoes-final.jf-eq-action-stack a, td.jf-equipe-acoes-final.jf-eq-action-stack button, td.jf-equipe-acoes-final.jf-eq-action-stack.jf-user-consultar-btn { min-width: 78px !important; height: 36px !important; min-height: 36px !important; padding: 0 11px !important; font-size: 11px !important; }
+}

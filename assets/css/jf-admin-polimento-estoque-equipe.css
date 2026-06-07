@@ -1,0 +1,74 @@
+/* =========================================================
+   JF Bebidas - Polimento geral claro/escuro + bordas
+   Arquivo gerado por script.php
+   ========================================================= */
+
+body:not(.dark){--jf-light-border:rgba(18,18,18,.145);--jf-light-border-soft:rgba(18,18,18,.105);--jf-light-gold:rgba(255,184,0,.46);--jf-light-shadow:0 12px 30px rgba(0,0,0,.075);--jf-light-shadow-soft:0 8px 22px rgba(0,0,0,.055);--jf-light-card:linear-gradient(180deg,rgba(255,255,255,.985),rgba(249,249,249,.945));}
+
+body:not(.dark) .bx,
+body:not(.dark) .cd,
+body:not(.dark) .card,
+body:not(.dark) .panel,
+body:not(.dark) .box,
+body:not(.dark) .jf-metric-card,
+body:not(.dark) .categoria-card,
+body:not(.dark) .logs-card,
+body:not(.dark) .info-card,
+body:not(.dark) .metric-card,
+body:not(.dark) .stat-card,
+body:not(.dark) .est-box,
+body:not(.dark) .est-kpi,
+body:not(.dark) .est-cat-stat,
+body:not(.dark) .pdv-left,
+body:not(.dark) .pdv-right,
+body:not(.dark) .pdv-hero-direct,
+body:not(.dark) .pdv-status-card,
+body:not(.dark) .pdv-product-card,
+body:not(.dark) .pdv-order-item{border:1px solid var(--jf-light-border)!important;background:var(--jf-light-card)!important;box-shadow:var(--jf-light-shadow-soft)!important;border-radius:16px;}
+
+body:not(.dark) .bx:hover,
+body:not(.dark) .cd:hover,
+body:not(.dark) .jf-metric-card:hover,
+body:not(.dark) .categoria-card:hover,
+body:not(.dark) .logs-card:hover,
+body:not(.dark) .est-box:hover,
+body:not(.dark) .est-kpi:hover,
+body:not(.dark) .pdv-status-card:hover,
+body:not(.dark) .pdv-product-card:hover,
+body:not(.dark) .pdv-order-item:hover{border-color:var(--jf-light-gold)!important;box-shadow:0 14px 32px rgba(0,0,0,.085),0 0 0 3px rgba(255,184,0,.045)!important;}
+
+body:not(.dark) table{border:1px solid var(--jf-light-border)!important;border-radius:14px!important;overflow:hidden!important;box-shadow:var(--jf-light-shadow-soft)!important;}
+body:not(.dark) table th{border-bottom:1px solid rgba(18,18,18,.14)!important;}
+body:not(.dark) table td{border-bottom:1px solid rgba(18,18,18,.095)!important;}
+
+body:not(.dark) input,
+body:not(.dark) select,
+body:not(.dark) textarea{border:1px solid rgba(18,18,18,.18)!important;background:rgba(255,255,255,.96)!important;border-radius:11px;box-shadow:inset 0 1px 0 rgba(255,255,255,.8)!important;}
+body:not(.dark) input:hover,
+body:not(.dark) select:hover,
+body:not(.dark) textarea:hover{border-color:rgba(255,184,0,.50)!important;box-shadow:0 0 0 3px rgba(255,184,0,.055),inset 0 1px 0 rgba(255,255,255,.9)!important;}
+body:not(.dark) input:focus,
+body:not(.dark) select:focus,
+body:not(.dark) textarea:focus{border-color:rgba(255,184,0,.75)!important;box-shadow:0 0 0 3px rgba(255,184,0,.13),inset 0 1px 0 rgba(255,255,255,.9)!important;}
+
+body:not(.dark) .bt,
+body:not(.dark) .bs,
+body:not(.dark) button,
+body:not(.dark) .jf-user-consultar-btn{border-radius:10px;transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease,filter .16s ease;}
+body:not(.dark) .bt:hover,
+body:not(.dark) .bs:hover,
+body:not(.dark) button:hover,
+body:not(.dark) .jf-user-consultar-btn:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(0,0,0,.085)!important;}
+
+/* Correções robustas para seletores antigos sem espaço. */
+body:not(.dark) .pdv-status-direct .pdv-status-card{border:1px solid rgba(18,18,18,.16)!important;background:var(--jf-light-card)!important;}
+body:not(.dark) .pdv-status-direct .pdv-status-icon{border:1px solid rgba(255,184,0,.42)!important;background:rgba(255,184,0,.085)!important;color:#d49400!important;}
+
+/* Equipe: botão consultar proporcional ao editar/excluir, mesmo se injetado por JS antigo. */
+table .jf-user-consultar-btn{height:34px!important;min-height:34px!important;min-width:86px!important;width:auto!important;padding:0 12px!important;border-radius:9px!important;font-size:11px!important;font-weight:900!important;line-height:1!important;text-transform:uppercase!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:6px!important;margin:0!important;}
+table .ac,table .jf-eq-action-stack{display:flex!important;align-items:center!important;gap:8px!important;flex-wrap:wrap!important;}
+table .ac .bt,table .jf-eq-action-stack .bt{height:34px!important;min-height:34px!important;min-width:86px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;margin:0!important;}
+
+/* Mantém ícones em botões amarelos pretos quando necessário. */
+button svg,.bs svg,.est-btn svg{stroke:currentColor;}
+button .jf-icon,button .est-ico,.bs .jf-icon,.est-btn .est-ico{color:#111!important;}

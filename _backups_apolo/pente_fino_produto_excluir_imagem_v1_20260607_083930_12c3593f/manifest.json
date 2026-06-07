@@ -1,0 +1,44 @@
+{
+    "script": "apolo_pente_fino_produto_excluir_imagem_v1",
+    "batch": "pente_fino_produto_excluir_imagem_v1_20260607_083930_12c3593f",
+    "created_at": "2026-06-07T08:39:31+02:00",
+    "target": "C:\\xampp\\htdocs\\app\\models\\produto.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\pente_fino_produto_excluir_imagem_v1_20260607_083930_12c3593f\\produto.php.antes_excluir_imagem.bak",
+    "before": {
+        "bytes": 3600,
+        "kb": 3.52,
+        "lines": 15,
+        "has_excluir_method": true,
+        "has_image_cleanup": false,
+        "has_safe_realpath": false,
+        "sha1": "cd90d4631190fa112fb60c7b1324477951dce258"
+    },
+    "after": {
+        "bytes": 5505,
+        "kb": 5.38,
+        "lines": 68,
+        "has_excluir_method": true,
+        "has_image_cleanup": true,
+        "has_safe_realpath": true,
+        "sha1": "3753efd6035382c143542ef7116e009004fe7101"
+    },
+    "stats": {
+        "excluir_replaced": 1
+    },
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "binary": "C:\\xampp\\php\\php.exe",
+        "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apoC799.tmp.php"
+    },
+    "changes": [
+        "Produto::excluir() agora busca a imagem antes de excluir o produto.",
+        "Após excluir o registro, tenta remover a imagem do disco.",
+        "A remoção só ocorre dentro de assets/uploads/produtos.",
+        "A remoção só aceita jpg, jpeg, png e webp.",
+        "Caminhos externos ou nomes com barras são ignorados por segurança.",
+        "Não alterou controller, view, banco ou fluxo de venda.",
+        "Backup completo criado antes da escrita.",
+        "Validação PHP executada após alteração."
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.quantidade_instantanea_v11_20260607_000916_6d20ebbf.bak",
+    "token": "quantidade_instantanea_v11_20260607_000916_6d20ebbf",
+    "applied_at": "2026-06-07T00:09:16+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

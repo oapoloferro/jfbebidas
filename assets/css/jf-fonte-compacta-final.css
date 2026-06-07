@@ -1,0 +1,21 @@
+/*
+|--------------------------------------------------------------------------
+| JF Bebidas - Fonte compacta final
+|--------------------------------------------------------------------------
+| Este CSS deve ser o último override visual dos cards.
+| Reduz a fonte grande marcada no print.
+|--------------------------------------------------------------------------
+*/ /* Valores principais dos cards: fica menor e mais profissional */.ct.jf-metric-card.cd-v,.ct.jf-metric-card.info-value,.ct.info-card.info-value,.ct.cd.cd-v { font-size: 17px !important; line-height: 1.18 !important; font-weight: 750 !important; letter-spacing: -0.015em !important; text-shadow: none !important;
+} /* Tela Minha Conta: compacta mais forte */.ct.cds.jf-metric-grid.jf-metric-card.cd-v { font-size: 17px !important; line-height: 1.17 !important; font-weight: 760 !important;
+} /* Email especificamente: menor para não quebrar pesado */.ct.cds.jf-metric-grid.jf-metric-card:nth-child(3).cd-v { font-size: 14.5px !important; line-height: 1.14 !important; font-weight: 720 !important; letter-spacing: -0.01em !important;
+} /* Nome e nível, que estavam muito grandes */.ct.cds.jf-metric-grid.jf-metric-card:nth-child(2).cd-v,.ct.cds.jf-metric-grid.jf-metric-card:nth-child(4).cd-v { font-size: 17px !important; line-height: 1.16 !important; font-weight: 760 !important;
+} /* IP, tempo e data */.ct.cds.jf-metric-grid.jf-metric-card:nth-child(5).cd-v,.ct.cds.jf-metric-grid.jf-metric-card:nth-child(6).cd-v,.ct.cds.jf-metric-grid.jf-metric-card:nth-child(7).cd-v { font-size: 16.5px !important; line-height: 1.16 !important; font-weight: 750 !important;
+} /* Cards gerais de dashboard/equipe/categorias */.ct.stat-info h3,.ct.equipe-card-valor,.ct.categoria-card-valor,.ct.logs-card-valor,.ct.produto-preco,.ct.modal-total-valor,.ct.resumo-linha.total span:last-child { font-size: 18px !important; line-height: 1.16 !important; font-weight: 780 !important; letter-spacing: -0.015em !important;
+} /* Rótulos dos cards um pouco menores e mais limpos */.ct.jf-metric-card.cd-l,.ct.info-card.info-label,.ct.cd.cd-l,.ct.logs-card-label { font-size: 10px !important; line-height: 1.2 !important; font-weight: 760 !important; letter-spacing:.015em !important;
+} /* Evita estouro de texto */.ct.jf-metric-card > div:last-child,.ct.jf-metric-card.cd-v,.ct.info-value,.ct.info-value.mono,.ct.cd-v { min-width: 0 !important; max-width: 100% !important; overflow-wrap: anywhere !important; word-break: break-word !important;
+} /* Cards ficam visualmente mais compactos */.ct.jf-metric-card { min-height: 82px !important; padding-top: 17px !important; padding-bottom: 17px !important;
+} /* Caso algum CSS antigo force Playfair/serif nos valores */.ct.cd-v,.ct.jf-metric-card.cd-v,.ct.stat-info h3,.ct.produto-preco,.ct.modal-total-valor,.ct.resumo-linha.total span:last-child { font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif !important;
+} /* Botões permanecem fortes, mas sem fonte exagerada */.ct button,.ct.bs,.ct.bt,.ct.btn-finalizar,.ct.btn-add { font-size: 12.5px !important;
+} /* Responsivo */
+@media (max-width: 760px) {.ct.jf-metric-card.cd-v,.ct.cd.cd-v,.ct.info-card.info-value { font-size: 15.5px !important; }.ct.cds.jf-metric-grid.jf-metric-card:nth-child(3).cd-v { font-size: 13.5px !important; }
+}

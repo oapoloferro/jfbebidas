@@ -1,0 +1,39 @@
+/*
+|--------------------------------------------------------------------------
+| JF Bebidas - Busca inteligente do PDV
+|--------------------------------------------------------------------------
+*/ body.jf-pdv-page.pdv-search-status { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin: 0 0 14px; padding: 11px 13px; border: 1px solid rgba(255, 184, 0,.18); border-radius: 12px; background: rgba(255, 184, 0,.035); color: var(--tx-soft); font-size: 12px; line-height: 1.35;
+} body.jf-pdv-page.pdv-search-status strong { color: var(--tx);
+} body.jf-pdv-page.pdv-search-status.status-left { display: inline-flex; align-items: center; gap: 8px;
+} body.jf-pdv-page.pdv-search-status.status-right { display: inline-flex; align-items: center; gap: 8px; color: var(--tx-soft);
+} body.jf-pdv-page.pdv-search-status kbd { display: inline-flex; align-items: center; justify-content: center; min-height: 20px; min-width: 28px; padding: 0 6px; border-radius: 5px; background: rgba(255, 255, 255,.06); border: 1px solid var(--cb); color: var(--tx); font-size: 10px; font-weight: 800;
+} /* Campo de busca com comportamento de autoidentificação */
+body.jf-pdv-page input.jf-pdv-smart-input { border-color: rgba(255, 184, 0,.55) !important; box-shadow: 0 0 0 3px rgba(255, 184, 0,.08) !important;
+} body.jf-pdv-page input.jf-pdv-smart-input:focus { border-color: var(--primary) !important; box-shadow: 0 0 0 4px rgba(255, 184, 0,.14) !important;
+} /* Produto filtrado/selecionado */
+body.jf-pdv-page.produto-card { transition: opacity.16s ease, transform.16s ease, border-color.16s ease, box-shadow.16s ease, background-color.16s ease !important;
+} body.jf-pdv-page.produto-card.jf-hidden-product { display: none !important;
+} body.jf-pdv-page.produto-card.jf-match-product { border-color: rgba(255, 184, 0,.65) !important; box-shadow: 0 14px 32px rgba(255, 184, 0,.14) !important;
+} body.jf-pdv-page.produto-card.jf-selected-product { transform: translateY(-3px) !important; border-color: var(--primary) !important; box-shadow: 0 0 0 2px rgba(255, 184, 0,.20), 0 18px 38px rgba(255, 184, 0,.18) !important;
+} body.jf-pdv-page.produto-card.jf-selected-product::after { content: "Produto identificado"; position: absolute; top: 10px; right: 10px; z-index: 3; background: var(--primary); color: #111; border-radius: 999px; padding: 5px 8px; font-size: 9px; font-weight: 900; text-transform: uppercase; letter-spacing:.03em;
+} /* Mensagem quando nada bate */
+body.jf-pdv-page.jf-smart-empty { display: none; min-height: 240px; place-items: center; text-align: center; padding: 30px 15px; color: var(--tx-soft);
+} body.jf-pdv-page.jf-smart-empty.is-visible { display: grid;
+} body.jf-pdv-page.jf-smart-empty-card { max-width: 360px;
+} body.jf-pdv-page.jf-smart-empty-icon { width: 56px; height: 56px; border-radius: 18px; margin: 0 auto 14px; display: inline-flex; align-items: center; justify-content: center; color: var(--primary); border: 1px solid rgba(255,184,0,.24); background: rgba(255,184,0,.06);
+} body.jf-pdv-page.jf-smart-empty-title { font-size: 18px; color: var(--tx); font-weight: 850; margin-bottom: 6px;
+} body.jf-pdv-page.jf-smart-empty-text { font-size: 13px; line-height: 1.45;
+} /* Informações do card de produto ficam mais organizadas */
+body.jf-pdv-page.produto-card.produto-body,
+body.jf-pdv-page.produto-card { min-width: 0;
+} body.jf-pdv-page.produto-card.produto-nome { line-height: 1.25 !important;
+} body.jf-pdv-page.produto-card.produto-cod,
+body.jf-pdv-page.produto-card.bc { display: inline-flex !important; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+} /* Botão buscar vira ação de filtro instantâneo */
+body.jf-pdv-page.pdv-busca button,
+body.jf-pdv-page.pdv-search-toolbar button { cursor: pointer !important;
+} body.jf-pdv-page.pdv-busca button.jf-busca-ativa,
+body.jf-pdv-page.pdv-search-toolbar button.jf-busca-ativa { box-shadow: 0 0 0 3px rgba(255, 184, 0,.12), 0 10px 22px rgba(255, 184, 0,.16) !important;
+} /* Responsivo */
+@media (max-width: 760px) { body.jf-pdv-page.pdv-search-status { align-items: flex-start; flex-direction: column; }
+}

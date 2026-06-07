@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.rodape_harmonico_sem_efeito_20260606_222243_d063b6a4.bak",
+    "token": "rodape_harmonico_sem_efeito_20260606_222243_d063b6a4",
+    "applied_at": "2026-06-06T22:22:44+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

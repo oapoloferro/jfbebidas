@@ -1,0 +1,43 @@
+{
+    "token": "notificacoes_extras_20260606_221914_2bd10456",
+    "files": {
+        "helper": {
+            "original": "C:\\xampp\\htdocs\\app\\core\\helpers\\ApoloNotificacoes.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\ApoloNotificacoes.php.notificacoes_extras_20260606_221914_2bd10456.bak",
+            "existed": true
+        },
+        "topo": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\topo.php.notificacoes_extras_20260606_221914_2bd10456.bak",
+            "existed": true
+        },
+        "rodape": {
+            "original": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.notificacoes_extras_20260606_221914_2bd10456.bak",
+            "existed": true
+        }
+    },
+    "applied_at": "2026-06-06T22:19:14+02:00",
+    "messages": [
+        "Helper ApoloNotificacoes.php atualizado com notificações extras.",
+        "Endpoint de notificações já estava instalado no topo.php.",
+        "Interface visual das notificações atualizada no rodape.php."
+    ],
+    "validations": {
+        "helper": {
+            "ok": true,
+            "mode": "php_lint",
+            "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\core\\helpers\\ApoloNotificacoes.php"
+        },
+        "topo": {
+            "ok": true,
+            "mode": "php_lint",
+            "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\topo.php"
+        },
+        "rodape": {
+            "ok": true,
+            "mode": "php_lint",
+            "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+        }
+    }
+}

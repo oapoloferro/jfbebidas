@@ -1,0 +1,66 @@
+{
+    "script": "apolo_pente_fino_notificacoes_v1",
+    "batch": "pente_fino_notificacoes_v1_20260607_063025_8c1ef116",
+    "created_at": "2026-06-07T06:30:26+02:00",
+    "files": {
+        "helper": {
+            "target": "C:\\xampp\\htdocs\\app\\core\\helpers\\ApoloNotificacoes.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\pente_fino_notificacoes_v1_20260607_063025_8c1ef116\\ApoloNotificacoes.php.helper.bak",
+            "existed": true
+        },
+        "notifications": {
+            "target": "C:\\xampp\\htdocs\\app\\storage\\apolo_notificacoes\\notifications.json",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\pente_fino_notificacoes_v1_20260607_063025_8c1ef116\\notifications.json.notifications.bak",
+            "existed": true
+        },
+        "presence": {
+            "target": "C:\\xampp\\htdocs\\app\\storage\\apolo_notificacoes\\presence.json",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\pente_fino_notificacoes_v1_20260607_063025_8c1ef116\\presence.json.presence.bak",
+            "existed": true
+        },
+        "seen": {
+            "target": "C:\\xampp\\htdocs\\app\\storage\\apolo_notificacoes\\seen.json",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\pente_fino_notificacoes_v1_20260607_063025_8c1ef116\\seen.json.seen.bak",
+            "existed": true
+        }
+    },
+    "stats": {
+        "helper": {
+            "heartbeat_replaced": 1
+        },
+        "notifications": {
+            "exists": true,
+            "before": 69,
+            "after": 2,
+            "removed_usuario_online": 34,
+            "removed_usuario_offline": 33,
+            "removed_total": 67,
+            "kept_types": {
+                "resumo_dia": 1,
+                "estoque_zero": 1
+            }
+        },
+        "presence": {
+            "exists": true,
+            "before": 1,
+            "after": 1,
+            "removed_stale": 0
+        }
+    },
+    "validations": {
+        "helper": {
+            "ok": true,
+            "mode": "php_lint",
+            "binary": "C:\\xampp\\php\\php.exe",
+            "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apo9A05.tmp.php"
+        }
+    },
+    "changes": [
+        "Heartbeat mantém presença interna, mas não publica mais usuário_online.",
+        "Heartbeat mantém presença interna, mas não publica mais usuário_offline.",
+        "Janela de offline aumentada para 300 segundos.",
+        "Sessões de presença com mais de 3600 segundos são removidas.",
+        "notifications.json foi limpo removendo usuario_online e usuario_offline antigos.",
+        "Notificações úteis foram preservadas."
+    ]
+}

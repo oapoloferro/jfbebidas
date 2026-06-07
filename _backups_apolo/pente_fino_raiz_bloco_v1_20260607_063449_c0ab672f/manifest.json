@@ -1,0 +1,24 @@
+{
+    "script": "apolo_pente_fino_raiz_bloco_v1",
+    "batch": "pente_fino_raiz_bloco_v1_20260607_063449_c0ab672f",
+    "created_at": "2026-06-07T06:34:49+02:00",
+    "root": "C:\\xampp\\htdocs",
+    "target": "C:\\xampp\\htdocs\\bloco.php",
+    "target_existed": true,
+    "disabled_path": "C:\\xampp\\htdocs\\_backups_apolo\\pente_fino_raiz_bloco_v1_20260607_063449_c0ab672f\\scripts_raiz_desativados\\bloco.php.disabled_20260607_063450",
+    "backup_path": "C:\\xampp\\htdocs\\_backups_apolo\\pente_fino_raiz_bloco_v1_20260607_063449_c0ab672f\\bloco.php.backup",
+    "validation_before": {
+        "ok": true,
+        "mode": "php_lint",
+        "binary": "C:\\xampp\\php\\php.exe",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\bloco.php"
+    },
+    "status": "DESATIVADO",
+    "changes": [
+        "bloco.php foi removido da raiz.",
+        "Uma cópia foi preservada em scripts_raiz_desativados.",
+        "Um backup foi preservado para reversão.",
+        "index.php não foi alterado.",
+        "Nenhum arquivo do sistema MVC foi alterado."
+    ]
+}

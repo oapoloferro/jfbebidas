@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.modal_titulo_finalizar_prata_v3_20260607_014034_ee793e27.bak",
+    "token": "modal_titulo_finalizar_prata_v3_20260607_014034_ee793e27",
+    "applied_at": "2026-06-07T01:40:35+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

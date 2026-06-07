@@ -1,0 +1,44 @@
+{
+    "script": "apolo_corrigir_logger_controller_v2",
+    "batch": "corrigir_logger_controller_v2_20260607_082940_b2bf7058",
+    "created_at": "2026-06-07T08:29:41+02:00",
+    "target": "C:\\xampp\\htdocs\\app\\core\\controller.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\corrigir_logger_controller_v2_20260607_082940_b2bf7058\\controller.php.antes_corrigir_logger.bak",
+    "before": {
+        "bytes": 1608,
+        "kb": 1.57,
+        "lines": 50,
+        "calls_logger": true,
+        "has_logger_method": false,
+        "exposes_paths": false,
+        "has_generic_view_error": true,
+        "sha1": "14bd86967c118feccdc28f275feebf012a7ea81e"
+    },
+    "after": {
+        "bytes": 2871,
+        "kb": 2.8,
+        "lines": 79,
+        "calls_logger": true,
+        "has_logger_method": true,
+        "exposes_paths": false,
+        "has_generic_view_error": true,
+        "sha1": "e52289c322471d511da0b90f06f229fa4e9afe9d"
+    },
+    "stats": {
+        "logger_method_inserted": 1
+    },
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "binary": "C:\\xampp\\php\\php.exe",
+        "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apoC67A.tmp.php"
+    },
+    "changes": [
+        "Garantido que o método registrarErroView() existe em Controller.",
+        "Mantida a mensagem genérica de erro de view.",
+        "Mantido registro interno em logs/view_errors_YYYY-MM.log.",
+        "Não alterou rotas, controllers filhos, models, banco ou layout.",
+        "Backup completo criado antes da escrita.",
+        "Validação PHP executada após alteração."
+    ]
+}

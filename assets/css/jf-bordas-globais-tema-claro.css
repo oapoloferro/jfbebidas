@@ -1,0 +1,153 @@
+/*
+|--------------------------------------------------------------------------
+| JF Bebidas - Bordas globais para tema claro
+|--------------------------------------------------------------------------
+| Escopo: tema claro apenas.
+| O objetivo é deixar cards, painéis, formulários e tabelas visíveis no fundo claro.
+|--------------------------------------------------------------------------
+*/ /* Variáveis de borda/sombra para tema claro */
+body:not(.dark) { --jf-light-border: rgba(18, 18, 18,.145); --jf-light-border-soft: rgba(18, 18, 18,.105); --jf-light-border-gold: rgba(255, 184, 0,.44); --jf-light-card-bg: linear-gradient(180deg, rgba(255,255,255,.985), rgba(249,249,249,.945)); --jf-light-panel-bg: linear-gradient(180deg, rgba(255,255,255,.97), rgba(247,247,247,.93)); --jf-light-shadow: 0 12px 30px rgba(0,0,0,.075); --jf-light-shadow-soft: 0 8px 22px rgba(0,0,0,.055);
+} /* Cards e blocos gerais do sistema */
+body:not(.dark).bx,
+body:not(.dark).cd,
+body:not(.dark).card,
+body:not(.dark).form-card,
+body:not(.dark).box,
+body:not(.dark).panel,
+body:not(.dark) section.bx,
+body:not(.dark) article.card,
+body:not(.dark).jf-metric-card,
+body:not(.dark).info-card,
+body:not(.dark).metric-card,
+body:not(.dark).dashboard-card,
+body:not(.dark).stat-card,
+body:not(.dark).resumo-card,
+body:not(.dark).content-card { border: 1px solid var(--jf-light-border) !important; background: var(--jf-light-card-bg) !important; box-shadow: var(--jf-light-shadow-soft) !important;
+} /* Hover discreto para blocos clicáveis */
+body:not(.dark).bx:hover,
+body:not(.dark).cd:hover,
+body:not(.dark).card:hover,
+body:not(.dark).jf-metric-card:hover,
+body:not(.dark).info-card:hover,
+body:not(.dark).metric-card:hover,
+body:not(.dark).dashboard-card:hover,
+body:not(.dark).stat-card:hover { border-color: var(--jf-light-border-gold) !important; box-shadow: 0 14px 32px rgba(0,0,0,.085), 0 0 0 3px rgba(255,184,0,.045) !important;
+} /* PDV: hero, painel de busca, painel do pedido e cards superiores */
+body:not(.dark).pdv-hero-direct,
+body:not(.dark).pdv-left,
+body:not(.dark).pdv-right,
+body:not(.dark).pdv-status-direct.pdv-status-card,
+body:not(.dark).pdv-product-card,
+body:not(.dark).pdv-order-item,
+body:not(.dark).pdv-modal-card,
+body:not(.dark).pdv-help,
+body:not(.dark).pdv-summary,
+body:not(.dark).pdv-order-meta,
+body:not(.dark).pdv-troco-para-wrap { border: 1px solid var(--jf-light-border) !important; background: var(--jf-light-panel-bg) !important; box-shadow: var(--jf-light-shadow-soft) !important;
+} /* PDV: destaque dos cards superiores */
+body:not(.dark).pdv-status-direct.pdv-status-card { border-color: rgba(18,18,18,.16) !important; box-shadow: 0 12px 28px rgba(0,0,0,.075), inset 0 1px 0 rgba(255,255,255,.88) !important;
+} body:not(.dark).pdv-status-direct.pdv-status-card.pdv-status-icon { border: 1px solid rgba(255,184,0,.42) !important; background: rgba(255,184,0,.085) !important; color: #d49400 !important; box-shadow: inset 0 1px 0 rgba(255,255,255,.78) !important;
+} body:not(.dark).pdv-status-direct.pdv-status-card.pdv-status-label { color: rgba(30,30,30,.62) !important;
+} body:not(.dark).pdv-status-direct.pdv-status-card.pdv-status-value { color: #202020 !important;
+} /* PDV: busca e inputs */
+body:not(.dark).pdv-search-wrap input,
+body:not(.dark).pdv-qty input,
+body:not(.dark).qty-input,
+body:not(.dark).pdv-price-input,
+body:not(.dark).pdv-modal-card input,
+body:not(.dark).pdv-modal-card textarea,
+body:not(.dark).pdv-modal-card select,
+body:not(.dark) input,
+body:not(.dark) select,
+body:not(.dark) textarea { border: 1px solid rgba(18,18,18,.18) !important; background: rgba(255,255,255,.96) !important; box-shadow: inset 0 1px 0 rgba(255,255,255,.8) !important;
+} body:not(.dark).pdv-search-wrap input:focus,
+body:not(.dark) input:focus,
+body:not(.dark) select:focus,
+body:not(.dark) textarea:focus { border-color: rgba(255,184,0,.72) !important; box-shadow: 0 0 0 3px rgba(255,184,0,.12), inset 0 1px 0 rgba(255,255,255,.9) !important;
+} /* Produtos/listas */
+body:not(.dark).produto-card,
+body:not(.dark).produto-item,
+body:not(.dark).card-produto,
+body:not(.dark).categoria-card,
+body:not(.dark).usuario-card,
+body:not(.dark).equipe-card,
+body:not(.dark).log-card,
+body:not(.dark).historico-card,
+body:not(.dark).compra-card,
+body:not(.dark).venda-card { border: 1px solid var(--jf-light-border) !important; background: var(--jf-light-card-bg) !important; box-shadow: var(--jf-light-shadow-soft) !important;
+} /* Cabeçalhos internos / containers de seção */
+body:not(.dark).section-card,
+body:not(.dark).section-box,
+body:not(.dark).lista-card,
+body:not(.dark).tabela-card,
+body:not(.dark).painel-card,
+body:not(.dark).admin-card,
+body:not(.dark).config-card,
+body:not(.dark).search-card,
+body:not(.dark).filter-card,
+body:not(.dark).upload-box,
+body:not(.dark).jf-upload-box,
+body:not(.dark).img-box { border: 1px solid var(--jf-light-border) !important; background: var(--jf-light-panel-bg) !important; box-shadow: var(--jf-light-shadow-soft) !important;
+} /* Tabelas */
+body:not(.dark) table { border: 1px solid var(--jf-light-border) !important; box-shadow: var(--jf-light-shadow-soft) !important; border-radius: 14px !important; overflow: hidden !important;
+} body:not(.dark) table th { border-bottom: 1px solid rgba(18,18,18,.14) !important;
+} body:not(.dark) table td { border-bottom: 1px solid rgba(18,18,18,.095) !important;
+} /* Linhas e divisórias que somem no tema claro */
+body:not(.dark) hr,
+body:not(.dark).divider,
+body:not(.dark).linha,
+body:not(.dark).sep,
+body:not(.dark).separador { border-color: rgba(18,18,18,.12) !important;
+} /* Modais e popups */
+body:not(.dark).modal,
+body:not(.dark).modal-card,
+body:not(.dark).popup,
+body:not(.dark).dialog,
+body:not(.dark).pdv-modal-card { border: 1px solid var(--jf-light-border) !important; background: var(--jf-light-card-bg) !important; box-shadow: 0 24px 70px rgba(0,0,0,.16) !important;
+} /* Botões transparentes/secundários que somem */
+body:not(.dark).pdv-secondary-btn,
+body:not(.dark).btn-secondary,
+body:not(.dark).bt-sec,
+body:not(.dark) a.bt,
+body:not(.dark) button.bt { border: 1px solid rgba(18,18,18,.17) !important; background: rgba(255,255,255,.78) !important;
+} /* Badges e chips claros */
+body:not(.dark).badge,
+body:not(.dark).chip,
+body:not(.dark).tag-soft,
+body:not(.dark).status-chip,
+body:not(.dark).user-session-chip { border: 1px solid rgba(18,18,18,.13) !important; background: rgba(255,255,255,.82) !important;
+} /* Minha conta / cards de perfil */
+body:not(.dark).profile-card,
+body:not(.dark).account-card,
+body:not(.dark).minha-conta-card,
+body:not(.dark).senha-card { border: 1px solid var(--jf-light-border) !important; background: var(--jf-light-card-bg) !important; box-shadow: var(--jf-light-shadow-soft) !important;
+} /* Equipe: blocos admin/gerente/vendedor */
+body:not(.dark).jf-type-box,
+body:not(.dark).tipo-usuario-card,
+body:not(.dark).role-card,
+body:not(.dark).admin,
+body:not(.dark).gerente,
+body:not(.dark).vendedor { border-color: rgba(18,18,18,.14) !important;
+} /* Mantém tema escuro praticamente intacto */
+body.dark.bx,
+body.dark.cd,
+body.dark.card,
+body.dark.pdv-status-direct.pdv-status-card,
+body.dark.pdv-left,
+body.dark.pdv-right,
+body.dark.pdv-product-card,
+body.dark.pdv-order-item,
+body.dark.pdv-modal-card { border-color: rgba(255,255,255,.09) !important;
+} /* Não força borda em ícones internos genéricos */
+body:not(.dark).jf-icon,
+body:not(.dark).cx-svg,
+body:not(.dark).pdv-status-icon svg,
+body:not(.dark) svg { box-shadow: none;
+} /* Correção extra para grids que têm muitos cards espaçados */
+body:not(.dark).cds > *,
+body:not(.dark).grid >.cd,
+body:not(.dark).grid >.card,
+body:not(.dark).jf-metric-grid > *,
+body:not(.dark).stats-grid > *,
+body:not(.dark).metric-grid > * { border-color: var(--jf-light-border) !important;
+}

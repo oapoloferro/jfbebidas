@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.modal_claro_bordas_efeitos_20260607_013240_d9d273ee.bak",
+    "token": "modal_claro_bordas_efeitos_20260607_013240_d9d273ee",
+    "applied_at": "2026-06-07T01:32:40+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

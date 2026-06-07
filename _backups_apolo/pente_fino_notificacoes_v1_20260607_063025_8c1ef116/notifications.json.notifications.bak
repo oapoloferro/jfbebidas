@@ -1,0 +1,897 @@
+[
+    {
+        "id": "apn_6a247fec8d7a41.32975866",
+        "ts": 1780776940,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1"
+        }
+    },
+    {
+        "id": "apn_6a2480c5eaabc6.31187090",
+        "ts": 1780777157,
+        "type": "resumo_dia",
+        "title": "Resumo do caixa hoje",
+        "message": "Hoje já foram registradas 1 venda(s), totalizando R$ 5,00.",
+        "audience": "all",
+        "extra": {
+            "dia": "2026-06-06",
+            "dedup": "resumo_dia_2026-06-06"
+        }
+    },
+    {
+        "id": "apn_6a248ee89e13d5.31070811",
+        "ts": 1780780776,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_cmdapsninna9atd4oa66j3v094_20260606181936"
+        }
+    },
+    {
+        "id": "apn_6a248f2bcf4c03.94926881",
+        "ts": 1780780843,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_7ogb8eh0pbvrfc7ht917koclql_20260606182043"
+        }
+    },
+    {
+        "id": "apn_6a248f77637511.69598247",
+        "ts": 1780780919,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_lqb43c688blqd7msrggh89p5f6_20260606182159"
+        }
+    },
+    {
+        "id": "apn_6a248fb6355b86.28190415",
+        "ts": 1780780982,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_cmdapsninna9atd4oa66j3v094_20260606182302"
+        }
+    },
+    {
+        "id": "apn_6a249019854233.86216658",
+        "ts": 1780781081,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_9eo66tomh37tvjhj53o9c5v88r_20260606182441"
+        }
+    },
+    {
+        "id": "apn_6a24905b694323.60272144",
+        "ts": 1780781147,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_lqb43c688blqd7msrggh89p5f6_20260606182547"
+        }
+    },
+    {
+        "id": "apn_6a249805cbc9f2.70878625",
+        "ts": 1780783109,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_hncnavfdhhof71hgg96ipujh0j_20260606185829"
+        }
+    },
+    {
+        "id": "apn_6a249805cef941.34769251",
+        "ts": 1780783109,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_9eo66tomh37tvjhj53o9c5v88r_20260606185829"
+        }
+    },
+    {
+        "id": "apn_6a24997d264f96.57865348",
+        "ts": 1780783485,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_t7ablh95usgtbkra7q4agqv1at_20260606190445"
+        }
+    },
+    {
+        "id": "apn_6a249a95efbdc0.04482619",
+        "ts": 1780783765,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_bqordjikt3edigtk3eqbcu40n4_20260606190925"
+        }
+    },
+    {
+        "id": "apn_6a249a95f1fb22.06371413",
+        "ts": 1780783765,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_hncnavfdhhof71hgg96ipujh0j_20260606190925"
+        }
+    },
+    {
+        "id": "apn_6a249a96006e13.35783558",
+        "ts": 1780783766,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_t7ablh95usgtbkra7q4agqv1at_20260606190925"
+        }
+    },
+    {
+        "id": "apn_6a24a8afcb23d4.27168790",
+        "ts": 1780787375,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_7hll1fec77g6304kc5fj6qjf72_20260606200935"
+        }
+    },
+    {
+        "id": "apn_6a24a8e6d66647.79986238",
+        "ts": 1780787430,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_6f988kt6ok74dm82h2eti3nb0r_20260606201030"
+        }
+    },
+    {
+        "id": "apn_6a24a8f1253028.94906915",
+        "ts": 1780787441,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_bqordjikt3edigtk3eqbcu40n4_20260606201041"
+        }
+    },
+    {
+        "id": "apn_6a24a9142990d3.98742767",
+        "ts": 1780787476,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_7hll1fec77g6304kc5fj6qjf72_20260606201116"
+        }
+    },
+    {
+        "id": "apn_6a24b0a6b5ab41.31651800",
+        "ts": 1780789414,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_ir69bh5i81ug4ae1nfi29r64k1_20260606204334"
+        }
+    },
+    {
+        "id": "apn_6a24b0d916e570.12010789",
+        "ts": 1780789465,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_6f988kt6ok74dm82h2eti3nb0r_20260606204425"
+        }
+    },
+    {
+        "id": "apn_6a24b6c5257e78.86149527",
+        "ts": 1780790981,
+        "type": "estoque_zero",
+        "title": "Produto esgotado",
+        "message": "Refrig. Coca Cola Lata 350 ml ficou sem estoque.",
+        "audience": "all",
+        "extra": {
+            "id": 3,
+            "produto": "Refrig. Coca Cola Lata 350 ml",
+            "dedup": "produto_out_3_20260606"
+        }
+    },
+    {
+        "id": "apn_6a24b9fbd24c82.97955344",
+        "ts": 1780791803,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_4kffjl8a26ohh148hiqv713lki_20260606212323"
+        }
+    },
+    {
+        "id": "apn_6a24b9fbd5f4f4.92609637",
+        "ts": 1780791803,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_ir69bh5i81ug4ae1nfi29r64k1_20260606212323"
+        }
+    },
+    {
+        "id": "apn_6a24bb0196c914.54742111",
+        "ts": 1780792065,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_ahqf38bj6c1frgdqvraj0blgdl_20260606212745"
+        }
+    },
+    {
+        "id": "apn_6a24bc00d89243.58141705",
+        "ts": 1780792320,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_ahqf38bj6c1frgdqvraj0blgdl_20260606213200"
+        }
+    },
+    {
+        "id": "apn_6a24bc05ecce32.13858982",
+        "ts": 1780792325,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_ahqf38bj6c1frgdqvraj0blgdl_20260606213205"
+        }
+    },
+    {
+        "id": "apn_6a24bc77d0e4d4.11749093",
+        "ts": 1780792439,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_ahqf38bj6c1frgdqvraj0blgdl_20260606213359"
+        }
+    },
+    {
+        "id": "apn_6a24bd602f2a91.63726990",
+        "ts": 1780792672,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_ahqf38bj6c1frgdqvraj0blgdl_20260606213752"
+        }
+    },
+    {
+        "id": "apn_6a24bdf792fb40.12599613",
+        "ts": 1780792823,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_ahqf38bj6c1frgdqvraj0blgdl_20260606214023"
+        }
+    },
+    {
+        "id": "apn_6a24be312ad4c7.73217145",
+        "ts": 1780792881,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_ahqf38bj6c1frgdqvraj0blgdl_20260606214121"
+        }
+    },
+    {
+        "id": "apn_6a24be6c1e4327.59417573",
+        "ts": 1780792940,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_ecqhus0q7pa1t471aooo5tn8nj_20260606214220"
+        }
+    },
+    {
+        "id": "apn_6a24be9d762997.81051001",
+        "ts": 1780792989,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_ahqf38bj6c1frgdqvraj0blgdl_20260606214309"
+        }
+    },
+    {
+        "id": "apn_6a24bf620d95f8.05491256",
+        "ts": 1780793186,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_ecqhus0q7pa1t471aooo5tn8nj_20260606214626"
+        }
+    },
+    {
+        "id": "apn_6a24bffeba17b2.65805948",
+        "ts": 1780793342,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_ecqhus0q7pa1t471aooo5tn8nj_20260606214902"
+        }
+    },
+    {
+        "id": "apn_6a24c070099d07.95192988",
+        "ts": 1780793456,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_ecqhus0q7pa1t471aooo5tn8nj_20260606215056"
+        }
+    },
+    {
+        "id": "apn_6a24c084233593.62402822",
+        "ts": 1780793476,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_ecqhus0q7pa1t471aooo5tn8nj_20260606215116"
+        }
+    },
+    {
+        "id": "apn_6a24c105c79708.82629062",
+        "ts": 1780793605,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_ecqhus0q7pa1t471aooo5tn8nj_20260606215325"
+        }
+    },
+    {
+        "id": "apn_6a24c14d0ca9d4.51542291",
+        "ts": 1780793677,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_ecqhus0q7pa1t471aooo5tn8nj_20260606215437"
+        }
+    },
+    {
+        "id": "apn_6a24c1a84a92a5.51118773",
+        "ts": 1780793768,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_ecqhus0q7pa1t471aooo5tn8nj_20260606215608"
+        }
+    },
+    {
+        "id": "apn_6a24c1ba20f3a0.91224354",
+        "ts": 1780793786,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_ecqhus0q7pa1t471aooo5tn8nj_20260606215626"
+        }
+    },
+    {
+        "id": "apn_6a24c218490441.56989998",
+        "ts": 1780793880,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_ecqhus0q7pa1t471aooo5tn8nj_20260606215800"
+        }
+    },
+    {
+        "id": "apn_6a24c2a905e4d4.30881918",
+        "ts": 1780794025,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_ecqhus0q7pa1t471aooo5tn8nj_20260606220025"
+        }
+    },
+    {
+        "id": "apn_6a24c304a0f316.81373534",
+        "ts": 1780794116,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_ecqhus0q7pa1t471aooo5tn8nj_20260606220156"
+        }
+    },
+    {
+        "id": "apn_6a24c449c516f0.55874782",
+        "ts": 1780794441,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_ecqhus0q7pa1t471aooo5tn8nj_20260606220721"
+        }
+    },
+    {
+        "id": "apn_6a24c49ad04ce1.11731187",
+        "ts": 1780794522,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_ecqhus0q7pa1t471aooo5tn8nj_20260606220842"
+        }
+    },
+    {
+        "id": "apn_6a24c7a2afa4f4.14024353",
+        "ts": 1780795298,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_ecqhus0q7pa1t471aooo5tn8nj_20260606222138"
+        }
+    },
+    {
+        "id": "apn_6a24c810c37945.82752476",
+        "ts": 1780795408,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_f6vuajscf9efo8ma6t3l4d30oc_20260606222328"
+        }
+    },
+    {
+        "id": "apn_6a24c810c66108.37577921",
+        "ts": 1780795408,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_ecqhus0q7pa1t471aooo5tn8nj_20260606222328"
+        }
+    },
+    {
+        "id": "apn_6a24c856eaf810.89921975",
+        "ts": 1780795478,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_4kffjl8a26ohh148hiqv713lki_20260606222438"
+        }
+    },
+    {
+        "id": "apn_6a24ca10be9a26.45499819",
+        "ts": 1780795920,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_bo63vp1nt543j47itnl6itell6_20260606223200"
+        }
+    },
+    {
+        "id": "apn_6a24ca10c23509.43636100",
+        "ts": 1780795920,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_f6vuajscf9efo8ma6t3l4d30oc_20260606223200"
+        }
+    },
+    {
+        "id": "apn_6a24cdddaab5f3.24745531",
+        "ts": 1780796893,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_i7nn1ffknghb1kut9qdr29d029_20260606224813"
+        }
+    },
+    {
+        "id": "apn_6a24cdddaf06d3.21870753",
+        "ts": 1780796893,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_bo63vp1nt543j47itnl6itell6_20260606224813"
+        }
+    },
+    {
+        "id": "apn_6a24d318e6f823.25388091",
+        "ts": 1780798232,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_ls1fv7gfgj73uifpkv012d15q0_20260606231032"
+        }
+    },
+    {
+        "id": "apn_6a24d34a007f30.85241025",
+        "ts": 1780798282,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_i7nn1ffknghb1kut9qdr29d029_20260606231122"
+        }
+    },
+    {
+        "id": "apn_6a24d4333c1058.37328408",
+        "ts": 1780798515,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_ketj56uuqhdlnoa3sf4bim2o3q_20260606231515"
+        }
+    },
+    {
+        "id": "apn_6a24d47b407c21.64516679",
+        "ts": 1780798587,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_ls1fv7gfgj73uifpkv012d15q0_20260606231627"
+        }
+    },
+    {
+        "id": "apn_6a24d68b3dc774.80013560",
+        "ts": 1780799115,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_1g4vr5nstd4tl7gdrhth4ct6qt_20260606232515"
+        }
+    },
+    {
+        "id": "apn_6a24d6ae5fb796.29058914",
+        "ts": 1780799150,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_cbg8nhlqdm0he25pshul3vacm7_20260606232550"
+        }
+    },
+    {
+        "id": "apn_6a24d6ec2e4a05.27941374",
+        "ts": 1780799212,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_1g4vr5nstd4tl7gdrhth4ct6qt_20260606232652"
+        }
+    },
+    {
+        "id": "apn_6a24d7175c5b77.20066602",
+        "ts": 1780799255,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_cbg8nhlqdm0he25pshul3vacm7_20260606232735"
+        }
+    },
+    {
+        "id": "apn_6a24df1ada7425.05559344",
+        "ts": 1780801306,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_e53uhisjq1fdtr2f67l25ceutv_20260607000146"
+        }
+    },
+    {
+        "id": "apn_6a24df1adea1c1.18422416",
+        "ts": 1780801306,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_ketj56uuqhdlnoa3sf4bim2o3q_20260607000146"
+        }
+    },
+    {
+        "id": "apn_6a24e0280901a6.16676851",
+        "ts": 1780801576,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_dkdbesqd5jpp23vjkdc3k5vmek_20260607000616"
+        }
+    },
+    {
+        "id": "apn_6a24e0280dfc57.00964629",
+        "ts": 1780801576,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_e53uhisjq1fdtr2f67l25ceutv_20260607000616"
+        }
+    },
+    {
+        "id": "apn_6a24e06e2b63a4.62265608",
+        "ts": 1780801646,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_4jop1mtmss2abof8smieimjjvc_20260607000726"
+        }
+    },
+    {
+        "id": "apn_6a24e0aed39ca7.62403975",
+        "ts": 1780801710,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_dkdbesqd5jpp23vjkdc3k5vmek_20260607000830"
+        }
+    },
+    {
+        "id": "apn_6a24ed52124003.48466209",
+        "ts": 1780804946,
+        "type": "usuario_online",
+        "title": "Usuário entrou no painel",
+        "message": "Administrador entrou no site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "online_mt1esfel3368gmtpm1e5ugttr0_20260607010226"
+        }
+    },
+    {
+        "id": "apn_6a24ed52153301.21059192",
+        "ts": 1780804946,
+        "type": "usuario_offline",
+        "title": "Usuário saiu do painel",
+        "message": "Administrador saiu do site.",
+        "audience": "all",
+        "extra": {
+            "usuario": "Administrador",
+            "id": "1",
+            "dedup": "offline_4jop1mtmss2abof8smieimjjvc_20260607010226"
+        }
+    }
+]

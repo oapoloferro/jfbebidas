@@ -1,0 +1,19 @@
+{
+    "script": "apolo_pente_fino_raiz_scripts_v2",
+    "batch": "pente_fino_raiz_scripts_v2_20260607_064214_2d7a34df",
+    "created_at": "2026-06-07T06:42:14+02:00",
+    "root": "C:\\xampp\\htdocs",
+    "self": "script.php",
+    "moved": [],
+    "kept": [
+        {
+            "file": "C:\\xampp\\htdocs\\index.php",
+            "reason": "arquivo principal do sistema"
+        },
+        {
+            "file": "C:\\xampp\\htdocs\\script.php",
+            "reason": "script atual de manutenção"
+        }
+    ],
+    "status": "NADA_A_DESATIVAR"
+}

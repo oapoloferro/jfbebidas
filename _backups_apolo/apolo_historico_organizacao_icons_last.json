@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\compra\\index.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\compra_index.php.historico_organizacao_icons_20260606_213337_49333e47.bak",
+    "token": "historico_organizacao_icons_20260606_213337_49333e47",
+    "applied_at": "2026-06-06T21:33:37+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\compra\\index.php"
+    }
+}

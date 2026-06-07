@@ -1,0 +1,83 @@
+{
+    "script": "apolo_remover_headers_historico_v6",
+    "batch": "remover_headers_historico_v6_20260607_194156_f6505056",
+    "created_at": "2026-06-07T19:41:57+02:00",
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\remover_headers_historico_v6_20260607_194156_f6505056\\rodape.php.antes_remover_headers_historico_v6.bak",
+    "before": {
+        "bytes": 235014,
+        "kb": 229.51,
+        "lines": 6712,
+        "style_blocks": 18,
+        "script_blocks": 24,
+        "apolo_markers": 38,
+        "has_v5": false,
+        "has_v6": true,
+        "sha1": "a0a87b70ff8743ba9d9b7cd784a44be5309abc18"
+    },
+    "after": {
+        "bytes": 235014,
+        "kb": 229.51,
+        "lines": 6712,
+        "style_blocks": 18,
+        "script_blocks": 24,
+        "apolo_markers": 38,
+        "has_v5": false,
+        "has_v6": true,
+        "sha1": "a0a87b70ff8743ba9d9b7cd784a44be5309abc18"
+    },
+    "removed_header_blocks": [
+        {
+            "marker": "APOLO_REMOVER_TODOS_HEADERS_PAGINAS_V5",
+            "removed_blocks": 0
+        },
+        {
+            "marker": "APOLO_REMOVER_HEADERS_HISTORICO_V6",
+            "removed_blocks": 1
+        },
+        {
+            "marker": "APOLO_HEADERS_ESTOQUE_V7",
+            "removed_blocks": 0
+        },
+        {
+            "marker": "APOLO_HEADERS_PAGINAS_RESTAURADO_V2",
+            "removed_blocks": 0
+        },
+        {
+            "marker": "APOLO_HEADERS_PAGINAS_MINIMALISTA_V3",
+            "removed_blocks": 0
+        },
+        {
+            "marker": "APOLO_HEADERS_PAGINAS_MINIMALISTA_SEM_CAIXA_V4",
+            "removed_blocks": 0
+        }
+    ],
+    "protected_markers_checked": [
+        "APOLO_MANTER_SESSAO_JS",
+        "APOLO_HISTORICO_INSIGHTS_UI",
+        "APOLO_CORRIGIR_FILTROS_HISTORICO",
+        "APOLO_HISTORICO_PAGAMENTO_COLUNA",
+        "APOLO_QUANTIDADE_DIGITACAO_SEM_REFRESH",
+        "APOLO_FORMA_PAGAMENTO_ESTILO_NOVO_V4",
+        "APOLO_PAGAMENTO_V4_BLOQUEIO_SEM_PRODUTO",
+        "APOLO_MODAL_PAGAMENTO_ALINHAMENTO",
+        "APOLO_CAIXA_FINALIZAR_VENDA_V1",
+        "APOLO_PRODUTOS_LAYOUT_ZERO_V4",
+        "APOLO_NOTIFICACOES_SINO_V2"
+    ],
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "binary": "C:\\xampp\\php\\php.exe",
+        "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apo2529.tmp.php"
+    },
+    "changes": [
+        "Removido V5 e instalado V6.",
+        "V6 remove sobras de header do Histórico com regras mais fortes.",
+        "Não cria header novo.",
+        "Não remove tabelas, filtros, botões, formulários ou conteúdo operacional.",
+        "Não altera banco, controllers, models, topo.php ou views.",
+        "Backup completo criado antes da escrita.",
+        "Validação PHP executada após alteração."
+    ]
+}

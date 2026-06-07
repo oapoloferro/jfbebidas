@@ -1,0 +1,7 @@
+/* Sessão 60 minutos - contador visual */.user-session-chip { transition: border-color.18s ease, background-color.18s ease, color.18s ease, box-shadow.18s ease;
+}.user-session-chip strong,
+#sessionTimerText { min-width: 56px; display: inline-block; text-align: center; color: var(--primary, #ffb800) !important; font-variant-numeric: tabular-nums; letter-spacing:.03em;
+}.user-session-chip.sessao-aviso { border-color: rgba(255, 184, 0,.55) !important; background: rgba(255, 184, 0,.08) !important;
+}.user-session-chip.sessao-critica { border-color: rgba(231, 76, 60,.75) !important; background: rgba(231, 76, 60,.11) !important; box-shadow: 0 0 0 3px rgba(231, 76, 60,.08);
+}.user-session-chip.sessao-critica strong,.user-session-chip.sessao-critica #sessionTimerText { color: var(--danger, #e74c3c) !important;
+}

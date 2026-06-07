@@ -1,0 +1,14 @@
+{
+    "files": {
+        "topo": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\topo.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\topo.php.antes_remover_logo_antiga_v9_topo.20260607_030614.bak"
+        },
+        "rodape": {
+            "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.antes_remover_logo_antiga_v9_rodape.20260607_030614.bak"
+        }
+    },
+    "removed_logo_blocks_in_topo": 1,
+    "applied_at": "2026-06-07T03:06:16+02:00"
+}

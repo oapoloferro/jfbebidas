@@ -1,0 +1,28 @@
+/* ========================================================= JF Bebidas - Pesquisa inteligente unificada de produtos ========================================================= */.jf-prod-original-search-hidden { display: none !important;
+}.jf-prod-search-smart-area { display: grid !important; gap: 14px !important; margin: 16px 0 18px !important; padding: 18px !important; border-radius: 18px !important; border: 1px solid rgba(255,184,0,.22) !important; background: linear-gradient(180deg, rgba(255,184,0,.03), rgba(255,255,255,.01)) !important;
+} body:not(.dark).jf-prod-search-smart-area { background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(255,250,238,.96)) !important; border-color: rgba(0,0,0,.10) !important; box-shadow: 0 8px 20px rgba(0,0,0,.04) !important;
+}.jf-prod-search-smart-title { display: flex !important; align-items: center !important; gap: 10px !important; margin: 0 !important; font-size: 14px !important; line-height: 1.1 !important; font-weight: 900 !important; text-transform: uppercase !important; color: var(--tx, #f2f2f2) !important; letter-spacing:.02em !important;
+}.jf-prod-search-smart-title svg,.jf-prod-search-smart-field label svg,.jf-prod-search-result-info svg,.jf-prod-search-smart-btn svg,.jf-prod-search-clear-btn svg { width: 15px !important; height: 15px !important; min-width: 15px !important; min-height: 15px !important; display: inline-block !important; vertical-align: middle !important; flex: 0 0 15px !important;
+}.jf-prod-search-smart-title svg,.jf-prod-search-smart-field label svg,.jf-prod-search-result-info svg { color: var(--primary, #f4b400) !important; stroke: currentColor !important;
+}.jf-prod-search-smart-grid { display: grid !important; grid-template-columns: minmax(0, 1fr) minmax(220px,.44fr) 150px 128px !important; gap: 12px !important; align-items: end !important;
+}.jf-prod-search-smart-field { display: grid !important; gap: 7px !important;
+}.jf-prod-search-smart-field label { display: inline-flex !important; align-items: center !important; gap: 7px !important; margin: 0 !important; font-size: 10.5px !important; line-height: 1 !important; font-weight: 900 !important; letter-spacing:.035em !important; text-transform: uppercase !important; color: var(--tx-soft, #b6b6b6) !important;
+}.jf-prod-search-smart-input-wrap { position: relative !important;
+}.jf-prod-search-smart-input-wrap > svg { position: absolute !important; left: 14px !important; top: 50% !important; transform: translateY(-50%) !important; pointer-events: none !important;
+}.jf-prod-search-smart-area input,.jf-prod-search-smart-area select { width: 100% !important; height: 44px !important; min-height: 44px !important; border-radius: 13px !important; box-sizing: border-box !important;
+}.jf-prod-search-smart-input-wrap input { padding-left: 42px !important;
+}.jf-prod-search-smart-btn,.jf-prod-search-clear-btn { height: 44px !important; min-height: 44px !important; border-radius: 13px !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important; font-size: 12px !important; font-weight: 900 !important; text-transform: uppercase !important; white-space: nowrap !important; cursor: pointer !important;
+}.jf-prod-search-smart-btn span,.jf-prod-search-clear-btn span { display: inline-block !important; line-height: 1 !important;
+}.jf-prod-search-smart-btn svg { color: #111 !important; stroke: #111 !important;
+}.jf-prod-search-clear-btn { background: rgba(255,255,255,.02) !important; border: 1px solid rgba(255,255,255,.12) !important; color: var(--tx, #f2f2f2) !important;
+} body:not(.dark).jf-prod-search-clear-btn { background: #fff !important; border-color: rgba(0,0,0,.12) !important; color: #222 !important;
+}.jf-prod-search-result-info { min-height: 36px !important; padding: 10px 12px !important; border-radius: 12px !important; border: 1px solid rgba(255,184,0,.16) !important; background: rgba(255,184,0,.045) !important; color: var(--tx-soft, #c1c1c1) !important; font-size: 12px !important; line-height: 1.35 !important; display: flex !important; align-items: center !important; gap: 8px !important;
+}.jf-prod-search-result-info strong { color: var(--tx, #fff) !important;
+}.jf-prod-empty-row td { text-align: center !important; padding: 24px !important;
+}.jf-prod-empty-box { padding: 22px !important; border-radius: 16px !important; border: 1px dashed rgba(255,184,0,.34) !important; background: rgba(255,184,0,.04) !important; text-align: center !important; color: var(--tx-soft, #c1c1c1) !important;
+}.jf-prod-empty-box strong { display: block !important; margin-bottom: 5px !important; color: var(--tx, #fff) !important;
+} tr.jf-prod-row-visible { animation: jfProdutoAparece.16s ease-out both;
+} @keyframes jfProdutoAparece { from { opacity:.55; transform: translateY(2px); } to { opacity: 1; transform: translateY(0); }
+} @media (max-width: 980px) {.jf-prod-search-smart-grid { grid-template-columns: 1fr 1fr !important; }
+} @media (max-width: 650px) {.jf-prod-search-smart-grid { grid-template-columns: 1fr !important; }
+}

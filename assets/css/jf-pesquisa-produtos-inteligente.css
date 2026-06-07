@@ -1,0 +1,21 @@
+/*
+|--------------------------------------------------------------------------
+| JF Bebidas - Pesquisa de produtos inteligente
+|--------------------------------------------------------------------------
+*/.jf-prod-search-status { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 14px; padding: 11px 13px; border-radius: 12px; border: 1px solid rgba(255, 184, 0,.18); background: rgba(255, 184, 0,.035); color: var(--tx-soft); font-size: 12px; line-height: 1.4;
+}.jf-prod-search-status strong { color: var(--tx);
+}.jf-prod-search-status.left,.jf-prod-search-status.right { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap;
+}.jf-prod-search-status kbd { display: inline-flex; align-items: center; justify-content: center; min-width: 24px; height: 20px; padding: 0 6px; border-radius: 5px; background: rgba(255,255,255,.06); border: 1px solid var(--cb); color: var(--tx); font-size: 10px; font-weight: 800;
+}.jf-prod-smart-input { box-shadow: 0 0 0 2px rgba(255,184,0,.03);
+}.jf-prod-smart-input:hover,.jf-prod-smart-input:focus { border-color: rgba(255,184,0,.52) !important; box-shadow: 0 0 0 3px rgba(255,184,0,.09) !important;
+}.jf-search-panel button.jf-busca-ativa { box-shadow: 0 0 0 3px rgba(255,184,0,.12), 0 12px 22px rgba(255,184,0,.12) !important;
+}.jf-search-match { border-color: rgba(255,184,0,.55) !important; box-shadow: 0 12px 26px rgba(255,184,0,.12) !important;
+}.jf-search-selected { border-color: var(--primary) !important; box-shadow: 0 0 0 2px rgba(255,184,0,.22), 0 14px 28px rgba(255,184,0,.16) !important; transform: translateY(-2px) !important;
+}.jf-search-hidden { display: none !important;
+}.jf-search-badge { position: absolute; top: 10px; right: 10px; z-index: 2; border-radius: 999px; background: var(--primary); color: #111; padding: 5px 8px; font-size: 9px; line-height: 1; font-weight: 900; text-transform: uppercase; letter-spacing:.03em;
+}.jf-smart-no-results { display: none; margin-top: 18px; padding: 26px 16px; border: 1px dashed rgba(255,255,255,.10); border-radius: 15px; text-align: center; color: var(--tx-soft); background: rgba(255,255,255,.014);
+}.jf-smart-no-results.is-visible { display: block;
+}.jf-smart-no-results strong { display: block; color: var(--tx); font-size: 16px; margin-bottom: 6px;
+}.jf-search-highlight { background: linear-gradient(180deg, rgba(255,184,0,.15), rgba(255,184,0,.06)); border-radius: 4px; padding: 0 2px;
+} @media (max-width: 760px) {.jf-prod-search-status { align-items: flex-start; flex-direction: column; }
+}

@@ -1,0 +1,3 @@
+data_hora,arquivo,status,mensagem
+"2026-06-07 04:06:10",runtime,ERRO,"Ação inválida."
+"2026-06-07 04:06:13","C:\xampp\htdocs\app\views\partials\topo.php | C:\xampp\htdocs\app\views\partials\rodape.php | C:\xampp\htdocs\app\views\auth\login.php",SUCESSO,"Logo fixa aplicada. Batch: 20260607_040611_72306d3e"

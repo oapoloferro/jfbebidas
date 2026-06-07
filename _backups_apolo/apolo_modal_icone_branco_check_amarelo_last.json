@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.modal_icone_branco_check_amarelo_20260607_014710_b2bf404d.bak",
+    "token": "modal_icone_branco_check_amarelo_20260607_014710_b2bf404d",
+    "applied_at": "2026-06-07T01:47:10+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.forma_pagamento_distancia_v5_20260607_012155_299cdc69.bak",
+    "token": "forma_pagamento_distancia_v5_20260607_012155_299cdc69",
+    "applied_at": "2026-06-07T01:21:56+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

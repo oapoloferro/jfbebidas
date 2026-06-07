@@ -1,0 +1,47 @@
+{
+    "script": "apolo_pente_fino_pagamento_troco_v1",
+    "batch": "pente_fino_pagamento_troco_v1_20260607_061856_98152f9a",
+    "created_at": "2026-06-07T06:18:57+02:00",
+    "files": {
+        "controller": {
+            "target": "C:\\xampp\\htdocs\\app\\core\\controllers\\vendacontroller.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\pente_fino_pagamento_troco_v1_20260607_061856_98152f9a\\vendacontroller.php.controller.bak"
+        },
+        "model": {
+            "target": "C:\\xampp\\htdocs\\app\\models\\venda.php",
+            "backup": "C:\\xampp\\htdocs\\_backups_apolo\\pente_fino_pagamento_troco_v1_20260607_061856_98152f9a\\venda.php.model.bak"
+        }
+    },
+    "stats": {
+        "controller": {
+            "normalizarFormaPagamento_inserted": 1,
+            "forma_pagamento_assignment_patched": 1
+        },
+        "model": {
+            "normalizarFormaPagamento_inserted": 1,
+            "troco_rule_block_patched": 1
+        }
+    },
+    "validations": {
+        "controller": {
+            "ok": true,
+            "mode": "php_lint",
+            "binary": "C:\\xampp\\php\\php.exe",
+            "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apo1553.tmp.php"
+        },
+        "model": {
+            "ok": true,
+            "mode": "php_lint",
+            "binary": "C:\\xampp\\php\\php.exe",
+            "output": "No syntax errors detected in C:\\Users\\apolo\\AppData\\Local\\Temp\\apo1880.tmp.php"
+        }
+    },
+    "changes": [
+        "Forma de pagamento agora passa por normalização/whitelist no VendaController.",
+        "Venda::finalizar também normaliza forma de pagamento antes de gravar.",
+        "Dinheiro exige valor pago suficiente.",
+        "PIX/cartão gravam valor_pago igual ao total final e troco zero.",
+        "Desconto negativo é normalizado para zero.",
+        "Nenhuma alteração de banco foi feita."
+    ]
+}

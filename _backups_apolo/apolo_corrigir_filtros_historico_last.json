@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.corrigir_filtros_historico_20260606_231438_daed71d3.bak",
+    "token": "corrigir_filtros_historico_20260606_231438_daed71d3",
+    "applied_at": "2026-06-06T23:14:39+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

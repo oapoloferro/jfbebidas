@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\usuario\\editar.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\usuario_editar_fontes.php.fontes_editar_usuario_20260606_212230_95ba54ee.bak",
+    "token": "fontes_editar_usuario_20260606_212230_95ba54ee",
+    "applied_at": "2026-06-06T21:22:30+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\usuario\\editar.php"
+    }
+}

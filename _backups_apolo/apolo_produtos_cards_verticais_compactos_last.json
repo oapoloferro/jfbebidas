@@ -1,0 +1,11 @@
+{
+    "target": "C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php",
+    "backup": "C:\\xampp\\htdocs\\_backups_apolo\\rodape.php.produtos_cards_verticais_compactos_20260607_022315_86a52d38.bak",
+    "token": "produtos_cards_verticais_compactos_20260607_022315_86a52d38",
+    "applied_at": "2026-06-07T02:23:16+02:00",
+    "validation": {
+        "ok": true,
+        "mode": "php_lint",
+        "output": "No syntax errors detected in C:\\xampp\\htdocs\\app\\views\\partials\\rodape.php"
+    }
+}

@@ -1,0 +1,40 @@
+/*
+|--------------------------------------------------------------------------
+| JF Bebidas - Botões com ícone + efeitos em campos
+|--------------------------------------------------------------------------
+*/ /* Ícones dentro de botões amarelos precisam ser pretos para aparecer no fundo amarelo */
+button.jf-icon,.bs.jf-icon,.btn-salvar.jf-icon,.btn-primary.jf-icon,.jf-actions button.jf-icon,.pdv-busca button.jf-icon,
+button[type="submit"].jf-icon { color: #111111 !important; opacity: 1 !important; margin-right: 8px !important; width: 14px !important; height: 14px !important; min-width: 14px !important; min-height: 14px !important;
+} button.jf-icon svg,.bs.jf-icon svg,.btn-salvar.jf-icon svg,.btn-primary.jf-icon svg,.jf-actions button.jf-icon svg,.pdv-busca button.jf-icon svg,
+button[type="submit"].jf-icon svg { width: 14px !important; height: 14px !important; stroke: currentColor !important;
+} /* Botões amarelos: texto e ícone bem alinhados */
+button,.bs,.btn-salvar,.btn-primary,.jf-actions button,.pdv-busca button,
+button[type="submit"] { display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important; color: #111111 !important; font-weight: 900 !important; text-shadow: none !important;
+} /* Caso o JS injete ícone nos botões */.jf-btn-auto-icon { display: inline-flex !important; align-items: center !important; justify-content: center !important; width: 14px !important; height: 14px !important; min-width: 14px !important; min-height: 14px !important; color: #111111 !important; margin-right: 2px !important;
+}.jf-btn-auto-icon svg { width: 14px !important; height: 14px !important; stroke: currentColor !important; display: block !important;
+} /* Hover profissional nos botões amarelos */
+button:hover,.bs:hover,.btn-salvar:hover,.btn-primary:hover,.jf-actions button:hover,.pdv-busca button:hover,
+button[type="submit"]:hover { filter: brightness(1.03) saturate(1.02); box-shadow: 0 10px 24px rgba(255, 184, 0,.22) !important;
+} /* Efeito nos blocos/campos de digitação */
+input,
+select,
+textarea { transition: border-color.18s ease, box-shadow.18s ease, background-color.18s ease, transform.18s ease !important;
+} /* Ao passar o mouse dentro do campo */
+input:hover,
+select:hover,
+textarea:hover { border-color: rgba(255, 184, 0,.48) !important; background-color: rgba(255, 184, 0,.025) !important; box-shadow: 0 0 0 3px rgba(255, 184, 0,.055) !important;
+} /* Ao clicar/digitar */
+input:focus,
+select:focus,
+textarea:focus { border-color: var(--primary) !important; background-color: rgba(255, 184, 0,.035) !important; box-shadow: 0 0 0 3px rgba(255, 184, 0,.13) !important; transform: translateY(-1px) !important;
+} /* Efeito no grupo inteiro quando o mouse passa sobre o bloco do campo */.jf-form-grid > div,.jf-upload-box,.upload-box,.img-box,.input-wrap,.campo-form { transition: border-color.18s ease, background-color.18s ease, box-shadow.18s ease, transform.18s ease !important;
+}.jf-form-grid > div:hover label,.jf-upload-box:hover label,.upload-box:hover label,.img-box:hover label,.input-wrap:hover label,.campo-form:hover label { color: var(--primary) !important;
+}.jf-form-grid > div:hover input,.jf-form-grid > div:hover select,.jf-form-grid > div:hover textarea { border-color: rgba(255, 184, 0,.50) !important;
+} /* Upload de imagem com hover */.jf-upload-box:hover,.upload-box:hover,.img-box:hover { border-color: rgba(255, 184, 0,.55) !important; background: rgba(255, 184, 0,.035) !important; box-shadow: 0 0 0 3px rgba(255, 184, 0,.05) !important;
+} /* Input file alinhado e mais limpo */
+input[type="file"] { cursor: pointer !important;
+} input[type="file"]:hover { border-color: rgba(255, 184, 0,.50) !important;
+} /* Remove ícone quase invisível dentro do botão se algum ficou dourado */
+button[type="submit"].jf-icon,
+button[type="submit"] svg { color: #111111 !important;
+}

@@ -1,0 +1,5 @@
+/* ========================================================= JF Bebidas - Ícone Sair em vermelho ========================================================= */.jf-sair-action svg,.jf-sair-action i,.jf-sair-action.ico,.jf-sair-action [class*="icon"],.jf-sair-action [class*="Icon"],.jf-sair-action.jf-sair-icon-red { color: #dc2626 !important; stroke: #dc2626 !important;
+}.jf-sair-action svg *,.jf-sair-action i::before,.jf-sair-action.ico::before,.jf-sair-action [class*="icon"]::before,.jf-sair-action [class*="Icon"]::before { color: #dc2626 !important; stroke: #dc2626 !important;
+} /* Mantém o texto sem ser forçado para vermelho */.jf-sair-action span,.jf-sair-action strong,.jf-sair-action b { color: inherit !important;
+} /* Hover mais claro apenas no ícone */.jf-sair-action:hover svg,.jf-sair-action:hover i,.jf-sair-action:hover.ico,.jf-sair-action:hover [class*="icon"],.jf-sair-action:hover [class*="Icon"] { color: #b91c1c !important; stroke: #b91c1c !important;
+}
