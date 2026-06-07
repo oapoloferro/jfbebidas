@@ -9,6 +9,12 @@
         "user_id": "1",
         "name": "Administrador",
         "last_seen": 1780858695,
+        "offline": true
+    },
+    "ljepljjos11rraf425o0h41uva": {
+        "user_id": "1",
+        "name": "Administrador",
+        "last_seen": 1780861011,
         "offline": false
     }
 }
